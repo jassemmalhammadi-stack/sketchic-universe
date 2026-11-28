@@ -1,7 +1,7 @@
 {
   "meta": {
     "id": "sketchic-universe",
-    "dbVersion": "1.9.0",
+    "dbVersion": "1.9.1",
     "nameAr": "عالم سكتشيك",
     "nameEn": "Sketchic Universe",
     "websiteUrl": "https://Sketchic.net",
@@ -11,7 +11,7 @@
     "youtubeUrl": "https://www.youtube.com/channel/UCztH7trk7F9wglxWYWsZXNg",
     "showConvergence": true,
     "showSeason2": true,
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-28",
     "showSeason3": true
   },
   "brandAssets": [
@@ -9503,6 +9503,515 @@
           "attachments": []
         }
       ]
+    },
+    {
+      "id": "world-s3-e07",
+      "worldNum": 23,
+      "slug": "the-hybrid-stylus",
+      "folderName": "10_Season_3_The_Digital_Canvas/S3E07_The_Hybrid_Stylus",
+      "season": 3,
+      "episode": 7,
+      "isPublic": true,
+      "isFinale": false,
+      "titleAr": "القلم الهجين",
+      "titleEn": "The Hybrid Stylus",
+      "genreAr": "ملحمة الصياغة والابتكار",
+      "genreEn": "Mixed-Media Forge Adventure",
+      "tagStyle": "tag-finale",
+      "mediumTag": "Paper × Gold × Prism × Digital",
+      "visualStyleAr": "حرفة دافئة على خشب البلوط تجمع ريشة الطيف الذهبية وخيط التطريز الموصّل وطيّات الواشي وطيف الزجاج الملوّن ونبض بيزييه الرقمي في قلم هجين حيّ.",
+      "visualStyleEn": "Warm oak-desk craft uniting a glowing brass fountain nib, conductive golden thread, folded ivory washi pleats, seven-color stained-glass prism energy, and cyan-magenta Bezier curves into the Living Hybrid Stylus.",
+      "loglineAr": "يتّحد الأبطال الماديون فوق طاولة البلوط لصياغة القلم الهجين الحيّ بالذهب والواشي والزجاج الملوّن وبذرة نبض المتجهات، لتفتح لمسته الأولى أمواج الحبر والضوء على الزجاج الداكن.",
+      "loglineEn": "Before the tablet horizon fades, Sketchic's physical heroes weave conductive gold, folded washi, stained-glass hues, and Vector Sprite's Bezier seed into the Living Hybrid Stylus.",
+      "durationSec": 127,
+      "durationBadge": "2:07 • 1080p S3",
+      "flowProjectId": "690200b8-e8b1-4951-bfa5-bdd932b249f3",
+      "flowProjectUrl": "https://flow.google.com/project/690200b8-e8b1-4951-bfa5-bdd932b249f3",
+      "flowSceneUrl": "https://flow.google.com/project/690200b8-e8b1-4951-bfa5-bdd932b249f3",
+      "assembledSceneName": "S3E07 — The Hybrid Stylus",
+      "flowModel": "Omni 1.2 Flash • 1080p • Auto-Ducking",
+      "archiveBiblePath": "10_Season_3_The_Digital_Canvas/S3E07_The_Hybrid_Stylus/01_World_Bible.md",
+      "archiveCharsPath": "10_Season_3_The_Digital_Canvas/S3E07_The_Hybrid_Stylus/02_Characters_and_Ingredients.md",
+      "archiveStoryboardPath": "10_Season_3_The_Digital_Canvas/S3E07_The_Hybrid_Stylus/03_Storyboard_and_Flow_Prompts.md",
+      "archiveFullVideoPath": "10_Season_3_The_Digital_Canvas/S3E07_The_Hybrid_Stylus/final/S3E07_The_Hybrid_Stylus_Full_Film.mp4",
+      "archiveShortsVideoPath": "10_Season_3_The_Digital_Canvas/S3E07_The_Hybrid_Stylus/final/S3E07_The_Hybrid_Stylus_Shorts_9x16.mp4",
+      "webFullVideoPath": "assets/videos/S3E07_The_Hybrid_Stylus_Full_Film.mp4",
+      "webShortsVideoPath": "assets/videos/S3E07_The_Hybrid_Stylus_Shorts_9x16.mp4",
+      "webPosterPath": "assets/images/posters/the-hybrid-stylus.jpg",
+      "webFullSubArPath": "assets/subtitles/S3E07_The_Hybrid_Stylus_Full_Film.ar.vtt",
+      "webFullSubEnPath": "assets/subtitles/S3E07_The_Hybrid_Stylus_Full_Film.en.vtt",
+      "webShortsSubArPath": "assets/subtitles/S3E07_The_Hybrid_Stylus_Shorts_9x16.ar.vtt",
+      "webShortsSubEnPath": "assets/subtitles/S3E07_The_Hybrid_Stylus_Shorts_9x16.en.vtt",
+      "youtubeFullUrl": "https://youtu.be/iFxoZYI50rg",
+      "youtubeShortsUrl": "https://youtube.com/shorts/3KpOUVHLu98",
+      "palettes": [
+        {
+          "sortOrder": 1,
+          "hexCode": "#E5BE73",
+          "labelEn": "Conductive Gold Coil",
+          "labelAr": "ذهب اللفّة الموصّلة",
+          "showOnCard": true
+        },
+        {
+          "sortOrder": 2,
+          "hexCode": "#00F0FF",
+          "labelEn": "Bezier Horizon Cyan",
+          "labelAr": "سماوي أفق بيزييه",
+          "showOnCard": true
+        },
+        {
+          "sortOrder": 3,
+          "hexCode": "#FF3EA5",
+          "labelEn": "Hybrid Seed Magenta",
+          "labelAr": "أرجواني البذرة الهجينة",
+          "showOnCard": true
+        },
+        {
+          "sortOrder": 4,
+          "hexCode": "#F5EFE0",
+          "labelEn": "Folded Washi Ivory",
+          "labelAr": "عاج الواشي المطوي",
+          "showOnCard": true
+        }
+      ],
+      "visualRules": [
+        {
+          "ruleNum": 1,
+          "titleAr": "الخيط الذهبي موصّل بين المعدن والزجاج",
+          "titleEn": "Conductive Gold Unites Nib and Stylus",
+          "descriptionAr": "لفّات حائك الخيوط الذهبية تربط ريشة الحبر الطيفية بجسم القلم الرقمي السعوي لنقل النبض بين العالمين.",
+          "descriptionEn": "Thread Weaver's conductive gold braid electrically bridges the Living Spectrum Nib onto the capacitive stylus shaft."
+        },
+        {
+          "ruleNum": 2,
+          "titleAr": "تلاحم الخامات الأربع يوقظ الزجاج المسطّح",
+          "titleEn": "Four-Medium Union Awakens Flat Glass",
+          "descriptionAr": "حبر الورق وخيط الذهب وطيّات الواشي وطيف الزجاج الملوّن وبذرة بيزييه تشكّل معاً قلماً واحداً يرفض المحو.",
+          "descriptionEn": "Ink, conductive gold, folded washi, stained-glass prism light, and the Bezier anchor unite into one Living Hybrid Stylus."
+        }
+      ],
+      "scenes": [
+        {
+          "id": "s3e07-s01",
+          "sceneNum": 1,
+          "titleAr": "خيط الأفق الخافت وسباق الطاولة",
+          "titleEn": "Flickering Horizon & the Sprint Across Oak",
+          "goalAr": "افتتاحية الحلقة (Hook 0:00-0:05) — خفوت الشاشة إلى خيط فيروزي نحيـف واستنفار الطاولة",
+          "flowPrompt": "Dramatic macro-to-wide twilight opening hook across the weathered antique oak artist desk beside brass brush jars and open parchment sketchbooks as the dark tilted smoked-glass display of Awakened_Drawing_Tablet dims until only one razor-thin flickering electric neon-cyan horizon line trembles across pure empty dark smoked glass (strictly borderless pure dark smoked-glass surface with strictly ZERO OS taskbar, ZERO software UI icons, ZERO @ handles, ZERO captions, and ZERO text or watermarks anywhere), family-friendly tactile craft physics. Sprinting forward across the foreground antique oak wood beside brass nib trays, tiny finger-sized 2D black-ink cross-hatched Ink Knight — crisp cream-paper die-cut edge, bare-headed with short spiky black-ink hair (strictly NO hood and NO helmet), glowing solid-white eyes, fluttering tattered paper-strip cape; strictly two hands, natural anatomy: his right hand grips his metallic fountain-pen-nib blade downward for balance while his left hand cradles the pulsing vibrant magenta-pink and cyan diamond Bezier code seed high like a beacon — halts beside the unpowered silver stylus resting near the dark tablet edge. Audio Lock: Strictly NO spoken dialogue, NO human voices, NO gibberish speech — anxious faint electronic horizon flicker hum, crisp little paper footsteps tapping across oak grain, and bright crystal seed pulse foley effects ONLY, strictly NO background music.",
+          "voiceId": null,
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-ink-knight",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-awakened-drawing-tablet",
+              "flowTab": "Images"
+            }
+          ]
+        },
+        {
+          "id": "s3e07-s02",
+          "sceneNum": 2,
+          "titleAr": "استدعاء سنّ الطيف لربطه بالقلم الفضي",
+          "titleEn": "Summoning the Living Spectrum Nib",
+          "goalAr": "قطع مونتاجي — التقاء فارس الحبر وحائك الخيوط حول سنّ الطيف الحيّ",
+          "flowPrompt": "Urgent warm-lit macro two-shot on the weathered antique oak desk beside brass ink bottles where the golden glass-cored Living_Spectrum_Nib glows softly beside a slender silver stylus body under warm amber lamplight clashing with distant cold cyan tablet reflection, tiny finger-sized scale, family-friendly tactile craft physics. Standing determined on the LEFT side facing right, bare-headed Ink Knight (2D black-ink cross-hatched paper-cutout warrior, crisp cream-paper border, short spiky black-ink hair, strictly NO hood and NO helmet, glowing white eyes, tattered paper cape; strictly two hands, natural anatomy: his right hand points decisively down toward the gleaming Living_Spectrum_Nib while his left hand holds the pulsing cyan-magenta diamond Bezier seed out beside his tunic) looks across to silent Thread Weaver standing attentively on the RIGHT side facing left (strictly flat 2D yarn-stitched ragdoll hero in navy-blue and gold embroidered jacket with warm golden-tan stitched head, dark stitched button eye, silver brass thimble cap, strictly strictly stitched plush ragdoll face with yarn texture; strictly two hands, natural anatomy: his right hand steadies his tall golden sewing needle beside him while his left hand rests ready beside the golden nib collar). Looking urgently at silent Thread Weaver, Ink Knight pleads: \"The tablet horizon is almost dark, Weaver! Vector Sprite gave us her seed—bind our Spectrum Nib to the silver stylus!\" Voice Lock [Ink Knight -> Fenrir]: Consistent passionate, brave lower-middle male voice (Fenrir), urgent and determined; only Ink Knight speaks while Thread Weaver nods attentively in silence. Faint ink paper rustle, gentle glass nib hum & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-fenrir",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-ink-knight",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-thread-weaver",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-living-spectrum-nib",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-fenrir",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s3e07-s03",
+          "sceneNum": 3,
+          "titleAr": "تهيئة خيط الذهب الموصّل للالتحام",
+          "titleEn": "Preparing the Conductive Gold Thread",
+          "goalAr": "قطع مونتاجي — لقطة متقاربة قبل لفّ الخيط الذهبي (Save frame bridge to S04)",
+          "flowPrompt": "Crisp detailed macro two-shot across the gleaming silver-and-obsidian Capacitive_Stylus_Bridge resting parallel beside the golden Living_Spectrum_Nib on open oak wood grain, lit by warm studio desk lamplight, ending on a clean poised assembly frame bridging forward, tiny finger-sized scale, family-friendly tactile craft physics. Kneeling deftly on the LEFT side facing right, 2D yarn-stitched ragdoll Thread Weaver (navy-blue and gold embroidered tunic, warm golden-tan stitched head, silver thimble cap, crisp felt craft edge, strictly strictly stitched plush ragdoll face with yarn texture; strictly two hands, natural anatomy: his right hand raises his tall golden sewing needle threaded with glowing golden wire thread while his left hand anchors a taut golden thread loop around the silver stylus neck) works smoothly alongside silent bare-headed Ink Knight steadying the ferrule on the RIGHT side facing left (2D black-ink cross-hatched cutout, crisp cream-paper edge, spiky black hair, strictly NO hood and NO helmet; strictly two hands, natural anatomy: both his left hand and right hand brace the gleaming metallic nib joint steadily in alignment). Thread Weaver speaks brightly with nimble focus while Ink Knight holds still silently: \"Gold thread conducts every spark between paper and glass! Hold the ferrule steady while I stitch the coil!\" Voice Lock [Thread Weaver -> Puck]: Consistent upbeat, nimble middle-pitch male voice (Puck), agile and encouraging; only Thread Weaver speaks while Ink Knight listens silently. Crisp taut gold thread twang, brass needle tap & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-puck",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-thread-weaver",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-ink-knight",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-capacitive-stylus-bridge",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-puck",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s3e07-s04",
+          "sceneNum": 4,
+          "titleAr": "نسج اللفّة الذهبية بين الورق والزجاج",
+          "titleEn": "Stitching Gold Coils Across Two Worlds",
+          "goalAr": "Last-Frame Bridge من المشهد 3 (Anti-Cutaway Macro Lock)",
+          "flowPrompt": "Kinetic rhythmic macro two-shot continuing smoothly from the previous alignment frame along the silver Capacitive_Stylus_Bridge on oak wood, tiny finger-sized scale, family-friendly tactile craft physics. Stepping briskly on the LEFT side, 2D yarn-stitched ragdoll Thread Weaver (silver thimble cap, navy-blue and gold embroidered tunic, warm golden-tan stitched head, strictly strictly stitched plush ragdoll face with yarn texture; strictly two hands, natural anatomy: his right hand sweeps the threaded golden needle rapidly in tight figure-eight loops while his left hand tensions the glowing gold wire braid) stitches a gleaming golden conductive coil tightly around the seam uniting the silver stylus barrel and fountain-pen nib collar held steady by bare-headed Ink Knight on the RIGHT side (2D ink paper-cutout, spiky black hair, strictly NO hood and NO helmet; strictly two hands, natural anatomy: both his left hand and right hand lock the joined shaft firm against the wood grain). As the final gold knot locks tight, gentle warm amber-and-cyan conductive sparks ripple briefly along the copper seam without harming anyone. Audio Lock: Strictly NO spoken dialogue, NO human voices, NO gibberish speech — rapid rhythmic needle-stitching clicks, golden thread zip tighten, and bright warm metallic-spark chime foley effects ONLY, strictly NO background music.",
+          "voiceId": null,
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-thread-weaver",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-ink-knight",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-capacitive-stylus-bridge",
+              "flowTab": "Images"
+            }
+          ]
+        },
+        {
+          "id": "s3e07-s05",
+          "sceneNum": 5,
+          "titleAr": "درع الواشي لموازنة توتر المعدن والزجاج",
+          "titleEn": "Washi Collar for Metal and Glass",
+          "goalAr": "قطع مونتاجي — تقدّم حارسة الأوريغامي بأوراق الواشي المذهّبة (Save frame bridge to S06)",
+          "flowPrompt": "Disciplined noble medium two-shot across the oak workbench beside crisp ivory-and-gold folded paper strips and the golden-wired nib junction anchored over Living_Spectrum_Nib aesthetics, soft amber dusk illumination, ending on a clean poised folding frame bridging forward, tiny finger-sized scale, family-friendly tactile craft physics. Stepping with quiet poise on the LEFT side facing right, ivory-and-gold pleated paper armor warrior Origami Warden (crisp faceted folded washi shoulders, geometric folded kabuto crest, strictly rigid faceless eyeless mouthless folded washi mask with clean smooth paper planes; strictly two hands, natural anatomy: her right hand holds a pristine sheet of cream washi foil trimmed in gold leaf while her left hand gestures measured balance above the joined shaft) addresses silent 2D yarn-stitched ragdoll Thread Weaver standing respectfully on the RIGHT side facing left (navy-blue and gold embroidered tunic, silver thimble cap, warm golden-tan stitched head, strictly strictly stitched plush ragdoll face with yarn texture; strictly two hands, natural anatomy: his right hand holds his golden needle lowered in deference while his left hand rests cleanly by the gold-wrapped barrel). Speaking solemnly from behind her motionless folded paper mask, Origami Warden states firmly: \"Metal and glass shatter without balance. My folded washi collar will hold the tension of both worlds.\" Voice Lock [Origami Warden -> Kore]: Consistent firm, poised middle-pitch female voice (Kore), noble and precise behind a strictly rigid faceless paper mask; only Origami Warden speaks while Thread Weaver stands silently. Crisp folded washi rustle & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-kore",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-origami-warden",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-thread-weaver",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-living-spectrum-nib",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-kore",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s3e07-s06",
+          "sceneNum": 6,
+          "titleAr": "طيّ طوق التوازن الورقي حول المقبض",
+          "titleEn": "Locking the Pleated Washi Grip",
+          "goalAr": "Last-Frame Bridge من المشهد 5 (Anti-Cutaway Macro Lock)",
+          "flowPrompt": "Precision tactile macro two-shot continuing smoothly from the previous poised frame over the gold-wrapped stylus-and-nib shaft resting on dark oak grain beside warm brass tools, tiny finger-sized scale, family-friendly tactile craft physics. Moving with crisp geometric grace on the LEFT side, folded ivory-gold warrior Origami Warden (strictly rigid faceless eyeless mouthless folded washi mask, geometric paper plates; strictly two hands, natural anatomy: her right hand creases razor-sharp diagonal diamond pleats into the gold-trimmed washi strip while her left hand wraps and locks the interlocking origami sleeve smoothly around the mid-barrel) forms an intricate protective grip collar as silent 2D yarn-stitched ragdoll Thread Weaver assists on the RIGHT side (silver thimble cap, navy-blue and gold embroidered tunic, warm golden-tan stitched head, strictly strictly stitched plush ragdoll face with yarn texture; strictly two hands, natural anatomy: his left hand holds a spare gold wire end flush against the seam while his right hand lightly presses the golden needle spine to burnish the final diamond fold flat). Sharp crisp ivory-gold paper pleats snap harmoniously into lock around the barrel, glowing faintly warm amber. Audio Lock: Strictly NO spoken dialogue, NO human voices, NO gibberish speech — crisp origami crease snaps, smooth paper-over-metal slide, and final wooden-lock click foley effects ONLY, strictly NO background music.",
+          "voiceId": null,
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-origami-warden",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-thread-weaver",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-living-spectrum-nib",
+              "flowTab": "Images"
+            }
+          ]
+        },
+        {
+          "id": "s3e07-s07",
+          "sceneNum": 7,
+          "titleAr": "مناداة طيف الزجاج الملوّن لملء القلب الفارغ",
+          "titleEn": "Raising the Seven-Color Prism Orb",
+          "goalAr": "قطع مونتاجي — وقفة حارسة الزجاج مع كرة المنشور أمام المقبض (Save frame bridge to S08)",
+          "flowPrompt": "Luminous stained-glass medium two-shot across the antique oak table beside warm amber glass jars where the gold-wound, washi-collared stylus lies poised over Living_Spectrum_Nib prism facets, sunlit colored caustic patterns dancing over real wood, ending on a clean prism-raising pose bridging forward, tiny finger-sized scale, family-friendly tactile craft physics. Standing radiantly on the LEFT side facing right, strictly flat 2D translucent leaded stained-glass heroine Glass Guardian (mosaic jewel armor framed by crisp dark lead lines, vibrant crimson hair with bright teal stained-glass forelock, strictly 2D leaded-glass craft style with zero 3D plastic look; strictly two hands, natural anatomy: her right hand lifts a radiant faceted seven-color prism orb brimming with molten rainbow light while her left hand extends toward the hollow crystal chamber of the stylus shaft) calls out beside silent ivory-gold Origami Warden standing gracefully on the RIGHT side facing left (strictly rigid faceless eyeless mouthless folded washi mask; strictly two hands, natural anatomy: her left hand cradles the pleated washi stylus hilt lightly while her right hand rests poised by her folded armor belt). Glass Guardian declares serenely: \"Now pour living color through the hollow shaft—let seven stained-glass hues awaken the cold metal!\" Voice Lock [Glass Guardian -> Erinome]: Consistent clear, crystalline melodic female voice (Erinome), serene and resonant; only Glass Guardian speaks while Origami Warden bows silently. Pure singing crystal chime & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-erinome",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-glass-guardian",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-origami-warden",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-living-spectrum-nib",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-erinome",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s3e07-s08",
+          "sceneNum": 8,
+          "titleAr": "صبّ ألوان الطيف السبعة داخل قلب القلم",
+          "titleEn": "Pouring Living Spectrum Into the Core",
+          "goalAr": "Last-Frame Bridge من المشهد 7 (Anti-Cutaway Macro Lock)",
+          "flowPrompt": "Radiant macro two-shot continuing smoothly from the previous prism-raising pose over the oak desk surface, tiny finger-sized scale, family-friendly tactile craft physics. Tipping her orb smoothly forward on the LEFT side, 2D leaded stained-glass heroine Glass Guardian (crimson hair with teal glass streak, dark lead mosaic borders, NO 3D plastic; strictly two hands, natural anatomy: both her left hand and right hand tilt the radiant crystal prism steady) pours shimmering liquid-light ribbons of amber, ruby, emerald, teal, and violet directly into the hollow optical channel along the Living_Spectrum_Nib stylus shaft, while silent ivory-gold Origami Warden shields the glowing grip on the RIGHT side (strictly rigid faceless eyeless mouthless folded washi mask; strictly two hands, natural anatomy: her right hand and left hand rotate the pleated collar evenly so rainbow caustics thread smoothly through the gold wire loops and translucent nib spine without scorching). Colorful stained-glass ripples settle peacefully inside the glass core like a living nebula. Audio Lock: Strictly NO spoken dialogue, NO human voices, NO gibberish speech — liquid crystal bell resonance, ascending glass harmonica hum, and soft prism sparkle foley effects ONLY, strictly NO background music.",
+          "voiceId": null,
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-glass-guardian",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-origami-warden",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-living-spectrum-nib",
+              "flowTab": "Images"
+            }
+          ]
+        },
+        {
+          "id": "s3e07-s09",
+          "sceneNum": 9,
+          "titleAr": "نداء هولوغرام نبض المتجهات لغرس البذرة",
+          "titleEn": "Vector Sprite's Hologram Calls for the Crown",
+          "goalAr": "قطع مونتاجي — ظهور طيف نبض المتجهات من بذرة بيزييه (Save frame bridge to S10)",
+          "flowPrompt": "Electric emotional macro two-shot over the antique oak workbench where the stained-glass-filled stylus lies before the glowing cyan-magenta Bezier_Anchor_Relic floating softly over oak grain, cool cyan-magenta light harmonizing with warm amber prism glow, ending on a poised crystal-placement pose bridging forward, tiny finger-sized scale, family-friendly tactile craft physics. Standing ready on the LEFT side facing right, silent bare-headed Ink Knight (2D black-ink cross-hatched cutout, crisp cream-paper edge, spiky black hair, strictly NO hood and NO helmet, glowing white eyes; strictly two hands, natural anatomy: his right hand grips the upper stylus crown ready to receive the core while his left hand raises the pulsing Bezier diamond carefully beside the crown socket) listens closely as a shimmering translucent flat 2D hologram projection of Vector Sprite materializes gracefully above the glowing relic on the RIGHT side facing left (strictly flat 2D luminous electric neon-cyan and vibrant magenta-pink Bezier curve art, diamond anchor earrings, sleek obsidian piping; strictly two hands, natural anatomy: her left hand hovers near the diamond seed while her right hand traces a glowing cyan Bezier guide loop from the seed straight to the stylus crown). Vector Sprite's luminous hologram calls urgently: \"Ink Knight, press my anchor seed into the crown! My curve code will bridge your ink straight into the screen!\" Voice Lock [Vector Sprite -> Callirrhoe]: Consistent vibrant, agile luminous young female voice (Callirrhoe), warm and clear with faint shimmering digital resonance; only Vector Sprite speaks while Ink Knight listens intently in silence. Gentle Bezier spark hum & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-callirrhoe",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-vector-sprite",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-ink-knight",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-bezier-anchor-relic",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-callirrhoe",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s3e07-s10",
+          "sceneNum": 10,
+          "titleAr": "غرس بذرة بيزييه واكتمال دائرة الحياة",
+          "titleEn": "Seating the Bezier Anchor Seed",
+          "goalAr": "Last-Frame Bridge من المشهد 9 (Anti-Cutaway Macro Lock)",
+          "flowPrompt": "Climactic radiant macro two-shot continuing smoothly from the previous poised frame on oak wood, tiny finger-sized scale, family-friendly tactile craft physics. Leaning resolutely forward on the LEFT side, bare-headed Ink Knight (2D cross-hatched ink cutout, crisp cream-paper edge, spiky black hair, strictly NO hood and NO helmet, glowing white eyes; strictly two hands, natural anatomy: his right hand holds the stylus shaft steady against the desk while his left hand presses the glowing cyan-magenta Bezier_Anchor_Relic diamond firmly into the open metallic crown socket) locks the code seed cleanly into place as the translucent 2D hologram of Vector Sprite on the RIGHT side (strictly flat 2D neon-cyan and magenta vector curve heroine; strictly two hands, natural anatomy: both her left hand and right hand sweep upward in radiant guiding arcs) releases bright glowing cyan-magenta Bezier threads that weave directly into the golden wire coils, pleated washi grip, and stained-glass core in one unified pulse of warm golden-cyan radiance across the wood. Audio Lock: Strictly NO spoken dialogue, NO human voices, NO gibberish speech — crisp mechanical diamond socket click, ascending crystalline synth-bell surge, and warm ink-light ignition whoosh foley effects ONLY, strictly NO background music.",
+          "voiceId": null,
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-ink-knight",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-vector-sprite",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-bezier-anchor-relic",
+              "flowTab": "Images"
+            }
+          ]
+        },
+        {
+          "id": "s3e07-s11",
+          "sceneNum": 11,
+          "titleAr": "كشف القلم الهجين الحي فوق طاولة البلوط",
+          "titleEn": "Reveal of the Living Hybrid Stylus",
+          "goalAr": "قطع مونتاجي — اللقطة البطولية الأيقونية للأداة العظمى المكتملة",
+          "flowPrompt": "Majestic slow-orbit cinematic hero close-up floating cleanly above the weathered antique oak artist desk in quiet evening studio light, showcasing the newly forged Living_Hybrid_Stylus rotating gently mid-air over an open cream sketchbook and warm brass jars, family-friendly tactile craft physics. Every sacred component shines harmoniously along the hovering instrument: an ancient metallic fountain-pen nib pulsing with golden liquid light, coiled golden conductive embroidery thread humming delicately, crisp cream-and-gold folded origami pleats framing a glowing seven-color stained-glass core, and the radiant cyan-magenta diamond Bezier anchor orbiting gently around its sleek silver digital crown without any text or watermark anywhere on the desk or background. Audio Lock: Strictly NO spoken dialogue, NO human voices, NO gibberish speech — tranquil floating magnetic resonance hum, subtle brass nib sparkle, and warm gentle crystal chime foley effects ONLY, strictly NO background music.",
+          "voiceId": null,
+          "attachments": [
+            {
+              "type": "ingredient",
+              "refId": "ing-living-hybrid-stylus",
+              "flowTab": "Images"
+            }
+          ]
+        },
+        {
+          "id": "s3e07-s12",
+          "sceneNum": 12,
+          "titleAr": "دهشة نبض الأداة الواحدة",
+          "titleEn": "Wonder at the Living Instrument",
+          "goalAr": "قطع مونتاجي — نظرة الحرفي وحارسة الزجاج على القلم المحلّق",
+          "flowPrompt": "Joyful warm-lit medium two-shot across the antique oak studio desk bathed in soft golden and neon-cyan caustics cast by the floating Living_Hybrid_Stylus turning slowly in the air between the heroes, tiny finger-sized scale, family-friendly tactile craft physics. Looking upward in awe on the LEFT side facing right, 2D yarn-stitched ragdoll Thread Weaver (navy-blue and gold embroidered tunic, warm golden-tan stitched head, silver thimble cap, strictly strictly stitched plush ragdoll face with yarn texture; strictly two hands, natural anatomy: his right hand holds his golden sewing needle poised at his chest while his left hand opens slightly in wonder toward the hovering hybrid stylus) shares the triumph with silent flat 2D leaded stained-glass heroine Glass Guardian on the RIGHT side facing left (crimson hair with teal glass forelock, dark lead mosaic borders, NO 3D plastic; strictly two hands, natural anatomy: her left hand gently touches her shoulder armor clasp while her right hand rests relaxed beside the hovering light). Laughing softly in amazement, Thread Weaver exclaims warmly: \"It breathes! Paper, gold thread, prism glass, and digital light—beating as one instrument!\" Voice Lock [Thread Weaver -> Puck]: Consistent upbeat, nimble middle-pitch male voice (Puck), warm and awestruck; only Thread Weaver speaks while Glass Guardian smiles calmly in silence. Soft harmonic glass chime & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-puck",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-thread-weaver",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-glass-guardian",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-living-hybrid-stylus",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-puck",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s3e07-s13",
+          "sceneNum": 13,
+          "titleAr": "صمود الأثر ضدّ التسطيح الصامت",
+          "titleEn": "No Flat Glass Can Erase a Living Stroke",
+          "goalAr": "قطع مونتاجي — حارسة الزجاج وحارسة الأوريغامي أمام تموّج الضوء الحيّ",
+          "flowPrompt": "Inspiring medium two-shot on the antique oak workbench illuminated by gentle rainbow-cyan reflections rippling outward from the radiant Living_Hybrid_Stylus across antique sketchbook pages and brass brush jars, tiny finger-sized scale, family-friendly tactile craft physics. Standing proud on the LEFT side facing right, 2D leaded stained-glass heroine Glass Guardian (translucent mosaic jewel facets, crimson hair with teal streak, dark lead lines, NO 3D plastic look; strictly two hands, natural anatomy: her right hand gestures smoothly over the rippling rainbow light beside the stylus while her left hand rests steady at her side) looks serenely toward silent folded ivory-gold warrior Origami Warden standing tall on the RIGHT side facing left (crisp pleated washi armor, strictly rigid faceless eyeless mouthless folded washi mask; strictly two hands, natural anatomy: her right hand holds her folded paper shield edge upright while her left hand rests cleanly near her sash). Speaking with calm luminous conviction, Glass Guardian declares: \"With this stylus, no flat glass can ever erase a living stroke again.\" Voice Lock [Glass Guardian -> Erinome]: Consistent clear, crystalline melodic female voice (Erinome), poised and triumphant; only Glass Guardian speaks while Origami Warden inclines her mask silently. Delicate rainbow crystal chime & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-erinome",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-glass-guardian",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-origami-warden",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-living-hybrid-stylus",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-erinome",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s3e07-s14",
+          "sceneNum": 14,
+          "titleAr": "رفع السلاح الهجين وعهد اقتحام اللوح",
+          "titleEn": "Raising the Stylus Before the Dark Screen",
+          "goalAr": "قطع مونتاجي — عهد فارس الحبر وهو يرفع القلم الهجين أمام الفريق",
+          "flowPrompt": "Stirring dramatic low-angle hero two-shot along the antique oak desk with the dark tilted tablet waiting softly in the twilight background as warm gold and neon-cyan radiance halos the heroes, tiny finger-sized scale, family-friendly tactile craft physics. Stepping forward triumphantly on the LEFT side facing right, bare-headed Ink Knight (2D black-ink cross-hatched paper cutout, crisp cream-paper die-cut edge, spiky black-ink hair, strictly NO hood and NO helmet, fierce glowing solid-white eyes, billowing paper cape; strictly two hands, natural anatomy: his right hand raises the glowing Living_Hybrid_Stylus high like a radiant lance while his left hand clenches resolutely beside his belt) rallies silent 2D yarn-stitched ragdoll Thread Weaver standing firmly on the RIGHT side facing left (navy-blue and gold embroidered tunic, silver thimble cap, warm golden-tan stitched head, strictly strictly stitched plush ragdoll face with yarn texture; strictly two hands, natural anatomy: his left hand clutches his embroidered collar edge bravely while his right hand lifts his tall golden sewing needle in salute). Looking boldly across the desk toward the dark screen, Ink Knight proclaims: \"Hold the desk, friends! Tonight we break the flat screen, bring Vector home, and finish the Living Canvas!\" Voice Lock [Ink Knight -> Fenrir]: Consistent passionate, brave lower-middle male voice (Fenrir), roaring with heroic resolve; only Ink Knight speaks while Thread Weaver salutes silently. Crisp ink cape flutter, crystal stylus hum & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-fenrir",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-ink-knight",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-thread-weaver",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-living-hybrid-stylus",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-fenrir",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s3e07-s15",
+          "sceneNum": 15,
+          "titleAr": "لمس حافة الزجاج وإيقاظ النبضة الذهبية",
+          "titleEn": "Awakening Ripples Across Smoked Glass",
+          "goalAr": "قطع مونتاجي — اقتراب فارس الحبر من حافة اللوح في الغسق (Save frame bridge to S16)",
+          "flowPrompt": "Atmospheric twilight medium-wide shot across the weathered antique oak studio desk beside vintage wooden brush jars and open leather sketchbooks, with the wide dark smoked-glass display of Awakened_Drawing_Tablet resting tilted in the mid-ground showing one razor-thin horizontal glowing neon-cyan horizon line across pure dark smoked glass (strictly borderless pure dark smoked-glass surface with strictly ZERO OS taskbar, ZERO software UI icons, ZERO @ handles, ZERO character names, ZERO captions, and ZERO text or watermarks anywhere on the tablet glass or desk), ending on a clean twilight desk composition bridging forward, family-friendly tactile craft physics. Present right from frame one standing on the foreground oak wood in front of the tilted dark tablet, tiny finger-sized bare-headed Ink Knight (2D black-ink cross-hatched paper cutout, crisp cream-paper die-cut border, short spiky black-ink hair, strictly NO hood and NO helmet, glowing white eyes, tattered paper cape; strictly two hands, natural anatomy: his right hand plants his pen-nib blade behind him for balance while his left hand extends forward to touch the glowing tip of the gold-wrapped hybrid stylus gently against the lower bezel edge of the dark tablet glass). At that touch, a luminous golden-ink and neon-cyan concentric ripple blooms smoothly outward across the pure dark glass horizon. Audio Lock: Strictly NO spoken dialogue, NO human voices, NO gibberish speech — quiet twilight room air, soft glass touch chime, and resonant rising golden-cyan wave pulse foley effects ONLY, strictly NO background music.",
+          "voiceId": null,
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-ink-knight",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-awakened-drawing-tablet",
+              "flowTab": "Images"
+            }
+          ]
+        },
+        {
+          "id": "s3e07-s16",
+          "sceneNum": 16,
+          "titleAr": "تموّج الضوء الهجين عبر الزجاج المفتوح",
+          "titleEn": "Golden Ink & Cyan Waves in Twilight",
+          "goalAr": "Last-Frame Bridge من المشهد 15",
+          "flowPrompt": "Majestic solemn slow aerial pull-back receding smoothly upward and backward from the previous twilight antique oak artist desk frame, gradually widening across the peaceful studio desk where vintage brass brush jars and leather sketchbooks frame the dark tilted drawing tablet in soft dusk light, family-friendly tactile craft physics. Across the sealed pure dark smoked glass surface of the tablet (strictly borderless pure dark smoked glass with strictly ZERO OS taskbar, ZERO software UI icons, ZERO @ handles, ZERO text, ZERO labels, and ZERO watermarks anywhere in frame), warm golden-ink concentric ripples intertwine gracefully with the glowing electric neon-cyan horizon ribbon beneath a wide clean deep obsidian-slate studio wall center completely free of text, words, letters, numbers, or watermarks. Audio Lock: Strictly NO spoken dialogue, NO human voices, NO gibberish speech — tranquil evening studio room air, serene fading hybrid-crystal chord resonance, and soft wood settle whisper foley effects ONLY, strictly NO background music.",
+          "voiceId": null,
+          "attachments": []
+        }
+      ]
     }
   ],
   "characters": [
@@ -11205,6 +11714,66 @@
       "entityType": "ingredient",
       "entityId": "ing-bezier-anchor-relic",
       "appearanceRole": "transferred_code_seed"
+    },
+    {
+      "worldId": "world-s3-e07",
+      "entityType": "character",
+      "entityId": "char-ink-knight",
+      "appearanceRole": "protagonist"
+    },
+    {
+      "worldId": "world-s3-e07",
+      "entityType": "character",
+      "entityId": "char-thread-weaver",
+      "appearanceRole": "craftsman"
+    },
+    {
+      "worldId": "world-s3-e07",
+      "entityType": "character",
+      "entityId": "char-origami-warden",
+      "appearanceRole": "balancer"
+    },
+    {
+      "worldId": "world-s3-e07",
+      "entityType": "character",
+      "entityId": "char-glass-guardian",
+      "appearanceRole": "spectrum_source"
+    },
+    {
+      "worldId": "world-s3-e07",
+      "entityType": "character",
+      "entityId": "char-vector-sprite",
+      "appearanceRole": "hologram_ally"
+    },
+    {
+      "worldId": "world-s3-e07",
+      "entityType": "ingredient",
+      "entityId": "ing-awakened-drawing-tablet",
+      "appearanceRole": "tablet_bezel_threshold"
+    },
+    {
+      "worldId": "world-s3-e07",
+      "entityType": "ingredient",
+      "entityId": "ing-capacitive-stylus-bridge",
+      "appearanceRole": "base_stylus_shaft"
+    },
+    {
+      "worldId": "world-s3-e07",
+      "entityType": "ingredient",
+      "entityId": "ing-living-spectrum-nib",
+      "appearanceRole": "living_spectrum_nib"
+    },
+    {
+      "worldId": "world-s3-e07",
+      "entityType": "ingredient",
+      "entityId": "ing-bezier-anchor-relic",
+      "appearanceRole": "planted_crown_seed"
+    },
+    {
+      "worldId": "world-s3-e07",
+      "entityType": "ingredient",
+      "entityId": "ing-living-hybrid-stylus",
+      "appearanceRole": "forged_master_instrument"
     }
   ],
   "comics": [

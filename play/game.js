@@ -166,6 +166,10 @@ const LORE_CODES = {
     ar: ["القصاصة السرية S3-06 — عهد القلم الهجين عند الأفق المغلق", "تصدّت «نبض المتجهات» لضغط التسطيح الشامل حتى انشطر قرطها الماسي ودفعت «فارس الحبر» خارج الشاشة ببذرة بيزييه ليصنع القلم الهجين."],
     en: ["Season 3 Vault #06 — Pact of the Hybrid Stylus", "Vector Sprite braced against Flatten All until her diamond anchor cracked, propelling Ink Knight onto the oak desk with her Bezier seed to forge a hybrid stylus."],
   },
+  "HYBRID-07": {
+    ar: ["القصاصة السرية S3-07 — ميلاد القلم الهجين الحيّ", "نسج «حائك الخيوط» لفة الذهب وطوت «حارسة الأوريغامي» طوق الواشي وصبّت «حارسة الزجاج» الطيف السباعي وغرس «فارس الحبر» بذرة «نبض المتجهات» ليولد القلم الهجين الحيّ."],
+    en: ["Season 3 Vault #07 — Birth of the Living Hybrid Stylus", "Thread Weaver bound the gold coil, Origami Warden locked the washi collar, Glass Guardian poured the seven-color spectrum, and Ink Knight planted Vector Sprite's Bezier seed to forge the Living Hybrid Stylus."],
+  },
 };
 
 const HERO_ORDER = [

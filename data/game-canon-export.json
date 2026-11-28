@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2.0",
   "universe": "Sketchic Universe",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-11-28",
   "cosmicLaws": [
     {
       "id": "law-01",
@@ -1111,6 +1111,49 @@
           "hexCode": "#D8C39E",
           "labelEn": "Paper Knight Parchment",
           "labelAr": "رقّ فارس الحبر",
+          "showOnCard": true
+        }
+      ]
+    },
+    {
+      "id": "world-s3-e07",
+      "worldNum": 23,
+      "season": 3,
+      "episode": 7,
+      "slug": "the-hybrid-stylus",
+      "titleAr": "القلم الهجين",
+      "titleEn": "The Hybrid Stylus",
+      "mediumTag": "Paper × Gold × Prism × Digital",
+      "durationSec": 127,
+      "posterPath": "assets/images/posters/the-hybrid-stylus.jpg",
+      "youtubeFullUrl": "https://youtu.be/iFxoZYI50rg",
+      "palettes": [
+        {
+          "sortOrder": 1,
+          "hexCode": "#E5BE73",
+          "labelEn": "Conductive Gold Coil",
+          "labelAr": "ذهب اللفّة الموصّلة",
+          "showOnCard": true
+        },
+        {
+          "sortOrder": 2,
+          "hexCode": "#00F0FF",
+          "labelEn": "Bezier Horizon Cyan",
+          "labelAr": "سماوي أفق بيزييه",
+          "showOnCard": true
+        },
+        {
+          "sortOrder": 3,
+          "hexCode": "#FF3EA5",
+          "labelEn": "Hybrid Seed Magenta",
+          "labelAr": "أرجواني البذرة الهجينة",
+          "showOnCard": true
+        },
+        {
+          "sortOrder": 4,
+          "hexCode": "#F5EFE0",
+          "labelEn": "Folded Washi Ivory",
+          "labelAr": "عاج الواشي المطوي",
           "showOnCard": true
         }
       ]
