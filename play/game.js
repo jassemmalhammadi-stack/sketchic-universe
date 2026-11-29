@@ -1,6 +1,6 @@
 const GI18N = {
   ar: {
-    headerSub: "اللعبة التفاعلية — الإصدار 2.5",
+    headerSub: "اللعبة التفاعلية — الإصدار 3.0",
     loreVaultBtn: "خزنة المخطوطة السرية 🔑",
     backHome: "← العودة للموقع",
     hudDimLabel: "البُعد الحالي",
@@ -11,12 +11,13 @@ const GI18N = {
     spectrumSkin: "سيف الطيف الحي ✨",
     stageSwitchBtn: "القائمة / المراحل",
     restartBtn: "إعادة المرحلة",
-    overlayKicker: "SKETCHIC UNIVERSE: THE GAME • EDITION 2.5",
-    titleMain: "سكتشيك — الأبطال السبعة ومواجهة اللوحة",
+    overlayKicker: "SKETCHIC UNIVERSE: THE GAME • EDITION 3.0",
+    titleMain: "سكتشيك — الأبطال السبعة واللوحة الحيّة",
     titleDesc:
-      "اختر مرحلتك وبطلك من الأبطال السبعة المعتمدين (بينهم «نبض المتجهات»)! اقفز بين صفحة السكتش 2D وطاولة البلوط 3D، أو واجه «ناسك الفراغ الأبيض» على أنغام Flow Music التفاعلية.",
+      "اختر مرحلتك وبطلك من الأبطال السبعة المعتمدين! اقفز بين صفحة السكتش 2D وطاولة البلوط 3D، أو واجه «ناسك الفراغ الأبيض» و«مهندس الطبقات» على أنغام Flow Music.",
     stage1Btn: "المرحلة 1: حافة الممحاة",
     stage2Btn: "المرحلة 2: لوحة لا تُمحى (الزعيم) 🎨",
+    stage3Btn: "المرحلة 3: اللوحة الحيّة — مهندس الطبقات ⚡",
     ctrlMove: "حركة",
     ctrlJump: "قفز",
     ctrlShift: "تبديل 2D ⇄ 3D",
@@ -25,6 +26,7 @@ const GI18N = {
     ctrlPower: "قدرة البطل",
     startBtn: "ابدأ المغامرة ▶",
     nextStageBtn: "انتقل للمرحلة 2: الزعيم 🎨",
+    nextStageBtn3: "انتقل للمرحلة 3: اللوحة الحيّة ⚡",
     skipBtn: "تخطي المشهد ⏭",
     btnShift: "تبديل 2D⇄3D",
     btnBridge: "جسر حبر ✒",
@@ -34,41 +36,45 @@ const GI18N = {
     powerReady: "جاهزة",
     loreTitle: "خزنة أكواد المخطوطة السرية",
     loreIntro:
-      "أدخل الرموز المخفية داخل حلقات الموسم الثاني (مثل DROPLET-01 وPENDULUM-02 وPRISM-03 وORIGAMI-04) لفتح أسرار الفنان المفقود وتفعيل سيف «قلم الطيف الحي» داخل اللعبة.",
+      "أدخل الرموز المخفية في الموسمين الثاني والثالث (مثل DROPLET-01 وVECTOR-01 وHYBRID-07 وCANVAS-08) لفتح أسرار الصانع وتفعيل سيف «قلم الطيف الحي».",
     loreSubmit: "فتح الكود",
     winTitle1: "انتصار القلم الذهبي!",
     winDesc1:
-      "وصلت إلى القلم الذهبي وأعدت رسم الجبال الممحوّة! هل أنت مستعد للمواجهة الختامية ضد «ناسك الفراغ الأبيض»؟",
+      "وصلت إلى القلم الذهبي وأعدت رسم الجبال الممحوّة! هل أنت مستعد للمواجهة ضد «ناسك الفراغ الأبيض»؟",
     winTitle2: "لوحة مكتملة تنبض بالحياة! ✨",
     winDesc2:
-      "لم تُدمّر الخصم بل أكملت رسمه بألوان الطيف السبعة! التئم المخطط الأعظم واستيقظ «اللوح الرقمي» في المرسم إيذاناً ببدء الموسم الثالث على Sketchic.net.",
+      "أكملت رسم الناسك بألوان الطيف السبعة! انتقل الآن إلى المرحلة 3 لمواجهة «مهندس الطبقات» وتحرير اللوحة الحيّة.",
+    winTitle3: "اللوحة الحيّة المفتوحة للجميع! ⚡✨",
+    winDesc3:
+      "لم يطمس أحدٌ الآخر — رقص الحبر الفحمي مع الذهب والمتجهات، فتحوّل «مهندس الطبقات» إلى «حافظ الطبقات المفتوحة» في نهاية ثلاثية Sketchic.net.",
     loseTitle: "ابتلع الضباب الصفحة!",
     loseDesc:
-      "نفد الحبر أو أدركتك الممحاة الرمادية — بدّل بين 2D (شحن أسرع للحبر) و3D (قفز أعلى)، واضغط إعادة المحاولة!",
+      "نفد الحبر أو أدركتك موجة التسطيح — بدّل بين 2D (شحن أسرع للحبر) و3D (قفز أعلى)، واضغط إعادة المحاولة!",
     playAgain: "العب مجدداً ↻",
     dim2D: "صفحة 2D",
     dim3D: "طاولة 3D",
     codeValid: "تم فتح القصاصة السرية وتفعيل طيف الألوان ✓",
-    codeInvalid: "كود غير معروف — ابحث في حلقات الموسم الثاني.",
+    codeInvalid: "كود غير معروف — ابحث في حلقات الموسمين الثاني والثالث.",
   },
   en: {
-    headerSub: "Interactive Game — Edition 2.5",
+    headerSub: "Interactive Game — Edition 3.0",
     loreVaultBtn: "Secret Blueprint Vault 🔑",
     backHome: "← Back to Sketchic.net",
     hudDimLabel: "Dimension",
     hudInkLabel: "Ink Supply",
     hudPowerLabel: "Power [Q]",
-    hudBossLabel: "Masterpiece",
+    hudBossLabel: "Harmony",
     hudScoreLabel: "Gold Drops",
     spectrumSkin: "Living Spectrum Blade ✨",
     stageSwitchBtn: "Stages & Heroes",
     restartBtn: "Restart Stage",
-    overlayKicker: "SKETCHIC UNIVERSE: THE GAME • EDITION 2.5",
-    titleMain: "Sketchic Universe — Seven Heroes & The Final Canvas",
+    overlayKicker: "SKETCHIC UNIVERSE: THE GAME • EDITION 3.0",
+    titleMain: "Sketchic Universe — Seven Heroes & The Living Canvas",
     titleDesc:
-      "Pick any of the seven official Sketchic canon heroes (including Season 3's Vector Sprite)! Dash between 2D sketchbook and 3D desk with adaptive Flow Music OST.",
+      "Pick any of the seven official Sketchic canon heroes! Dash between 2D sketchbook and 3D desk, or face The Pale Draughtsman and The Layer Architect with Flow Music OST.",
     stage1Btn: "Stage 1: The Eraser's Edge",
     stage2Btn: "Stage 2: Unfinished Masterpiece (Boss) 🎨",
+    stage3Btn: "Stage 3: The Living Canvas (Final Boss) ⚡",
     ctrlMove: "Move",
     ctrlJump: "Jump",
     ctrlShift: "Shift 2D ⇄ 3D",
@@ -77,6 +83,7 @@ const GI18N = {
     ctrlPower: "Hero Power",
     startBtn: "Start Quest ▶",
     nextStageBtn: "Challenge Stage 2 Boss 🎨",
+    nextStageBtn3: "Challenge Stage 3: Layer Architect ⚡",
     skipBtn: "Skip Cutscene ⏭",
     btnShift: "Shift 2D⇄3D",
     btnBridge: "Ink Bridge ✒",
@@ -86,22 +93,25 @@ const GI18N = {
     powerReady: "READY",
     loreTitle: "Secret Blueprint Code Vault",
     loreIntro:
-      "Enter hidden Season 2 episode codes (DROPLET-01 through MASTERPIECE-08) to unlock Maker lore fragments and empower your hero with the Living Spectrum Blade.",
+      "Enter hidden Season 2 & Season 3 episode codes (DROPLET-01..MASTERPIECE-08, DIGITAL-00..CANVAS-08) to unlock Maker lore and empower your hero with the Living Spectrum Blade.",
     loreSubmit: "Unlock Code",
     winTitle1: "Victory at The Golden Nib!",
     winDesc1:
       "You reached The Golden Nib and redrew the erased world! Step into Stage 2 to complete The Pale Draughtsman with living color.",
     winTitle2: "Masterpiece Completed in Light! ✨",
     winDesc2:
-      "Choosing creation over erasure, you painted The Pale Draughtsman whole! Beside the restored desk, a Digital Drawing Tablet sparks awake for Season 3 on Sketchic.net.",
-    loseTitle: "Wiped by the Eraser Fog!",
+      "You painted The Pale Draughtsman whole! Now enter Stage 3 inside the awakened tablet to harmonize The Layer Architect.",
+    winTitle3: "The Living Canvas Unlocked! ⚡✨",
+    winDesc3:
+      "Ink, gold, origami, stained glass, and neon vectors dance together without erasure—transforming The Layer Architect into Open Studio Curator!",
+    loseTitle: "Wiped by the Flattening Wave!",
     loseDesc:
-      "Ink ran dry under the mist—shift to 2D PAGE to recharge ink faster or 3D DESK to leap higher, and jump right back in!",
+      "Ink ran dry—shift to 2D PAGE to recharge ink faster or 3D DESK to leap higher, and jump right back in!",
     playAgain: "Play Again ↻",
     dim2D: "2D PAGE",
     dim3D: "3D DESK",
     codeValid: "Secret Blueprint unlocked + Spectrum Blade enabled ✓",
-    codeInvalid: "Unknown code — watch Season 2 episodes for clues.",
+    codeInvalid: "Unknown code — watch Season 2 & 3 episodes for clues.",
   },
 };
 
@@ -169,6 +179,10 @@ const LORE_CODES = {
   "HYBRID-07": {
     ar: ["القصاصة السرية S3-07 — ميلاد القلم الهجين الحيّ", "نسج «حائك الخيوط» لفة الذهب وطوت «حارسة الأوريغامي» طوق الواشي وصبّت «حارسة الزجاج» الطيف السباعي وغرس «فارس الحبر» بذرة «نبض المتجهات» ليولد القلم الهجين الحيّ."],
     en: ["Season 3 Vault #07 — Birth of the Living Hybrid Stylus", "Thread Weaver bound the gold coil, Origami Warden locked the washi collar, Glass Guardian poured the seven-color spectrum, and Ink Knight planted Vector Sprite's Bezier seed to forge the Living Hybrid Stylus."],
+  },
+  "CANVAS-08": {
+    ar: ["القصاصة السرية S3-08 — اللوحة الحيّة (الختام)", "وحّد «فارس الحبر» و«نبض المتجهات» القلم الهجين بضربةٍ واحدةٍ أضاءت المرسم، فاختار «مهندس الطبقات» أن يصبح حافظ الطبقات المفتوحة."],
+    en: ["Season 3 Vault #08 — The Living Canvas (Grand Finale)", "Ink Knight and Vector Sprite swept the Living Hybrid Stylus together in one unifying stroke, inspiring The Layer Architect to become Open Studio Curator."],
   },
 };
 
@@ -326,12 +340,14 @@ HERO_ORDER.forEach((heroId) => {
 });
 SPRITES.pale_draughtsman = new Image();
 SPRITES.pale_draughtsman.src = "../assets/images/game/sprite_pale_draughtsman.png";
+SPRITES.layer_architect = new Image();
+SPRITES.layer_architect.src = "../assets/images/game/sprite_layer_architect.png";
 
 let lang = localStorage.getItem("sketchic_lang") || "ar";
 let selectedHeroId = localStorage.getItem("sketchic_game_hero") || "ink_knight";
 if (!HEROES[selectedHeroId]) selectedHeroId = "ink_knight";
 let selectedStage = Number(localStorage.getItem("sketchic_game_stage") || "1");
-if (selectedStage !== 1 && selectedStage !== 2) selectedStage = 1;
+if (selectedStage !== 1 && selectedStage !== 2 && selectedStage !== 3) selectedStage = 1;
 let unlockedCodes = JSON.parse(localStorage.getItem("sketchic_lore_codes") || "[]");
 let spectrumEnabled = unlockedCodes.length > 0;
 let sfxEnabled = true;
@@ -351,9 +367,13 @@ const ostSting = new Audio("../assets/audio/sonic_logo_sting.mp3");
 ostSting.loop = false;
 ostSting.volume = 0.55;
 
+function isBossStage(stageNum = state.stage) {
+  return stageNum === 2 || stageNum === 3;
+}
+
 function getTargetBgmKey() {
   const stageVal = typeof state !== "undefined" && state.mode === "play" ? state.stage : selectedStage;
-  return stageVal === 2 || selectedHeroId === "vector_sprite" ? "digital" : "paper";
+  return isBossStage(stageVal) || selectedHeroId === "vector_sprite" ? "digital" : "paper";
 }
 
 function syncBgmBtn() {
@@ -548,27 +568,36 @@ function buildLevel(stageNum = selectedStage) {
   state.rings = [];
   state.rulerBeam = null;
 
-  if (stageNum === 2) {
+  if (stageNum === 2 || stageNum === 3) {
+    const isS3 = stageNum === 3;
     state.worldWidth = STAGE2_WIDTH;
     state.fogX = -400;
     state.bossCompletion = 0;
     state.bossPhase = 0;
-    state.cubeSpawnTimer = 1.4;
-    state.rulerSpawnTimer = 4.2;
+    state.cubeSpawnTimer = isS3 ? 1.15 : 1.4;
+    state.rulerSpawnTimer = isS3 ? 3.5 : 4.2;
     state.dropSpawnTimer = 3.2;
     state.player = { x: 110, y: 360, vx: 0, vy: 0, w: 28, h: 42, onGround: false, facing: 1 };
-    state.platforms = [
-      { x: 0, y: 448, w: 960, h: 92, zone: "3D", label: "Grand Convergence Oak Desk" },
-      { x: 42, y: 365, w: 190, h: 16, zone: "2D", label: "Sketchbook Safe Page" },
-      { x: 265, y: 292, w: 190, h: 16, zone: "2D", label: "Origami Sky Steps" },
-      { x: 480, y: 345, w: 170, h: 18, zone: "3D", label: "Clockwork Brass Gear" },
-      { x: 285, y: 204, w: 195, h: 16, zone: "3D", label: "Stained-Glass Balcony" },
-    ];
+    state.platforms = isS3
+      ? [
+          { x: 0, y: 448, w: 960, h: 92, zone: "3D", label: "Awakened Tablet Glass Desk" },
+          { x: 40, y: 360, w: 185, h: 16, zone: "2D", label: "Bezier Cyan Layer" },
+          { x: 255, y: 288, w: 190, h: 16, zone: "3D", label: "Magenta Anchor Pane" },
+          { x: 475, y: 342, w: 175, h: 16, zone: "3D", label: "Gold Washi Balcony" },
+          { x: 265, y: 198, w: 205, h: 16, zone: "2D", label: "Prism Halo Platform" },
+        ]
+      : [
+          { x: 0, y: 448, w: 960, h: 92, zone: "3D", label: "Grand Convergence Oak Desk" },
+          { x: 42, y: 365, w: 190, h: 16, zone: "2D", label: "Sketchbook Safe Page" },
+          { x: 265, y: 292, w: 190, h: 16, zone: "2D", label: "Origami Sky Steps" },
+          { x: 480, y: 345, w: 170, h: 18, zone: "3D", label: "Clockwork Brass Gear" },
+          { x: 285, y: 204, w: 195, h: 16, zone: "3D", label: "Stained-Glass Balcony" },
+        ];
     state.hazards = [];
     state.drops = [
-      { x: 135, y: 330, collected: false },
-      { x: 360, y: 256, collected: false },
-      { x: 560, y: 310, collected: false },
+      { x: 135, y: 325, collected: false },
+      { x: 355, y: 252, collected: false },
+      { x: 560, y: 306, collected: false },
     ];
   } else {
     state.worldWidth = STAGE1_WIDTH;
@@ -655,10 +684,16 @@ function showOverlay(mode) {
     if (state.stage === 1) {
       overlayTitle.textContent = d.winTitle1;
       overlayDesc.textContent = d.winDesc1;
+      nextStageBtn.textContent = d.nextStageBtn;
       nextStageBtn.hidden = false;
-    } else {
+    } else if (state.stage === 2) {
       overlayTitle.textContent = d.winTitle2;
       overlayDesc.textContent = d.winDesc2;
+      nextStageBtn.textContent = d.nextStageBtn3;
+      nextStageBtn.hidden = false;
+    } else {
+      overlayTitle.textContent = d.winTitle3;
+      overlayDesc.textContent = d.winDesc3;
     }
     startGameBtn.textContent = d.playAgain;
     tryPlayCutscene("../assets/videos/game/Game_Victory_Cutscene.mp4", "victory", false);
@@ -684,8 +719,8 @@ function startRunWithIntro(stageOverride) {
   const s = stageOverride || selectedStage;
   setSelectedStage(s);
   buildLevel(s);
-  if (s === 2) {
-    // Stage 2 Boss drops right into the dramatic convergence arena
+  if (isBossStage(s)) {
+    // Stage 2 & Stage 3 Boss Arenas drop right into interactive action
     beginGameplay();
     return;
   }
@@ -733,8 +768,8 @@ function firePrimaryAction() {
   if (state.mode !== "play") return;
   const hero = HEROES[selectedHeroId];
 
-  if (state.stage === 2) {
-    // Stage 2: Cast Living Spectrum Brushstroke toward The Pale Draughtsman
+  if (isBossStage()) {
+    // Stage 2 & Stage 3: Cast Living Spectrum / Hybrid Brushstroke toward active Boss
     const cost = 12;
     if (state.ink < cost) return;
     state.ink = Math.max(0, state.ink - cost);
@@ -742,7 +777,7 @@ function firePrimaryAction() {
     const py = state.player.y + state.player.h * 0.45;
     const targetX = 768 + (Math.random() - 0.5) * 44;
     const targetY = 235 + (Math.random() - 0.5) * 90;
-    const bonus = (spectrumEnabled ? 4 : 0) + (selectedHeroId === "glass_guardian" ? 2 : 0);
+    const bonus = (spectrumEnabled ? 4 : 0) + (selectedHeroId === "glass_guardian" ? 2 : 0) + (state.stage === 3 && selectedHeroId === "vector_sprite" ? 2 : 0);
     state.paintArcs.push({
       x: px,
       y: py,
@@ -794,13 +829,13 @@ function clearNearbyBossCubes(cx, cy, radius, gainOnBoss = 0) {
     }
     return true;
   });
-  if (state.stage === 2 && gainOnBoss > 0) {
+  if (isBossStage() && gainOnBoss > 0) {
     advanceBossCompletion(gainOnBoss + cleared * 2);
   }
 }
 
 function advanceBossCompletion(amount) {
-  if (state.stage !== 2 || state.mode !== "play") return;
+  if (!isBossStage() || state.mode !== "play") return;
   const prev = state.bossCompletion;
   state.bossCompletion = Math.min(100, state.bossCompletion + amount);
   const newPhase = state.bossCompletion >= 75 ? 3 : state.bossCompletion >= 50 ? 2 : state.bossCompletion >= 25 ? 1 : 0;
@@ -890,8 +925,8 @@ function update(dt) {
     if (state.shieldCd <= 0) state.shieldReady = true;
   }
 
-  // Passive studio ink regen in Stage 2 (faster in 2D dimension so players swap dimensions dynamically)
-  if (state.stage === 2) {
+  // Passive studio ink regen in Boss Arenas (faster in 2D dimension so players swap dimensions dynamically)
+  if (isBossStage()) {
     const regenRate = state.dim === "2D" ? 9.5 : 4.5;
     state.ink = Math.min(100, state.ink + regenRate * dt);
   }
@@ -950,9 +985,9 @@ function update(dt) {
 
   const hazardTimeScale = state.slowTimer > 0 ? 0.45 : 1.0;
 
-  // Stage 2 Boss Patterns & Paint Arcs
-  if (state.stage === 2) {
-    const tempo = 1.0 + state.bossPhase * 0.18;
+  // Boss Arena Patterns & Paint Arcs (Stage 2 & Stage 3)
+  if (isBossStage()) {
+    const tempo = (state.stage === 3 ? 1.18 : 1.0) + state.bossPhase * 0.18;
 
     // Spawn falling Eraser Cubes
     state.cubeSpawnTimer -= dt * tempo * hazardTimeScale;
@@ -1100,7 +1135,34 @@ function draw() {
   ctx.clearRect(0, 0, canvas.width, canvas.height);
   const animTime = performance.now() / 1000;
 
-  if (state.stage === 2) {
+  if (state.stage === 3) {
+    // Stage 3 The Living Canvas RGB Glass Studio backdrop morphs from cold slate-violet into open studio gold & cyan!
+    const pct = state.bossCompletion / 100;
+    const grad = ctx.createLinearGradient(0, 0, canvas.width, canvas.height);
+    grad.addColorStop(0, state.dim === "2D" ? "#0d1b2a" : "#0b0d18");
+    grad.addColorStop(0.55, pct > 0.5 ? "#162638" : "#151129");
+    grad.addColorStop(1, pct > 0.75 ? "#2e241b" : "#1b1433");
+    ctx.fillStyle = grad;
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+    // Subtle RGB calibration gridlines fading into warm open studio horizon glow
+    ctx.strokeStyle = `rgba(0, 229, 255, ${0.12 - pct * 0.05})`;
+    ctx.lineWidth = 1;
+    for (let gx = 0; gx < canvas.width; gx += 64) {
+      ctx.beginPath();
+      ctx.moveTo(gx, 0);
+      ctx.lineTo(gx, canvas.height);
+      ctx.stroke();
+    }
+    ctx.fillStyle = `rgba(229, 190, 115, ${0.06 + pct * 0.18})`;
+    ctx.beginPath();
+    ctx.moveTo(60, 0);
+    ctx.lineTo(420, 0);
+    ctx.lineTo(880, canvas.height);
+    ctx.lineTo(240, canvas.height);
+    ctx.closePath();
+    ctx.fill();
+  } else if (state.stage === 2) {
     // Stage 2 Grand Convergence Desk backdrop transforms smoothly with Boss Completion!
     const pct = state.bossCompletion / 100;
     const grad = ctx.createLinearGradient(0, 0, canvas.width, canvas.height);
@@ -1156,7 +1218,14 @@ function draw() {
 
   // Platforms
   for (const s of state.platforms) {
-    if (s.zone === "2D") {
+    if (state.stage === 3) {
+      const isCyan = s.label.includes("Bezier") || s.label.includes("Halo");
+      ctx.fillStyle = isCyan ? "rgba(0, 229, 255, 0.16)" : s.label.includes("Magenta") ? "rgba(255, 62, 165, 0.18)" : "rgba(28, 32, 48, 0.88)";
+      ctx.fillRect(s.x, s.y, s.w, s.h);
+      ctx.strokeStyle = isCyan ? "#00E5FF" : s.label.includes("Magenta") ? "#FF3EA5" : "#E5BE73";
+      ctx.lineWidth = 2;
+      ctx.strokeRect(s.x, s.y, s.w, s.h);
+    } else if (s.zone === "2D") {
       ctx.fillStyle = "#efe5d2";
       ctx.fillRect(s.x, s.y, s.w, s.h);
       ctx.strokeStyle = "#14110d";
@@ -1199,7 +1268,7 @@ function draw() {
     ctx.fill();
   }
 
-  if (state.stage === 2) {
+  if (isBossStage()) {
     drawStage2Boss(animTime);
     drawStage2RulerBeam(animTime);
   } else {
@@ -1248,28 +1317,29 @@ function draw() {
 
 function drawStage2Boss(animTime) {
   const pct = state.bossCompletion / 100;
+  const isS3 = state.stage === 3;
   const bx = 775;
   const by = 448 + Math.sin(animTime * 2.1) * 7;
 
   ctx.save();
-  // Wireframe aura fades out as rainbow completion aura expands!
+  // Wireframe aura transitions into warm Open Studio glow as harmony approaches 100%!
   const auraRad = ctx.createRadialGradient(bx, by - 170, 15, bx, by - 170, 175);
   if (pct >= 0.5) {
-    auraRad.addColorStop(0, `rgba(244, 196, 78, ${0.28 + pct * 0.35})`);
-    auraRad.addColorStop(0.55, `rgba(56, 163, 165, ${0.15 + pct * 0.2})`);
+    auraRad.addColorStop(0, isS3 ? `rgba(0, 229, 255, ${0.28 + pct * 0.35})` : `rgba(244, 196, 78, ${0.28 + pct * 0.35})`);
+    auraRad.addColorStop(0.55, isS3 ? `rgba(229, 190, 115, ${0.18 + pct * 0.25})` : `rgba(56, 163, 165, ${0.15 + pct * 0.2})`);
     auraRad.addColorStop(1, "rgba(0,0,0,0)");
   } else {
-    auraRad.addColorStop(0, "rgba(216, 223, 230, 0.28)");
+    auraRad.addColorStop(0, isS3 ? "rgba(124, 58, 237, 0.32)" : "rgba(216, 223, 230, 0.28)");
     auraRad.addColorStop(1, "rgba(0,0,0,0)");
   }
   ctx.fillStyle = auraRad;
   ctx.fillRect(bx - 190, 40, 380, 420);
 
-  const bossImg = SPRITES.pale_draughtsman;
+  const bossImg = isS3 ? SPRITES.layer_architect : SPRITES.pale_draughtsman;
   if (bossImg && bossImg.complete && bossImg.naturalWidth > 0) {
-    const bh = 315;
+    const bh = isS3 ? 305 : 315;
     const bw = bh * (bossImg.naturalWidth / bossImg.naturalHeight);
-    ctx.shadowColor = pct >= 0.25 ? `hsl(${(animTime * 90) % 360}, 85%, 62%)` : "rgba(216, 223, 230, 0.45)";
+    ctx.shadowColor = pct >= 0.25 ? `hsl(${(animTime * 90) % 360}, 85%, 62%)` : isS3 ? "rgba(0, 229, 255, 0.45)" : "rgba(216, 223, 230, 0.45)";
     ctx.shadowBlur = 10 + pct * 22;
     ctx.drawImage(bossImg, bx - bw / 2, by - bh, bw, bh);
   }
@@ -1520,7 +1590,7 @@ function updateHud() {
   }
 
   if (hudBossPill) {
-    const isBoss = state.stage === 2;
+    const isBoss = isBossStage();
     hudBossPill.hidden = !isBoss;
     if (isBoss) {
       const pct = Math.min(100, Math.round(state.bossCompletion));
@@ -1532,7 +1602,7 @@ function updateHud() {
 
 function syncActionLabels() {
   const d = GI18N[lang];
-  const isBoss = selectedStage === 2;
+  const isBoss = isBossStage(selectedStage);
   if (ctrlActionText) ctrlActionText.textContent = isBoss ? d.ctrlStroke : d.ctrlBridge;
   if (touchBridgeBtn) touchBridgeBtn.textContent = isBoss ? d.btnStroke : d.btnBridge;
 }
@@ -1546,7 +1616,7 @@ function setSelectedHero(heroId) {
 }
 
 function setSelectedStage(stageNum) {
-  selectedStage = stageNum === 2 ? 2 : 1;
+  selectedStage = stageNum === 3 ? 3 : stageNum === 2 ? 2 : 1;
   localStorage.setItem("sketchic_game_stage", String(selectedStage));
   if (stageSelector) {
     stageSelector.querySelectorAll(".stage-btn").forEach((btn) => {
@@ -1658,9 +1728,10 @@ if (nextStageBtn) {
   nextStageBtn.addEventListener("click", () => {
     ostSting.pause();
     ostSting.currentTime = 0;
-    setSelectedStage(2);
+    const nextS = state.stage === 2 ? 3 : 2;
+    setSelectedStage(nextS);
     syncBgmPlayback(true);
-    startRunWithIntro(2);
+    startRunWithIntro(nextS);
   });
 }
 skipCutsceneBtn.addEventListener("click", beginGameplay);

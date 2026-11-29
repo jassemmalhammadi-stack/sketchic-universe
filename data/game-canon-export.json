@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2.0",
   "universe": "Sketchic Universe",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-30",
   "cosmicLaws": [
     {
       "id": "law-01",
@@ -1154,6 +1154,49 @@
           "hexCode": "#F5EFE0",
           "labelEn": "Folded Washi Ivory",
           "labelAr": "عاج الواشي المطوي",
+          "showOnCard": true
+        }
+      ]
+    },
+    {
+      "id": "world-s3-e08",
+      "worldNum": 24,
+      "season": 3,
+      "episode": 8,
+      "slug": "the-living-canvas",
+      "titleAr": "اللوحة الحيّة",
+      "titleEn": "The Living Canvas",
+      "mediumTag": "Paper × Gold × Prism × Vector × Open Canvas",
+      "durationSec": 159,
+      "posterPath": "assets/images/posters/the-living-canvas.jpg",
+      "youtubeFullUrl": "https://youtu.be/LJWN2M5t5Tk",
+      "palettes": [
+        {
+          "sortOrder": 1,
+          "hexCode": "#E5BE73",
+          "labelEn": "Open Studio Gold",
+          "labelAr": "ذهب المرسم المفتوح",
+          "showOnCard": true
+        },
+        {
+          "sortOrder": 2,
+          "hexCode": "#00E5FF",
+          "labelEn": "Living Bezier Cyan",
+          "labelAr": "سماوي المتجه الحيّ",
+          "showOnCard": true
+        },
+        {
+          "sortOrder": 3,
+          "hexCode": "#FF3EA5",
+          "labelEn": "Anchor Pulse Magenta",
+          "labelAr": "أرجواني النبضة",
+          "showOnCard": true
+        },
+        {
+          "sortOrder": 4,
+          "hexCode": "#3B28CC",
+          "labelEn": "Architect Prism Violet",
+          "labelAr": "بنفسجي المنشور",
           "showOnCard": true
         }
       ]

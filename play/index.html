@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sketchic.net — Playable Teaser v2.5 | لعبة عالم سكتشيك</title>
+  <title>Sketchic.net — Playable Teaser v3.0 | لعبة عالم سكتشيك</title>
   <link rel="icon" type="image/png" href="../assets/images/YouTube_Channel_Profile_800x800.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="game.css?v=20261128-s3e07" />
+  <link rel="stylesheet" href="game.css?v=20261130-s3e08" />
 </head>
 <body>
   <header class="play-header">
@@ -17,7 +17,7 @@
         <img src="../assets/images/YouTube_Channel_Profile_800x800.png" alt="Sketchic" class="brand-avatar" />
         <div>
           <span class="brand-name">Sketchic<span class="brand-dot">.net</span></span>
-          <span class="brand-sub" data-gi18n="headerSub">اللعبة التفاعلية — الإصدار 2.5</span>
+          <span class="brand-sub" data-gi18n="headerSub">اللعبة التفاعلية — الإصدار 3.0</span>
         </div>
       </a>
 
@@ -80,10 +80,10 @@
         <video id="cutsceneVideo" class="cutscene-video" playsinline muted loop autoplay hidden></video>
         <div class="overlay-scrim"></div>
         <div class="overlay-card" id="overlayCard">
-          <span class="overlay-kicker" data-gi18n="overlayKicker">SKETCHIC UNIVERSE: THE GAME • EDITION 2.5</span>
-          <h1 id="overlayTitle" data-gi18n="titleMain">سكتشيك — الأبطال السبعة ومواجهة اللوحة</h1>
+          <span class="overlay-kicker" data-gi18n="overlayKicker">SKETCHIC UNIVERSE: THE GAME • EDITION 3.0</span>
+          <h1 id="overlayTitle" data-gi18n="titleMain">سكتشيك — الأبطال السبعة واللوحة الحيّة</h1>
           <p id="overlayDesc" data-gi18n="titleDesc">
-            اختر مرحلتك وبطلك من الأبطال السبعة المعتمدين! اقفز بين صفحة السكتش 2D وطاولة البلوط 3D، أو واجه «ناسك الفراغ الأبيض» لإكماله بألوان الطيف الحي.
+            اختر مرحلتك وبطلك من الأبطال السبعة المعتمدين! اقفز بين الورق 2D وطاولة البلوط 3D، أو واجه «ناسك الفراغ الأبيض» و«مهندس الطبقات» لإحياء اللوحة المفتوحة.
           </p>
 
           <div class="stage-selector" id="stageSelector" role="radiogroup" aria-label="Choose Stage">
@@ -92,6 +92,9 @@
             </button>
             <button type="button" class="stage-btn" data-stage="2" aria-pressed="false" data-gi18n="stage2Btn">
               المرحلة 2: لوحة لا تُمحى (الزعيم) 🎨
+            </button>
+            <button type="button" class="stage-btn" data-stage="3" aria-pressed="false" data-gi18n="stage3Btn">
+              المرحلة 3: اللوحة الحيّة — مهندس الطبقات ⚡
             </button>
           </div>
 
@@ -182,6 +185,6 @@
     </div>
   </div>
 
-  <script src="game.js?v=20261128-s3e07"></script>
+  <script src="game.js?v=20261130-s3e08"></script>
 </body>
 </html>
