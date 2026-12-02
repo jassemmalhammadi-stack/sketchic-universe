@@ -36,7 +36,7 @@ const GI18N = {
     powerReady: "جاهزة",
     loreTitle: "خزنة أكواد المخطوطة السرية",
     loreIntro:
-      "أدخل الرموز المخفية في الموسمين الثاني والثالث (مثل DROPLET-01 وVECTOR-01 وHYBRID-07 وCANVAS-08) لفتح أسرار الصانع وتفعيل سيف «قلم الطيف الحي».",
+      "أدخل الرموز المخفية في المواسم الثاني والثالث والرابع (مثل DROPLET-01 وVECTOR-01 وCANVAS-08 وCLAY-00) لفتح أسرار الصانع وتفعيل سيف «قلم الطيف الحي».",
     loreSubmit: "فتح الكود",
     winTitle1: "انتصار القلم الذهبي!",
     winDesc1:
@@ -93,7 +93,7 @@ const GI18N = {
     powerReady: "READY",
     loreTitle: "Secret Blueprint Code Vault",
     loreIntro:
-      "Enter hidden Season 2 & Season 3 episode codes (DROPLET-01..MASTERPIECE-08, DIGITAL-00..CANVAS-08) to unlock Maker lore and empower your hero with the Living Spectrum Blade.",
+      "Enter hidden Season 2, 3 & 4 episode codes (DROPLET-01..MASTERPIECE-08, DIGITAL-00..CANVAS-08, CLAY-00) to unlock Maker lore and empower your hero with the Living Spectrum Blade.",
     loreSubmit: "Unlock Code",
     winTitle1: "Victory at The Golden Nib!",
     winDesc1:
@@ -183,6 +183,10 @@ const LORE_CODES = {
   "CANVAS-08": {
     ar: ["القصاصة السرية S3-08 — اللوحة الحيّة (الختام)", "وحّد «فارس الحبر» و«نبض المتجهات» القلم الهجين بضربةٍ واحدةٍ أضاءت المرسم، فاختار «مهندس الطبقات» أن يصبح حافظ الطبقات المفتوحة."],
     en: ["Season 3 Vault #08 — The Living Canvas (Grand Finale)", "Ink Knight and Vector Sprite swept the Living Hybrid Stylus together in one unifying stroke, inspiring The Layer Architect to become Open Studio Curator."],
+  },
+  "CLAY-00": {
+    ar: ["القصاصة السرية S4-00 — الأفق المنحوت", "استيقظ دولاب الطين الخشبي بجانب اللوح الرقمي، فعبر «فارس الحبر» جسر السلك النحاسي ليلتقي بـ«نحّاتة الطين» و«عصفور السلك» أمام «سادن الخزف»."],
+    en: ["Season 4 Vault #00 — The Sculpted Horizon", "As the wooden sculpting wheel awakened beside the tablet, Ink Knight crossed the brass wire bridge to meet Terra Sculptor and Armature Wren before The Porcelain Castellan."],
   },
 };
 

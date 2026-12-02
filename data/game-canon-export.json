@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2.0",
   "universe": "Sketchic Universe",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-02",
   "cosmicLaws": [
     {
       "id": "law-01",
@@ -1197,6 +1197,49 @@
           "hexCode": "#3B28CC",
           "labelEn": "Architect Prism Violet",
           "labelAr": "بنفسجي المنشور",
+          "showOnCard": true
+        }
+      ]
+    },
+    {
+      "id": "world-s4-trailer",
+      "worldNum": 25,
+      "season": 4,
+      "episode": 0,
+      "slug": "season-4-trailer",
+      "titleAr": "الأفق المنحوت — إعلان الموسم الرابع",
+      "titleEn": "The Sculpted Horizon Awakens — Season 4 Trailer",
+      "mediumTag": "2D Ink × Stop-Motion Clay",
+      "durationSec": 63,
+      "posterPath": "assets/images/posters/season-4-trailer.jpg",
+      "youtubeFullUrl": "https://youtu.be/fF1pPHC2ruw",
+      "palettes": [
+        {
+          "sortOrder": 1,
+          "hexCode": "#C86442",
+          "labelEn": "Warm Kiln Terracotta",
+          "labelAr": "طين الفرن الدافئ",
+          "showOnCard": true
+        },
+        {
+          "sortOrder": 2,
+          "hexCode": "#2B4C7E",
+          "labelEn": "Deep Cobalt Glaze",
+          "labelAr": "طلاء الكوبالت العميق",
+          "showOnCard": true
+        },
+        {
+          "sortOrder": 3,
+          "hexCode": "#D4A24C",
+          "labelEn": "Gleaming Kintsugi Gold",
+          "labelAr": "ذهب الكينتسوغي المضيء",
+          "showOnCard": true
+        },
+        {
+          "sortOrder": 4,
+          "hexCode": "#E8E3D9",
+          "labelEn": "Chalky Bisque-Porcelain",
+          "labelAr": "الخزف الأبيض الجاف",
           "showOnCard": true
         }
       ]

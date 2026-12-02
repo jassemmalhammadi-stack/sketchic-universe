@@ -84,6 +84,7 @@ const I18N = {
     season1Label: "الموسم 1",
     season2Label: "الموسم 2 — أثر الفنان",
     season3Label: "الموسم 3 — العالم الرقمي",
+    season4Label: "الموسم 4 — الأفق المنحوت",
   },
   en: {
     brandSub: "Sketchic Universe",
@@ -168,6 +169,7 @@ const I18N = {
     season1Label: "Season 1",
     season2Label: "Season 2 — Traces of the Maker",
     season3Label: "Season 3 — The Digital Canvas",
+    season4Label: "Season 4 — The Sculpted Horizon",
   },
 };
 
@@ -262,14 +264,20 @@ function isSeason3Unlocked() {
   return Boolean(canonDb && canonDb.meta && canonDb.meta.showSeason3);
 }
 
+function isSeason4Unlocked() {
+  return Boolean(canonDb && canonDb.meta && canonDb.meta.showSeason4);
+}
+
 function getVisibleWorlds() {
   if (!canonDb || !Array.isArray(canonDb.worlds)) return [];
   const showAll = isConvergenceUnlocked();
   const showS2 = isSeason2Unlocked();
   const showS3 = isSeason3Unlocked();
+  const showS4 = isSeason4Unlocked();
   return canonDb.worlds
     .filter((w) => {
-      if (Number(w.season) >= 3) return showS3 && w.isPublic !== false;
+      if (Number(w.season) >= 4) return showS4 && w.isPublic !== false;
+      if (Number(w.season) === 3) return showS3 && w.isPublic !== false;
       if (Number(w.season) === 2) return showS2 && w.isPublic !== false;
       return showAll || w.isPublic !== false;
     })
@@ -433,18 +441,20 @@ function renderFilmsCatalog() {
   const visibleComics = getVisibleComics();
   const hasSeason2 = worlds.some((w) => Number(w.season) === 2);
   const hasSeason3 = worlds.some((w) => Number(w.season) === 3);
+  const hasSeason4 = worlds.some((w) => Number(w.season) === 4);
 
-  if (!hasSeason2 && !hasSeason3 && activeSeasonFilter !== "all") {
+  if (!hasSeason2 && !hasSeason3 && !hasSeason4 && activeSeasonFilter !== "all") {
     activeSeasonFilter = "all";
   }
 
   if (filmsFilterBar) {
-    filmsFilterBar.hidden = !(hasSeason2 || hasSeason3);
+    filmsFilterBar.hidden = !(hasSeason2 || hasSeason3 || hasSeason4);
     filmsFilterBar.innerHTML = "";
-    if (hasSeason2 || hasSeason3) {
+    if (hasSeason2 || hasSeason3 || hasSeason4) {
       const s1Count = worlds.filter((w) => Number(w.season) === 1).length;
       const s2Count = worlds.filter((w) => Number(w.season) === 2).length;
       const s3Count = worlds.filter((w) => Number(w.season) === 3).length;
+      const s4Count = worlds.filter((w) => Number(w.season) === 4).length;
       const seasonOptions = [
         { key: "all", label: `${dict.seasonAll} (${worlds.length})` },
         { key: "1", label: `${dict.season1Label} (${s1Count})` },
@@ -454,6 +464,9 @@ function renderFilmsCatalog() {
       }
       if (hasSeason3) {
         seasonOptions.push({ key: "3", label: `${dict.season3Label} (${s3Count})` });
+      }
+      if (hasSeason4) {
+        seasonOptions.push({ key: "4", label: `${dict.season4Label} (${s4Count})` });
       }
       seasonOptions.forEach((opt) => {
         const btn = makeEl(

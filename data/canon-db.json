@@ -1,7 +1,7 @@
 {
   "meta": {
     "id": "sketchic-universe",
-    "dbVersion": "2.0.0",
+    "dbVersion": "2.1.0",
     "nameAr": "عالم سكتشيك",
     "nameEn": "Sketchic Universe",
     "websiteUrl": "https://Sketchic.net",
@@ -11,8 +11,9 @@
     "youtubeUrl": "https://www.youtube.com/channel/UCztH7trk7F9wglxWYWsZXNg",
     "showConvergence": true,
     "showSeason2": true,
-    "updatedAt": "2026-11-30",
-    "showSeason3": true
+    "updatedAt": "2026-12-02",
+    "showSeason3": true,
+    "showSeason4": true
   },
   "brandAssets": [
     {
@@ -222,6 +223,42 @@
       "voicePromptTag": "Consistent crisp, airy bell-bright companion voice (Gacrux), enthusiastic and concise.",
       "signatureFoleyAr": "رنين بلوري ناعم لسن القلم السعوي",
       "signatureFoleyEn": "crystalline capacitive nib chime + cheerful upward sparkle glissando"
+    },
+    {
+      "id": "voice-pulcherrima",
+      "voiceName": "Pulcherrima",
+      "gender": "Female",
+      "pitch": "Forward",
+      "fallbackVoice": "Achernar",
+      "toneAr": "دافئ ومشرق وملموس بعزم النحّاتة",
+      "toneEn": "Warm, Forward & Expressive",
+      "voicePromptTag": "Consistent warm, forward expressive female voice (Pulcherrima), grounded and courageous with subtle stop-motion clay lip-sync.",
+      "signatureFoleyAr": "نحت الطين الطري بالإزميل الخشبي وخشخشة مريلة الكتان",
+      "signatureFoleyEn": "wet clay sculpting tool scrape, cream linen apron rustle"
+    },
+    {
+      "id": "voice-algieba",
+      "voiceName": "Algieba",
+      "gender": "Male",
+      "pitch": "Deep Baritone",
+      "fallbackVoice": "Sadaltager",
+      "toneAr": "باريتون خزفي سلس ومهيب بلا حركة فم",
+      "toneEn": "Smooth, Composed Ceramic Baritone",
+      "voicePromptTag": "Consistent smooth, composed baritone male voice (Algieba), authoritative and timeless behind his motionless sealed bisque-porcelain mask.",
+      "signatureFoleyAr": "رنين الخزف الأبيض الجاف ودوران فرجار النحاس العتيق",
+      "signatureFoleyEn": "dry bisque-porcelain chime, antique brass caliper ring turn"
+    },
+    {
+      "id": "voice-zubenelgenubi",
+      "voiceName": "Zubenelgenubi",
+      "gender": "Male",
+      "pitch": "Casual Mid-High",
+      "fallbackVoice": "Rasalgethi",
+      "toneAr": "خفيف وذكي ومرح بجانب منقار السلك",
+      "toneEn": "Casual, Warm & Jaunty Companion",
+      "voicePromptTag": "Consistent casual, warm jaunty companion voice (Zubenelgenubi), alert and witty beside his curved brass-wire beak without human lip warping.",
+      "signatureFoleyAr": "رنين سلك النحاس المرن ورفرفة أجنحة الرقائق البرونزية",
+      "signatureFoleyEn": "springy twisted brass-wire pluck, burnished copper foil wing flutter"
     }
   ],
   "voiceBindings": [
@@ -356,6 +393,39 @@
       "voiceAlias": "Capacitive Lantern Bell (1:1 Lock)",
       "traitAr": "بلّوري ذكي ورشيق (البديل: Vindemiatrix)",
       "traitEn": "Crisp, Airy & Bell-Bright (Alt: Vindemiatrix)"
+    },
+    {
+      "id": "vb-13",
+      "sortOrder": 13,
+      "characterId": "char-terra-sculptor",
+      "voiceId": "voice-pulcherrima",
+      "worldId": "world-s4-trailer",
+      "displayCharEn": "Terra Sculptor",
+      "voiceAlias": "Kiln Clay Sculptress (1:1 Lock)",
+      "traitAr": "دافئ ومشرق وملموس (البديل: Achernar)",
+      "traitEn": "Warm, Forward & Courageous (Alt: Achernar)"
+    },
+    {
+      "id": "vb-14",
+      "sortOrder": 14,
+      "characterId": "char-porcelain-castellan",
+      "voiceId": "voice-algieba",
+      "worldId": "world-s4-trailer",
+      "displayCharEn": "The Porcelain Castellan",
+      "voiceAlias": "Sealed Bisque Baritone (1:1 Lock)",
+      "traitAr": "باريتون خزفي مهيب بلا حركة فم (البديل: Sadaltager)",
+      "traitEn": "Smooth Authoritative Baritone behind Sealed Mask (Alt: Sadaltager)"
+    },
+    {
+      "id": "vb-15",
+      "sortOrder": 15,
+      "characterId": "char-armature-wren",
+      "voiceId": "voice-zubenelgenubi",
+      "worldId": "world-s4-trailer",
+      "displayCharEn": "Armature Wren",
+      "voiceAlias": "Jaunty Brass Songbird (1:1 Lock)",
+      "traitAr": "خفيف وذكي ومؤنس (البديل: Rasalgethi)",
+      "traitEn": "Casual, Alert & Witty Companion (Alt: Rasalgethi)"
     }
   ],
   "worlds": [
@@ -10570,6 +10640,277 @@
           "attachments": []
         }
       ]
+    },
+    {
+      "id": "world-s4-trailer",
+      "worldNum": 25,
+      "slug": "season-4-trailer",
+      "folderName": "13_Season_4_The_Sculpted_Horizon/00_Season_4_Trailer",
+      "season": 4,
+      "episode": 0,
+      "isPublic": true,
+      "isFinale": false,
+      "titleAr": "الأفق المنحوت — إعلان الموسم الرابع",
+      "titleEn": "The Sculpted Horizon Awakens — Season 4 Trailer",
+      "genreAr": "تريلر الموسم الرابع",
+      "genreEn": "Season 4 Teaser",
+      "tagStyle": "tag-finale",
+      "mediumTag": "2D Ink × Stop-Motion Clay",
+      "visualStyleAr": "إعلان سينمائي يمزج الحبر الورقي ثنائي الأبعاد مع طين ستوب-موشن ملموس وأسلاك النحاس وخزف البيسك والكينتسوغي الذهبي.",
+      "visualStyleEn": "Cinematic Season 4 teaser uniting 2D cross-hatched ink cutouts with hand-sculpted terracotta stop-motion clay, brass wirecraft, bisque porcelain, and kintsugi gold.",
+      "loglineAr": "يمتدّ نبض الفنان من حافة اللوح الرقمي نحو دولاب النحت الخشبي، حيث يعبر فارس الحبر جسر السلك النحاسي ليلتقي بنحّاتة الطين وعصفور السلك في مواجهة سادن الخزف الأبدي.",
+      "loglineEn": "A luminous pulse leaves the awakened tablet for the studio sculpting wheel, drawing Ink Knight across a twisted brass wire span to meet Terra Sculptor and Armature Wren against The Porcelain Castellan.",
+      "durationSec": 63,
+      "durationBadge": "63s • 1080p S4",
+      "flowProjectId": "690200b8-e8b1-4951-bfa5-bdd932b249f3",
+      "flowProjectUrl": "https://flow.google.com/project/690200b8-e8b1-4951-bfa5-bdd932b249f3",
+      "flowSceneUrl": "https://flow.google.com/project/690200b8-e8b1-4951-bfa5-bdd932b249f3",
+      "assembledSceneName": "Season 4 Official Teaser Trailer",
+      "flowModel": "Omni 1.2 Flash • 1080p",
+      "archiveBiblePath": "13_Season_4_The_Sculpted_Horizon/00_Season_4_Trailer/01_World_Bible.md",
+      "archiveCharsPath": "13_Season_4_The_Sculpted_Horizon/00_Season_4_Trailer/02_Characters_and_Ingredients.md",
+      "archiveStoryboardPath": "13_Season_4_The_Sculpted_Horizon/00_Season_4_Trailer/03_Storyboard_and_Flow_Prompts.md",
+      "archiveFullVideoPath": "13_Season_4_The_Sculpted_Horizon/00_Season_4_Trailer/final/S4_Trailer_The_Sculpted_Horizon_Full_Film.mp4",
+      "archiveShortsVideoPath": "13_Season_4_The_Sculpted_Horizon/00_Season_4_Trailer/final/S4_Trailer_The_Sculpted_Horizon_Shorts_9x16.mp4",
+      "webFullVideoPath": "assets/videos/S4_Trailer_The_Sculpted_Horizon_Full_Film.mp4",
+      "webShortsVideoPath": "assets/videos/S4_Trailer_The_Sculpted_Horizon_Shorts_9x16.mp4",
+      "webPosterPath": "assets/images/posters/season-4-trailer.jpg",
+      "webFullSubArPath": "assets/subtitles/S4_Trailer_The_Sculpted_Horizon_Full_Film.ar.vtt",
+      "webFullSubEnPath": "assets/subtitles/S4_Trailer_The_Sculpted_Horizon_Full_Film.en.vtt",
+      "webShortsSubArPath": "assets/subtitles/S4_Trailer_The_Sculpted_Horizon_Shorts_9x16.ar.vtt",
+      "webShortsSubEnPath": "assets/subtitles/S4_Trailer_The_Sculpted_Horizon_Shorts_9x16.en.vtt",
+      "youtubeFullUrl": "https://youtu.be/fF1pPHC2ruw",
+      "youtubeShortsUrl": "https://youtube.com/shorts/-jvqRrhdopA",
+      "palettes": [
+        {
+          "sortOrder": 1,
+          "hexCode": "#C86442",
+          "labelEn": "Warm Kiln Terracotta",
+          "labelAr": "طين الفرن الدافئ",
+          "showOnCard": true
+        },
+        {
+          "sortOrder": 2,
+          "hexCode": "#2B4C7E",
+          "labelEn": "Deep Cobalt Glaze",
+          "labelAr": "طلاء الكوبالت العميق",
+          "showOnCard": true
+        },
+        {
+          "sortOrder": 3,
+          "hexCode": "#D4A24C",
+          "labelEn": "Gleaming Kintsugi Gold",
+          "labelAr": "ذهب الكينتسوغي المضيء",
+          "showOnCard": true
+        },
+        {
+          "sortOrder": 4,
+          "hexCode": "#E8E3D9",
+          "labelEn": "Chalky Bisque-Porcelain",
+          "labelAr": "الخزف الأبيض الجاف",
+          "showOnCard": true
+        }
+      ],
+      "visualRules": [
+        {
+          "ruleNum": 1,
+          "titleAr": "الخامة الثامنة: الطين اليدوي والأسلاك النحاسية وخزف الكينتسوغي",
+          "titleEn": "Eighth Medium: Hand-Sculpted Stop-Motion Clay & Bisque Porcelain",
+          "descriptionAr": "الحفاظ على بصمات الأصابع فوق طين التيراكوتا غير اللامع، وجدائل السلك النحاسي، وقناع البيسك الخزفي المغلق تماماً بلا حركة فم.",
+          "descriptionEn": "Authentic handmade thumbprints on matte terracotta clay, twisted brass wirecraft, and strictly rigid faceless sealed bisque-porcelain masks."
+        },
+        {
+          "ruleNum": 2,
+          "titleAr": "الصراع الفلسفي اللاعنفي وترمّيم الكينتسوغي",
+          "titleEn": "No-Gore Preservation vs. Living Kintsugi",
+          "descriptionAr": "منافسة فلسفية بين التجميد في قوالب الجبس الأبدية وبين المرونة والترميم بالذهب السائل بلا أي عنف.",
+          "descriptionEn": "Pure philosophical contrast between static eternal glaze molds and flexible living restoration veined with kintsugi gold."
+        }
+      ],
+      "scenes": [
+        {
+          "id": "s4t-s1",
+          "sceneNum": 1,
+          "titleAr": "الخطاف — يقظة دولاب النحت الدوّار",
+          "titleEn": "The Sculptor's Turntable Wakes",
+          "goalAr": "افتتاحية التريلر (Hook 0:00-0:05) — استمرار شعاع الفنان من حافة اللوح الرقمي نحو دولاب الطين",
+          "flowPrompt": "Dramatic slow macro push-in across the sunlit oak planks beside Sculptors_Turntable_Wheel, illuminated by warm golden-hour sunlight slanting strictly from the left conservatory window meeting soft cyan tablet edge glow, extreme macro studio detail, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. A fine golden-and-cyan light thread touches the rim of the motionless wooden turntable. The heavy iron wheel begins turning gently as damp terracotta spirals rise from rest. Warm terracotta dust shimmers brightly across the turning wooden rim. Off-screen warm memory narration speaks calmly: \"Beyond ink and glass, the studio clay still remembers the hand that shaped it.\" Voice Lock [The Maker's Echo -> Charon]: Consistent deep, warm nostalgic lower male voiceover (Charon), steady and reflective like an antique studio tape recording. (strictly off-screen disembodied antique studio tape voiceover with NO visible on-screen speaker figure); strictly off-screen disembodied voiceover with NO visible on-screen speaker figure. antique studio tape crackle, slow wooden turntable spin, soft wet clay thrum & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-charon",
+          "attachments": [
+            {
+              "type": "ingredient",
+              "refId": "ing-sculptors-turntable",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-charon",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s4t-s2",
+          "sceneNum": 2,
+          "titleAr": "عبور جسر السلك النحاسي (Save Bridge)",
+          "titleEn": "Crossing the Brass Wire Span",
+          "goalAr": "قطع مونتاجي — تمهيد جسر الإطار الأخير (Save frame bridge to S03)",
+          "flowPrompt": "Steady low-angle macro tracking shot spanning high across Brass_Wire_Bridge_Span between glowing tablet glass and clay, illuminated by warm golden-hour sunlight slanting strictly from the left studio window, ending on a clean stable pose bridging smoothly to the next shot, tiny finger-sized macro scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned at CENTER facing camera, lean young warrior proportions strictly NOT chibi Ink Knight (tiny finger-sized 2D black-ink cross-hatched paper cutout with crisp die-cut cream-paper border, bare-headed with short spiky black-ink hair and strictly NO hood and NO helmet, two glowing solid-white eyes and subtle drawn mouth, light cross-hatched ink tunic with belt and knee boots, fluttering tattered paper-strip cape, wielding a metallic fountain-pen-nib sword; flat 2D ink texture casting real shadow); strictly two hands, natural anatomy: right hand balances his metallic fountain-pen-nib sword horizontally for poise while left hand steadies his fluttering tattered paper-strip cape beside his inked belt. Ink Knight steps bravely from the glowing glass bezel onto the twisted brass wire span. He strides steadily along the braided copper strands above dark oak grain. He pauses at the bridge midpoint facing forward cleanly ready for continuation. Audio Lock: Strictly NO spoken dialogue, NO human voices, NO gibberish speech — metallic fountain-pen tap on twisted brass wire, taut copper bridge hum, soft paper boot steps foley effects ONLY, strictly NO background music.",
+          "voiceId": null,
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-ink-knight",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-brass-wire-bridge",
+              "flowTab": "Images"
+            }
+          ]
+        },
+        {
+          "id": "s4t-s3",
+          "sceneNum": 3,
+          "titleAr": "نداء الحبر فوق العتبة الطينية (Last-Frame Bridge)",
+          "titleEn": "Ink Calls Across the Clay Horizon",
+          "goalAr": "Last-Frame Bridge من المشهد 2",
+          "flowPrompt": "Gentle lateral macro dolly-in continuing smoothly along Brass_Wire_Bridge_Span toward the rising terracotta workshop, continuing seamlessly from the final frame of S02, illuminated by warm golden-hour sunlight slanting strictly from the left studio window, tiny finger-sized macro scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned at CENTER facing right, lean young warrior proportions strictly NOT chibi Ink Knight (tiny finger-sized 2D black-ink cross-hatched paper cutout with crisp die-cut cream-paper border, bare-headed with short spiky black-ink hair and strictly NO hood and NO helmet, two glowing solid-white eyes and subtle drawn mouth, light cross-hatched ink tunic with belt and knee boots, fluttering tattered paper-strip cape, wielding a metallic fountain-pen-nib sword; flat 2D ink texture casting real shadow); strictly two hands, natural anatomy: right hand points his metallic fountain-pen-nib sword toward the distant clay horizon while left hand grips a glowing golden-cyan wire strand steadily. Continuing seamlessly from the poised bridge midpoint stance. Ink Knight leans forward eagerly as warm terracotta dust drifts past him. His glowing solid-white eyes lock brightly onto the sunlit turntable ahead. Ink Knight speaks clearly: \"Look ahead! Even raw clay is waking up to fight for our studio!\" Voice Lock [Ink Knight -> Fenrir]: Consistent passionate, brave lower-middle male voice (Fenrir), heroic and determined. (subtle expressive 2D hand-drawn ink mouth lip-sync while his short spiky black-ink hair and two glowing solid-white eyes stay bright); ONLY Ink Knight speaks in this shot. vibrant brass wire ring, crisp paper cape flutter & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-fenrir",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-ink-knight",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-brass-wire-bridge",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-fenrir",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s4t-s4",
+          "sceneNum": 4,
+          "titleAr": "ظهور نحّاتة الطين",
+          "titleEn": "Enter Terra Sculptor",
+          "goalAr": "قطع مونتاجي — تقديم بطلة الطين نحّاتة الطين",
+          "flowPrompt": "Steady medium macro hero orbit atop the damp clay crest of Sculptors_Turntable_Wheel, illuminated by warm golden-hour sunlight slanting strictly from the left studio window, tiny finger-sized stop-motion macro scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned at CENTER facing camera, tiny finger-sized stop-motion hand-sculpted terracotta clay heroine Terra Sculptor (visible authentic handmade thumbprint ridges and matte warm kiln terracotta-ochre clay texture with strictly NO glossy plastic 3D cartoon skin, braided raw terracotta clay hair pinned with two miniature twisted brass sculpting loops, expressive hand-sculpted clay face with warm cobalt-glaze oval eyes and subtle sculpted clay mouth, cream linen sculptor apron stitched over a burnt-sienna clay tunic with deep cobalt ceramic glaze shoulder trim, rolled clay sleeves, sturdy sculpted clay boots, wielding a miniature double-ended wooden-and-brass ribbon-loop sculpting tool; tactile handmade stop-motion clay aesthetic casting real shadow); strictly two hands, natural anatomy: right hand sweeps her miniature wooden-and-brass ribbon-loop sculpting tool in a graceful clay arc while left hand cradles a glowing ribbon of soft damp terracotta clay steadily. Terra Sculptor rises cleanly beside a curling clay ribbon on the wooden turntable. She carves a smooth spiral bridge with crisp thumbprint stop-motion motion. She smiles warmly toward camera with her sculpting tool raised. Terra Sculptor speaks clearly: \"Nothing stays frozen while warm hands keep shaping the clay!\" Voice Lock [Terra Sculptor -> Pulcherrima]: Consistent warm, forward expressive female voice (Pulcherrima), grounded and courageous with subtle stop-motion clay lip-sync. (subtle stop-motion hand-sculpted clay mouth lip-sync preserving authentic handmade thumbprint clay texture); ONLY Terra Sculptor speaks in this shot. soft wet clay carving scrape, warm linen apron rustle, wooden turntable spin & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-pulcherrima",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-terra-sculptor",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-sculptors-turntable",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-pulcherrima",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s4t-s5",
+          "sceneNum": 5,
+          "titleAr": "تحليق عصفور السلك النحاسي",
+          "titleEn": "Flight of the Armature Wren",
+          "goalAr": "قطع مونتاجي — تقديم المرافق عصفور السلك النحاسي",
+          "flowPrompt": "Agile steady lateral macro tracking shot perched lightly atop a gleaming coil of Brass_Wire_Bridge_Span, illuminated by warm golden-hour sunlight slanting strictly from the left studio window, thumb-sized wire-craft miniature scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned at CENTER facing left, thumb-sized tactile hand-twisted antique brass-wire songbird companion Armature Wren (coiled brass armature wire frame wrapping a warm natural sculpted cork chest core, two tiny bright amber glass-bead eyes, articulated burnished hammered copper-bronze foil feather wings, slender wire legs perched or fluttering deftly, neat curved brass-wire beak with strictly zero human mouth and zero human hands; realistic tactile wire-craft miniature casting crisp metallic shadows). Armature Wren hops swiftly onto a sun-gilded coil of twisted brass wire. He spreads his hammered copper-bronze foil wings and tilts his amber glass-bead eyes. He darts smoothly upward trailing warm copper light glints. Armature Wren speaks clearly: \"Quick, over the wire! The white plaster molds are closing in below!\" Voice Lock [Armature Wren -> Zubenelgenubi]: Consistent casual, warm jaunty companion voice (Zubenelgenubi), alert and witty beside his curved brass-wire beak without human lip warping. (warm jaunty voice beside his neat curved brass-wire beak with strictly zero human mouth warping and zero human hands); ONLY Armature Wren speaks in this shot. springy brass-wire perch ping, crisp hammered copper foil wing flutter & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-zubenelgenubi",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-armature-wren",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-brass-wire-bridge",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-zubenelgenubi",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s4t-s6",
+          "sceneNum": 6,
+          "titleAr": "ظهور سادن الخزف في قبو القوالب",
+          "titleEn": "The Porcelain Castellan",
+          "goalAr": "قطع مونتاجي — ظهور خصم الموسم الرابع الفلسفي سادن الخزف",
+          "flowPrompt": "Imposing slow low-angle macro push-in standing tall inside the shadowed arches of Plaster_Mold_Vault, illuminated by cool chalky plaster-white ambient glow meeting warm kintsugi-gold floor reflections, tall monumental sculptural scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned at CENTER facing camera, tall monumental ceramic sculpture construct Porcelain Castellan crafted from interlocking smooth matte white bisque-porcelain armor plates veined with thin gleaming kintsugi-gold mineral seams and rotating antique brass caliper rings orbiting behind his shoulders, wearing a strictly rigid faceless eyeless mouthless full-head sealed smooth white bisque-porcelain mask completely enclosing eyes, nose, lips, and chin (ZERO exposed human skin, eyes, nose, lips, or chin; strictly NOT an open-face half-mask) crossed delicately by one thin gleaming kintsugi-gold seam with strictly zero mouth movement, draped in a heavy sculpted fluted chalky plaster-white ceramic mantle, wielding a tall ornate brass-and-porcelain Kiln Caliper Staff; strictly two hands, natural anatomy: right hand plants his tall ornate brass-and-porcelain Kiln Caliper Staff firmly upright while left hand raises two floating chalky plaster-white half-shell molds steadily into alignment. Towering white plaster mold arches frame The Porcelain Castellan in still symmetry. His antique brass caliper rings rotate slowly behind his shoulders without disturbing his rigid sealed mask. A crisp seam of kintsugi gold gleams quietly across his motionless porcelain faceplate. The Porcelain Castellan speaks clearly: \"Unfired work crumbles to dust. Only the eternal glaze preserves perfection.\" Voice Lock [The Porcelain Castellan -> Algieba]: Consistent smooth, composed baritone male voice (Algieba), authoritative and timeless behind his motionless sealed bisque-porcelain mask. (smooth authoritative resonance behind his motionless full-head sealed matte white bisque-porcelain mask with strictly zero mouth movement); ONLY The Porcelain Castellan speaks in this shot. deep hollow bisque-porcelain chime, rotating brass caliper gear click, quiet plaster dust settle & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-algieba",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-porcelain-castellan",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-plaster-mold-vault",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-algieba",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s4t-s7",
+          "sceneNum": 7,
+          "titleAr": "التحام الحبر والطين حول إزميل الكينتسوغي (Save Bridge)",
+          "titleEn": "Ink and Clay Forge the Living Chisel",
+          "goalAr": "قطع مونتاجي — تمهيد جسر الإطار الأخير (Save frame bridge to S08)",
+          "flowPrompt": "Dynamic heroic lateral macro tracking shot flanking Kintsugi_Living_Chisel resting on dark oiled walnut wood, illuminated by warm golden-hour sunlight slanting strictly from the left studio window with radiant kintsugi-gold highlights, ending on a clean stable pose bridging smoothly to the next shot, tiny finger-sized macro scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned on the LEFT side facing right, lean young warrior proportions strictly NOT chibi Ink Knight (tiny finger-sized 2D black-ink cross-hatched paper cutout with crisp die-cut cream-paper border, bare-headed with short spiky black-ink hair and strictly NO hood and NO helmet, two glowing solid-white eyes and subtle drawn mouth, light cross-hatched ink tunic with belt and knee boots, fluttering tattered paper-strip cape, wielding a metallic fountain-pen-nib sword; flat 2D ink texture casting real shadow); strictly two hands, natural anatomy: right hand raises his metallic fountain-pen-nib sword cleanly toward the chisel core while left hand braces steadily beside the oiled walnut edge. Positioned on the RIGHT side facing left, tiny finger-sized stop-motion hand-sculpted terracotta clay heroine Terra Sculptor (visible authentic handmade thumbprint ridges and matte warm kiln terracotta-ochre clay texture with strictly NO glossy plastic 3D cartoon skin, braided raw terracotta clay hair pinned with two miniature twisted brass sculpting loops, expressive hand-sculpted clay face with warm cobalt-glaze oval eyes and subtle sculpted clay mouth, cream linen sculptor apron stitched over a burnt-sienna clay tunic with deep cobalt ceramic glaze shoulder trim, rolled clay sleeves, sturdy sculpted clay boots, wielding a miniature double-ended wooden-and-brass ribbon-loop sculpting tool; tactile handmade stop-motion clay aesthetic casting real shadow); strictly two hands, natural anatomy: right hand channels glowing kintsugi-gold lacquer with her wooden-and-brass sculpting tool while left hand steadies the carved handle of the Kintsugi Living Chisel. Ink Knight and Terra Sculptor brace on opposite sides of the ornate hybrid chisel. Charcoal ink sparks and liquid kintsugi gold spiral upward along the blade edge in peaceful harmony. A pure circular golden-and-cyan vortex blooms cleanly above the chisel center. Audio Lock: Strictly NO spoken dialogue, NO human voices, NO gibberish speech — resonant metal chisel ring, crisp ink-nib spark, warm liquid kintsugi gold shimmer foley effects ONLY, strictly NO background music.",
+          "voiceId": null,
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-ink-knight",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-terra-sculptor",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-kintsugi-living-chisel",
+              "flowTab": "Images"
+            }
+          ]
+        },
+        {
+          "id": "s4t-s8",
+          "sceneNum": 8,
+          "titleAr": "ختام الإعلان النظيف لشارة Sketchic.net (Last-Frame Bridge)",
+          "titleEn": "Season 4 Begins",
+          "goalAr": "Last-Frame Bridge من المشهد 7 (Anti-Cutaway Macro Lock)",
+          "flowPrompt": "Calm slow vertical crane pull-back pulling peacefully upward over the glowing kintsugi-gold and neon-cyan vortex above dark oiled walnut, continuing seamlessly from the final frame of S07, illuminated by serene twilight gold-and-cobalt studio glow leaving dark slate negative space across the upper-center two-thirds, extreme macro studio end-slate, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Continuing seamlessly from the glowing kintsugi-gold spiral above the walnut wood. Golden clay embers and cyan sparkles drift calmly upward across clean negative space. Tranquil uncluttered dark twilight horizon cleanly centered for downstream FFmpeg branding. Audio Lock: Strictly NO spoken dialogue, NO human voices, NO gibberish speech — tranquil resonant bronze chime fading into warm wooden studio silence foley effects ONLY, strictly NO background music.",
+          "voiceId": null,
+          "attachments": []
+        }
+      ]
     }
   ],
   "characters": [
@@ -10892,6 +11233,87 @@
       "vaultFullBodyPath": "00_Canon_Vault/Characters_Cards/Season_3/Cursor_Wisp_4Panel_Sheet.png",
       "vaultLegacyCardPath": null,
       "mouthSyncRuleEn": "Mouthless optical-lantern spirit: translucent golden core spark and two sky-cyan optical dot eyes brighten expressively with zero warped human mouth."
+    },
+    {
+      "id": "char-terra-sculptor",
+      "cardOrder": 40,
+      "slug": "terra-sculptor",
+      "primaryWorldId": "world-s4-trailer",
+      "voiceId": "voice-pulcherrima",
+      "isPublic": true,
+      "roleKey": "roleHeroine",
+      "roleAr": "نحّاتة الطين الحيّ",
+      "roleEn": "Clay Sculptor Heroine",
+      "nameAr": "نحّاتة الطين",
+      "nameEn": "Terra Sculptor",
+      "shortNameEn": "The Sculpted Horizon",
+      "badgeStyle": "badge-gold",
+      "mediumEn": "Hand-Sculpted Stop-Motion Terracotta Clay",
+      "flowTab": "Characters",
+      "characterInfoEn": "Terra Sculptor (@Terra_Sculptor) — Voice: Pulcherrima custom (1:1 Lock, fallback Achernar). Tiny finger-sized stop-motion hand-sculpted terracotta clay heroine with visible handmade thumbprint ridges and matte warm kiln terracotta-ochre clay texture (strictly NO glossy plastic), braided clay hair pinned with miniature twisted brass sculpting loops, cobalt-glaze oval eyes, cream linen sculptor apron over burnt-sienna clay tunic with deep cobalt ceramic glaze shoulder trim, sturdy clay boots, wielding a wooden-and-brass ribbon-loop sculpting tool. Speech: subtle stop-motion clay lip-sync.",
+      "descriptionAr": "بطلة النحت الطيني بحجم الإصبع بملمس بصمات اليد الأصيل ومريلة الكتان وإزميل الخشب والنحاس.",
+      "descriptionEn": "Tiny finger-sized stop-motion hand-sculpted terracotta clay heroine with visible handmade thumbprints, cream linen apron, and wooden-and-brass sculpting tool.",
+      "portraitPrompt": "Create only 1 portrait image in 3:4 aspect ratio using Nano Banana 2.1 (0 credits). Studio close-up portrait of ONLY Terra Sculptor — tiny finger-sized stop-motion hand-sculpted terracotta clay heroine with visible authentic handmade thumbprint ridges and matte warm kiln terracotta-ochre clay texture (strictly NO glossy plastic 3D cartoon skin), braided raw terracotta clay hair pinned with two miniature twisted brass sculpting loops, expressive hand-sculpted clay face with warm cobalt-glaze oval eyes and subtle gentle clay smile, cream linen sculptor apron collar stitched over a burnt-sienna clay tunic with deep cobalt ceramic glaze shoulder trim — centered cleanly against a smooth uniform softly blurred neutral warm slate studio backdrop, soft even lighting, strictly NO text, NO labels, NO watermarks, 3:4.",
+      "bodyPrompt": "Create only 1 horizontal 16:9 character turnaround sheet using Nano Banana 2.1 (0 credits) on a uniform flat pale cool-grey matte backdrop with clear separation gaps showing ONLY Terra Sculptor in four poses from left to right: (1) large head-and-shoulders close-up bust showing authentic handmade thumbprint ridges on matte terracotta clay and cobalt-glaze eyes, (2) full-body front hero stance holding her miniature double-ended wooden-and-brass ribbon-loop sculpting tool upright, (3) clean full-body left side profile showing braided terracotta clay hair with brass loops and cream linen sculptor apron over burnt-sienna tunic with cobalt trim, and (4) full-body back view showing rolled clay sleeves and sculpted clay boots; strictly tactile handmade stop-motion clay aesthetic, NO glossy plastic, NO text, NO labels, NO shadows touching neighbors, 16:9.",
+      "continuityPrefix": "Hybrid 2D/3D cinematic frame from Sketchic Universe. @Terra_Sculptor: tiny finger-sized stop-motion hand-sculpted matte terracotta clay heroine with handmade thumbprint ridges, braided clay hair with brass loops, cobalt-glaze eyes, cream linen apron over burnt-sienna tunic with cobalt trim, wooden-and-brass sculpting tool.",
+      "vaultPortraitPath": "00_Canon_Vault/Characters_Cards/Season_4/Terra_Sculptor_Portrait.png",
+      "vaultFullBodyPath": "00_Canon_Vault/Characters_Cards/Season_4/Terra_Sculptor_4Panel_Sheet.png",
+      "vaultLegacyCardPath": null,
+      "mouthSyncRuleEn": "Subtle stop-motion hand-sculpted clay mouth lip-sync preserving authentic handmade thumbprint clay texture."
+    },
+    {
+      "id": "char-porcelain-castellan",
+      "cardOrder": 41,
+      "slug": "porcelain-castellan",
+      "primaryWorldId": "world-s4-trailer",
+      "voiceId": "voice-algieba",
+      "isPublic": true,
+      "roleKey": "roleAntagonist",
+      "roleAr": "سادن الخزف والقوالب",
+      "roleEn": "Keeper of Eternal Glaze",
+      "nameAr": "سادن الخزف",
+      "nameEn": "The Porcelain Castellan",
+      "shortNameEn": "The Sculpted Horizon",
+      "badgeStyle": "badge-indigo",
+      "mediumEn": "Matte Bisque-Porcelain & Kintsugi Brass Construct",
+      "flowTab": "Characters",
+      "characterInfoEn": "The Porcelain Castellan (@Porcelain_Castellan) — Voice: Algieba custom (1:1 Lock, fallback Sadaltager). Tall monumental ceramic sculpture construct crafted from smooth matte white bisque-porcelain armor plates veined with gleaming kintsugi-gold seams, rotating antique brass caliper rings behind shoulders, heavy fluted chalky plaster-white ceramic mantle, wielding a brass-and-porcelain Kiln Caliper Staff. MASK LOCK: Strictly rigid faceless eyeless mouthless full-head sealed white bisque-porcelain mask completely enclosing eyes, nose, lips, and chin (ZERO exposed human skin; strictly NOT an open-face half-mask) with zero mouth movement during speech.",
+      "descriptionAr": "خصم الموسم الرابع الفلسفي؛ مجسّم خزفي أبيض مغلق الرأس تماماً بعرق كينتسوغي ذهبي واحد وحلقات فرجار نحاسية دوّارة.",
+      "descriptionEn": "Tall monumental bisque-porcelain construct veiled behind a strictly rigid faceless eyeless mouthless sealed white mask crossed by one thin kintsugi-gold seam, orbiting brass caliper rings, and Kiln Caliper Staff.",
+      "portraitPrompt": "Create only 1 portrait image in 3:4 aspect ratio using Nano Banana 2.1 (0 credits). Cinematic macro studio portrait of ONLY The Porcelain Castellan — tall monumental ceramic sculpture construct crafted from smooth matte white bisque-porcelain armor plates veined with thin gleaming kintsugi-gold mineral seams and rotating antique brass caliper rings framing behind his shoulders, wearing a strictly rigid faceless eyeless mouthless full-head sealed smooth white bisque-porcelain mask completely enclosing eyes, nose, lips, and chin (ZERO exposed human skin, eyes, nose, lips, or chin; strictly NOT an open-face half-mask) crossed delicately by one thin gleaming kintsugi-gold seam, draped in a sculpted chalky plaster-white ceramic mantle collar — centered against a uniform dark smoked-slate backdrop, strictly rigid mask with zero mouth, NO text, NO watermarks, 3:4.",
+      "bodyPrompt": "Create only 1 horizontal 16:9 character turnaround sheet using Nano Banana 2.1 (0 credits) on a uniform flat pale cool-grey matte backdrop with clear separation gaps showing ONLY The Porcelain Castellan in four poses from left to right: (1) large head-and-shoulders close-up bust of his strictly eyeless mouthless full-head sealed matte white bisque-porcelain mask crossed by one thin kintsugi-gold seam with antique brass caliper halo behind shoulders, (2) full-body front monumental stance holding his tall ornate brass-and-porcelain Kiln Caliper Staff vertically, (3) clean full-body left side profile showing interlocking bisque-porcelain armor plates and heavy fluted chalky plaster-white ceramic mantle, and (4) full-body back view showing rotating antique brass caliper rings behind his shoulders; strictly family-friendly sculptural construct, NO exposed skin, NO text, NO labels, 16:9.",
+      "continuityPrefix": "Hybrid 2D/3D cinematic frame from Sketchic Universe. @Porcelain_Castellan: tall monumental matte white bisque-porcelain construct with thin kintsugi-gold seams, strictly rigid faceless eyeless mouthless full-head sealed mask (ZERO exposed skin), rotating brass caliper rings, Kiln Caliper Staff.",
+      "vaultPortraitPath": "00_Canon_Vault/Characters_Cards/Season_4/Porcelain_Castellan_Portrait.png",
+      "vaultFullBodyPath": "00_Canon_Vault/Characters_Cards/Season_4/Porcelain_Castellan_4Panel_Sheet.png",
+      "vaultLegacyCardPath": null,
+      "mouthSyncRuleEn": "Strictly rigid faceless eyeless mouthless full-head sealed smooth white bisque-porcelain mask with zero mouth movement during speech."
+    },
+    {
+      "id": "char-armature-wren",
+      "cardOrder": 42,
+      "slug": "armature-wren",
+      "primaryWorldId": "world-s4-trailer",
+      "voiceId": "voice-zubenelgenubi",
+      "isPublic": true,
+      "roleKey": "roleCompanion",
+      "roleAr": "مرشد السلك النحاسي",
+      "roleEn": "Brass Armature Songbird",
+      "nameAr": "عصفور السلك النحاسي",
+      "nameEn": "Armature Wren",
+      "shortNameEn": "The Sculpted Horizon",
+      "badgeStyle": "badge-teal",
+      "mediumEn": "Twisted Brass Armature Wire, Cork & Copper Foil",
+      "flowTab": "Characters",
+      "characterInfoEn": "Armature Wren (@Armature_Wren) — Voice: Zubenelgenubi custom (1:1 Lock, fallback Rasalgethi). Thumb-sized tactile hand-twisted antique brass-wire songbird wrapping a warm sculpted cork chest core, two tiny bright amber glass-bead eyes, articulated burnished hammered copper-bronze foil feather wings, slender wire legs, neat curved brass-wire beak with strictly zero human mouth and zero human hands.",
+      "descriptionAr": "مرافق بحجم الإبهام مصنوع من السلك النحاسي المجدول وقلب الفلين وأجنحة الرقائق البرونزية المطروقة بلا فم أو أيدٍ بشرية.",
+      "descriptionEn": "Thumb-sized hand-twisted antique brass-wire songbird wrapping a sculpted cork chest core with amber glass-bead eyes, hammered copper-bronze foil wings, and curved brass-wire beak.",
+      "portraitPrompt": "Create only 1 portrait image in 3:4 aspect ratio using Nano Banana 2.1 (0 credits). Studio close-up of ONLY Armature Wren — thumb-sized tactile hand-twisted antique brass-wire songbird companion with coiled brass armature wire frame wrapping a warm natural sculpted cork chest core, two tiny bright amber glass-bead eyes, articulated burnished hammered copper-bronze foil feather crest and wing shoulders, and a neat curved brass-wire beak with strictly zero human mouth and zero human hands — centered cleanly against a smooth uniform softly blurred neutral dark charcoal-slate backdrop, even studio lighting, strictly NO text, NO labels, NO clutter, 3:4.",
+      "bodyPrompt": "Create only 1 horizontal 16:9 character turnaround sheet using Nano Banana 2.1 (0 credits) on a uniform flat pale cool-grey matte backdrop with clear separation gaps showing ONLY Armature Wren in four poses from left to right: (1) large close-up bust showing coiled brass-wire head, cork chest texture, amber glass-bead eyes, and curved brass-wire beak, (2) front symmetrical perched stance with articulated burnished hammered copper-bronze foil feather wings slightly spread, (3) clean left side glide profile showing slender wire legs and woven copper tail feathers, and (4) top-back hover view showing symmetrical hammered copper-bronze foil wings and twisted brass armature spine; strictly NO human hands, NO human mouth, NO text, NO labels, 16:9.",
+      "continuityPrefix": "Hybrid 2D/3D cinematic frame from Sketchic Universe. @Armature_Wren: thumb-sized coiled antique brass-wire songbird with sculpted cork chest core, bright amber glass-bead eyes, hammered copper-bronze foil wings, curved brass-wire beak, strictly zero human mouth and zero human hands.",
+      "vaultPortraitPath": "00_Canon_Vault/Characters_Cards/Season_4/Armature_Wren_Portrait.png",
+      "vaultFullBodyPath": "00_Canon_Vault/Characters_Cards/Season_4/Armature_Wren_4Panel_Sheet.png",
+      "vaultLegacyCardPath": null,
+      "mouthSyncRuleEn": "Zero human mouth or lip warping: lively voice resonates cleanly beside his neat curved brass-wire beak."
     }
   ],
   "ingredients": [
@@ -11388,6 +11810,158 @@
       "descriptionEn": "Wide sunlit conservatory oak desk where charcoal sketchbooks, gold embroidery, stained glass, origami, and the Awakened Drawing Tablet coexist in radiant harmony.",
       "referencePrompt": "Wide panoramic golden-and-twilight sunlit conservatory artist oak desk where hand-drawn charcoal sketchbooks, embroidered golden thread paths, colorful stained-glass arches, origami towers, and the luminous awakened Digital Drawing Tablet coexist in radiant collaborative glow, dust motes and vector sparkles dancing harmoniously together, strictly NO text, 16:9.",
       "vaultPlatePath": "00_Canon_Vault/Ingredients_Plates/Season_3/Open_Hybrid_Studio_Desk.png"
+    },
+    {
+      "id": "ing-sculptors-turntable",
+      "cardOrder": 43,
+      "slug": "sculptors-turntable-wheel",
+      "primaryWorldId": "world-s4-trailer",
+      "isPublic": true,
+      "category": "landmark",
+      "roleKey": "roleLandmark",
+      "roleAr": "دولاب النحت الدوّار",
+      "roleEn": "Turntable Threshold",
+      "nameAr": "دولاب النحت الدوّار",
+      "nameEn": "Sculptor's Turntable Wheel",
+      "badgeStyle": "badge-gold",
+      "flowTab": "Images",
+      "descriptionAr": "دولاب النحت الخشبي والحديدي العتيق حيث تستيقظ خامة الطين بجانب اللوح الرقمي.",
+      "descriptionEn": "Weathered oak-and-iron sculpting turntable wheel beside open sketchbooks and the tablet edge.",
+      "referencePrompt": "Macro photorealistic studio shot of a weathered antique oak and cast-iron Sculptor's Turntable Wheel resting beside open charcoal sketchbooks and the glowing glass corner of a drawing tablet at twilight, damp warm kiln terracotta-ochre clay spirals and coiled antique brass armature wire resting on the wheel rim, warm golden-hour sunlight slanting from the left conservatory window, strictly NO characters, strictly NO text or watermarks, 16:9.",
+      "vaultPlatePath": "00_Canon_Vault/Ingredients_Plates/Season_4/Sculptors_Turntable_Wheel.png"
+    },
+    {
+      "id": "ing-brass-wire-bridge",
+      "cardOrder": 44,
+      "slug": "brass-wire-bridge-span",
+      "primaryWorldId": "world-s4-trailer",
+      "isPublic": true,
+      "category": "bridge",
+      "roleKey": "rolePortal",
+      "roleAr": "جسر السلك النحاسي",
+      "roleEn": "Wire Span Bridge",
+      "nameAr": "جسر السلك النحاسي",
+      "nameEn": "Brass Wire Bridge Span",
+      "badgeStyle": "badge-teal",
+      "flowTab": "Images",
+      "descriptionAr": "سلك تسليح مجدول يربط بين زجاج اللوح الرقمي وطاولة الطين.",
+      "descriptionEn": "Hand-twisted brass armature wire bridge spanning between the glass tablet and terracotta turntable.",
+      "referencePrompt": "Dramatic macro studio shot of a taut hand-twisted antique brass armature wire bridge braided with burnished hammered copper-bronze strands spanning diagonally between the luminous sky-cyan glass corner of an open drawing tablet and a damp warm terracotta sculpting turntable atop dark oak planks, crisp metallic and glass reflections, strictly NO characters, strictly NO text, 16:9.",
+      "vaultPlatePath": "00_Canon_Vault/Ingredients_Plates/Season_4/Brass_Wire_Bridge_Span.png"
+    },
+    {
+      "id": "ing-plaster-mold-vault",
+      "cardOrder": 45,
+      "slug": "plaster-mold-vault",
+      "primaryWorldId": "world-s4-trailer",
+      "isPublic": true,
+      "category": "threat",
+      "roleKey": "roleThreat",
+      "roleAr": "قبو القوالب الجبسية",
+      "roleEn": "Plaster Mold Threat",
+      "nameAr": "قبو القوالب الجبسية",
+      "nameEn": "The Plaster Mold Vault",
+      "badgeStyle": "badge-indigo",
+      "flowTab": "Images",
+      "descriptionAr": "خزائن قوالب جبسية متناظرة تلتقط الأعمال غير المفخورة لتجميد حركتها.",
+      "descriptionEn": "Symmetrical chalky plaster-white half-shell molds and bisque pedestals seeking static permanence.",
+      "referencePrompt": "Atmospheric architectural macro shot inside a towering shadowy artist studio shelf lined with symmetrical chalky plaster-white half-shell sculpture molds and matte unglazed bisque-porcelain pedestals, cold pale chalky plaster-white dust motes drifting across antique brass calipers, subtle gleaming kintsugi-gold floor grid seams, strictly NO characters, strictly NO text, 16:9.",
+      "vaultPlatePath": "00_Canon_Vault/Ingredients_Plates/Season_4/Plaster_Mold_Vault.png"
+    },
+    {
+      "id": "ing-kintsugi-living-chisel",
+      "cardOrder": 46,
+      "slug": "kintsugi-living-chisel",
+      "primaryWorldId": "world-s4-trailer",
+      "isPublic": true,
+      "category": "relic",
+      "roleKey": "roleUnityArtifact",
+      "roleAr": "إزميل الكينتسوغي الحي",
+      "roleEn": "Living Kintsugi Relic",
+      "nameAr": "إزميل الكينتسوغي الحي",
+      "nameEn": "The Living Kintsugi Chisel",
+      "badgeStyle": "badge-gold",
+      "flowTab": "Images",
+      "descriptionAr": "إزميل النحت الهجين المرمّم بعروق الذهب السائل وخيوط النور.",
+      "descriptionEn": "Hybrid sculpting chisel merging carved oak, golden embroidery cord, neon veins, and liquid kintsugi-gold.",
+      "referencePrompt": "Extreme macro hero relic shot of an ornate hybrid sculptor chisel resting on dark oiled walnut wood: hand-carved warm terracotta-and-oak handle wrapped in braided golden embroidery thread, burnished hammered copper-bronze ferrule pulsing with neon-cyan vector light veins, and a beveled steel-and-glass blade edge glowing with liquid gleaming kintsugi-gold lacquer, strictly NO characters, strictly NO text, 16:9.",
+      "vaultPlatePath": "00_Canon_Vault/Ingredients_Plates/Season_4/Kintsugi_Living_Chisel.png"
+    },
+    {
+      "id": "ing-cobalt-glaze-basin",
+      "cardOrder": 47,
+      "slug": "cobalt-glaze-basin",
+      "primaryWorldId": "world-s4-trailer",
+      "isPublic": true,
+      "category": "threat",
+      "roleKey": "roleThreat",
+      "roleAr": "حوض طلاء الكوبالت",
+      "roleEn": "Cobalt Glaze Hazard",
+      "nameAr": "حوض طلاء الكوبالت",
+      "nameEn": "The Cobalt Glaze Basin",
+      "badgeStyle": "badge-indigo",
+      "flowTab": "Images",
+      "descriptionAr": "حوض طلاء كوبالت خزفي عميق يعكس الطبقات ويهدد بتصلّب الخيوط.",
+      "descriptionEn": "Wide stoneware bowl of mirror-smooth deep cobalt ceramic glaze liquid.",
+      "referencePrompt": "Macro cinematic studio shot of a wide stoneware mixing bowl filled with mirror-smooth deep cobalt ceramic glaze liquid resting beside wooden sculpting ribs and stoneware jars, cool sapphire-cobalt reflections shimmering across wet clay rims, strictly NO characters, strictly NO text, 16:9.",
+      "vaultPlatePath": "00_Canon_Vault/Ingredients_Plates/Season_4/Cobalt_Glaze_Basin.png"
+    },
+    {
+      "id": "ing-woodblock-relief-canyon",
+      "cardOrder": 48,
+      "slug": "woodblock-relief-canyon",
+      "primaryWorldId": "world-s4-trailer",
+      "isPublic": true,
+      "category": "landmark",
+      "roleKey": "roleLandmark",
+      "roleAr": "أخدود الحفر الخشبي",
+      "roleEn": "Woodblock Canyon",
+      "nameAr": "أخدود الحفر الخشبي",
+      "nameEn": "Woodblock Relief Canyon",
+      "badgeStyle": "badge-ink",
+      "flowTab": "Images",
+      "descriptionAr": "أخاديد محفورة في ألواح خشب الكرز تعبرها الظلال وبرادة الخشب.",
+      "descriptionEn": "Carved cherry-wood relief printing blocks forming miniature terraced shadow canyons.",
+      "referencePrompt": "Deep-perspective macro shot along carved cherry-wood relief printing blocks forming miniature terraced canyons lined with crisp wood-grain ridges, fine golden wood shavings, and warm amber lantern reflections cutting dramatic shadows across carved ink grooves, strictly NO characters, strictly NO text, 16:9.",
+      "vaultPlatePath": "00_Canon_Vault/Ingredients_Plates/Season_4/Woodblock_Relief_Canyon.png"
+    },
+    {
+      "id": "ing-kiln-ember-archway",
+      "cardOrder": 49,
+      "slug": "kiln-ember-archway",
+      "primaryWorldId": "world-s4-trailer",
+      "isPublic": true,
+      "category": "portal",
+      "roleKey": "rolePortal",
+      "roleAr": "قوس جمر الفرن العتيق",
+      "roleEn": "Kiln Ember Archway",
+      "nameAr": "قوس جمر الفرن العتيق",
+      "nameEn": "The Kiln Ember Archway",
+      "badgeStyle": "badge-ruby",
+      "flowTab": "Images",
+      "descriptionAr": "بوابة فرن الخزف الحراري حيث تتلاقى حرارة التشكيل مع برودة القوالب.",
+      "descriptionEn": "Refractory firebrick studio kiln archway contrasting warm terracotta embers and white porcelain.",
+      "referencePrompt": "Monumental macro architectural shot inside an antique refractory firebrick studio kiln archway contrasting warm amber-terracotta glowing embers on the left against cool chalky plaster-white porcelain shelves and brass temperature gauges on the right, family-friendly craft atmosphere, strictly NO characters, strictly NO text, 16:9.",
+      "vaultPlatePath": "00_Canon_Vault/Ingredients_Plates/Season_4/Kiln_Ember_Archway.png"
+    },
+    {
+      "id": "ing-unfired-atelier-panorama",
+      "cardOrder": 50,
+      "slug": "unfired-atelier-panorama",
+      "primaryWorldId": "world-s4-trailer",
+      "isPublic": true,
+      "category": "environment",
+      "roleKey": "roleSanctuary",
+      "roleAr": "بانوراما المرسم غير المفخور",
+      "roleEn": "Unfired Atelier",
+      "nameAr": "بانوراما المرسم غير المفخور",
+      "nameEn": "The Unfired Atelier Panorama",
+      "badgeStyle": "badge-finale",
+      "flowTab": "Images",
+      "descriptionAr": "المشهد الواسع للمرسم المفتوح الذي يجمع الورق والشاشة والطين معاً.",
+      "descriptionEn": "Wide panoramic conservatory atelier merging sketchbooks, digital tablet, and terracotta sculpting turntables.",
+      "referencePrompt": "Wide panoramic sunlit conservatory artist atelier desk where open hand-drawn ink sketchbooks, golden embroidery spools, colorful stained-glass arches, ivory origami towers, the awakened Digital Drawing Tablet, and warm damp terracotta sculpting turntables with brass wire armatures coexist in harmonious golden-and-cyan light, strictly NO characters, strictly NO text, 16:9.",
+      "vaultPlatePath": "00_Canon_Vault/Ingredients_Plates/Season_4/The_Unfired_Atelier_Panorama.png"
     }
   ],
   "worldAppearances": [
@@ -12332,6 +12906,60 @@
       "entityType": "ingredient",
       "entityId": "ing-living-hybrid-stylus",
       "appearanceRole": "forged_master_instrument"
+    },
+    {
+      "worldId": "world-s4-trailer",
+      "entityType": "character",
+      "entityId": "char-makers-echo",
+      "appearanceRole": "narrator_hook"
+    },
+    {
+      "worldId": "world-s4-trailer",
+      "entityType": "character",
+      "entityId": "char-ink-knight",
+      "appearanceRole": "crossover_hero"
+    },
+    {
+      "worldId": "world-s4-trailer",
+      "entityType": "character",
+      "entityId": "char-terra-sculptor",
+      "appearanceRole": "lead_heroine"
+    },
+    {
+      "worldId": "world-s4-trailer",
+      "entityType": "character",
+      "entityId": "char-armature-wren",
+      "appearanceRole": "companion_guide"
+    },
+    {
+      "worldId": "world-s4-trailer",
+      "entityType": "character",
+      "entityId": "char-porcelain-castellan",
+      "appearanceRole": "philosophical_antagonist"
+    },
+    {
+      "worldId": "world-s4-trailer",
+      "entityType": "ingredient",
+      "entityId": "ing-sculptors-turntable",
+      "appearanceRole": "opening_threshold"
+    },
+    {
+      "worldId": "world-s4-trailer",
+      "entityType": "ingredient",
+      "entityId": "ing-brass-wire-bridge",
+      "appearanceRole": "bridge_span"
+    },
+    {
+      "worldId": "world-s4-trailer",
+      "entityType": "ingredient",
+      "entityId": "ing-plaster-mold-vault",
+      "appearanceRole": "antagonist_vault"
+    },
+    {
+      "worldId": "world-s4-trailer",
+      "entityType": "ingredient",
+      "entityId": "ing-kintsugi-living-chisel",
+      "appearanceRole": "climax_relic"
     }
   ],
   "comics": [
