@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2.0",
   "universe": "Sketchic Universe",
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-04",
   "cosmicLaws": [
     {
       "id": "law-01",
@@ -1240,6 +1240,49 @@
           "hexCode": "#E8E3D9",
           "labelEn": "Chalky Bisque-Porcelain",
           "labelAr": "الخزف الأبيض الجاف",
+          "showOnCard": true
+        }
+      ]
+    },
+    {
+      "id": "world-s4-e01",
+      "worldNum": 26,
+      "season": 4,
+      "episode": 1,
+      "slug": "the-terracotta-threshold",
+      "titleAr": "عتبة الطين الحيّ",
+      "titleEn": "The Terracotta Threshold",
+      "mediumTag": "Ink × Vectors × Living Clay",
+      "durationSec": 127,
+      "posterPath": "assets/images/posters/the-terracotta-threshold.jpg",
+      "youtubeFullUrl": "https://youtu.be/uJ1xy6kJj9w",
+      "palettes": [
+        {
+          "sortOrder": 1,
+          "hexCode": "#C86442",
+          "labelEn": "Warm Kiln Terracotta",
+          "labelAr": "طين الفرن الدافئ",
+          "showOnCard": true
+        },
+        {
+          "sortOrder": 2,
+          "hexCode": "#2B4C7E",
+          "labelEn": "Deep Cobalt Glaze",
+          "labelAr": "طلاء الكوبالت العميق",
+          "showOnCard": true
+        },
+        {
+          "sortOrder": 3,
+          "hexCode": "#D8C7A6",
+          "labelEn": "Matte Bisque-Porcelain",
+          "labelAr": "خزف البيسك غير اللامع",
+          "showOnCard": true
+        },
+        {
+          "sortOrder": 4,
+          "hexCode": "#D4A24C",
+          "labelEn": "Gleaming Kintsugi Gold",
+          "labelAr": "ذهب الكينتسوغي المضيء",
           "showOnCard": true
         }
       ]

@@ -36,7 +36,7 @@ const GI18N = {
     powerReady: "جاهزة",
     loreTitle: "خزنة أكواد المخطوطة السرية",
     loreIntro:
-      "أدخل الرموز المخفية في المواسم الثاني والثالث والرابع (مثل DROPLET-01 وVECTOR-01 وCANVAS-08 وCLAY-00) لفتح أسرار الصانع وتفعيل سيف «قلم الطيف الحي».",
+      "أدخل الرموز المخفية في المواسم الثاني والثالث والرابع (مثل DROPLET-01 وVECTOR-01 وCANVAS-08 وCLAY-00 وTERRA-01) لفتح أسرار الصانع وتفعيل سيف «قلم الطيف الحي».",
     loreSubmit: "فتح الكود",
     winTitle1: "انتصار القلم الذهبي!",
     winDesc1:
@@ -93,7 +93,7 @@ const GI18N = {
     powerReady: "READY",
     loreTitle: "Secret Blueprint Code Vault",
     loreIntro:
-      "Enter hidden Season 2, 3 & 4 episode codes (DROPLET-01..MASTERPIECE-08, DIGITAL-00..CANVAS-08, CLAY-00) to unlock Maker lore and empower your hero with the Living Spectrum Blade.",
+      "Enter hidden Season 2, 3 & 4 episode codes (DROPLET-01..MASTERPIECE-08, DIGITAL-00..CANVAS-08, CLAY-00, TERRA-01) to unlock Maker lore and empower your hero with the Living Spectrum Blade.",
     loreSubmit: "Unlock Code",
     winTitle1: "Victory at The Golden Nib!",
     winDesc1:
@@ -187,6 +187,10 @@ const LORE_CODES = {
   "CLAY-00": {
     ar: ["القصاصة السرية S4-00 — الأفق المنحوت", "استيقظ دولاب الطين الخشبي بجانب اللوح الرقمي، فعبر «فارس الحبر» جسر السلك النحاسي ليلتقي بـ«نحّاتة الطين» و«عصفور السلك» أمام «سادن الخزف»."],
     en: ["Season 4 Vault #00 — The Sculpted Horizon", "As the wooden sculpting wheel awakened beside the tablet, Ink Knight crossed the brass wire bridge to meet Terra Sculptor and Armature Wren before The Porcelain Castellan."],
+  },
+  "TERRA-01": {
+    ar: ["القصاصة السرية S4-01 — عتبة الطين الحيّ", "عبر «فارس الحبر» و«نبض المتجهات» جسر السلك النحاسي لمساندة «نحّاتة الطين» و«عصفور السلك» داخل قبو القوالب، فأشعل إزميل الكينتسوغي شقوق الجبس بذهبٍ حيّ."],
+    en: ["Season 4 Vault #01 — The Terracotta Threshold", "Ink Knight and Vector Sprite crossed the Brass Wire Bridge Span to aid Terra Sculptor and Armature Wren against The Porcelain Castellan, sparking living kintsugi gold inside the plaster mold vault."],
   },
 };
 
