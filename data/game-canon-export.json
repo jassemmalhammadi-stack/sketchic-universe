@@ -1286,6 +1286,49 @@
           "showOnCard": true
         }
       ]
+    },
+    {
+      "id": "world-s4-e02",
+      "worldNum": 27,
+      "season": 4,
+      "episode": 2,
+      "slug": "the-cobalt-glaze",
+      "titleAr": "مرآة الكوبالت",
+      "titleEn": "The Cobalt Glaze",
+      "mediumTag": "Thread × Clay × Brass Wire",
+      "durationSec": 127,
+      "posterPath": "assets/images/posters/the-cobalt-glaze.jpg",
+      "youtubeFullUrl": "https://youtu.be/GDLdD-0zoUE",
+      "palettes": [
+        {
+          "sortOrder": 1,
+          "hexCode": "#2B4C7E",
+          "labelEn": "Deep Cobalt Glaze",
+          "labelAr": "طلاء الكوبالت العميق",
+          "showOnCard": true
+        },
+        {
+          "sortOrder": 2,
+          "hexCode": "#F4C44E",
+          "labelEn": "Gleaming Saffron Gold",
+          "labelAr": "خيط الذهب الساطع",
+          "showOnCard": true
+        },
+        {
+          "sortOrder": 3,
+          "hexCode": "#C86442",
+          "labelEn": "Warm Kiln Terracotta",
+          "labelAr": "طين الفرن الدافئ",
+          "showOnCard": true
+        },
+        {
+          "sortOrder": 4,
+          "hexCode": "#B87333",
+          "labelEn": "Hammered Copper Bronze",
+          "labelAr": "النحاس البرونزي المطروق",
+          "showOnCard": true
+        }
+      ]
     }
   ],
   "secretCodes": [

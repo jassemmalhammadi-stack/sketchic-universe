@@ -2,7 +2,7 @@
 window.SKETCHIC_CANON_DB = {
   "meta": {
     "id": "sketchic-universe",
-    "dbVersion": "2.2.0",
+    "dbVersion": "2.3.0",
     "nameAr": "عالم سكتشيك",
     "nameEn": "Sketchic Universe",
     "websiteUrl": "https://Sketchic.net",
@@ -11411,6 +11411,510 @@ window.SKETCHIC_CANON_DB = {
           "attachments": []
         }
       ]
+    },
+    {
+      "id": "world-s4-e02",
+      "worldNum": 27,
+      "slug": "the-cobalt-glaze",
+      "folderName": "13_Season_4_The_Sculpted_Horizon/S4E02_The_Cobalt_Glaze",
+      "season": 4,
+      "episode": 2,
+      "isPublic": true,
+      "isFinale": false,
+      "titleAr": "مرآة الكوبالت",
+      "titleEn": "The Cobalt Glaze",
+      "genreAr": "مغامرة تطريز ونحت طيني",
+      "genreEn": "Tactile Embroidery & Stop-Motion Clay Adventure",
+      "tagStyle": "tag-finale",
+      "mediumTag": "Thread × Clay × Brass Wire",
+      "visualStyleAr": "تفاعل سينمائي بين دمية التطريز ثنائية الأبعاد (حائك الخيوط)، وطين التيراكوتا اليدوي غير اللامع، وعصفور السلك النحاسي، فوق حوض طلاء الكوبالت الخزفي العاكس وجسور الخيوط الذهبية.",
+      "visualStyleEn": "Tactile collision between 2D hand-embroidered ragdoll hero Thread Weaver, matte thumbprint-textured stop-motion terracotta clay heroine Terra Sculptor, and twisted brass-wire Armature Wren spanning the mirror-smooth Cobalt Glaze Basin.",
+      "loglineAr": "تلامس خيوط التطريز الذهبية سطح حوض طلاء الكوبالت العاكس فتتجمّد التموجات إلى قطرات زجاجية، فيتّحد حائك الخيوط ونحّاتة الطين وعصفور السلك لبناء جسر معلّق من الطين والذهب فوق المرآة الزرقاء.",
+      "loglineEn": "When loose golden thread dips into the mirror-smooth Cobalt Glaze Basin, Thread Weaver, Terra Sculptor, and Armature Wren unite to weave a living suspension bridge of warm clay, brass pins, and saffron-gold stitches above the still sapphire surface.",
+      "durationSec": 127,
+      "durationBadge": "2:07 • 1080p S4",
+      "flowProjectId": "690200b8-e8b1-4951-bfa5-bdd932b249f3",
+      "flowProjectUrl": "https://flow.google.com/project/690200b8-e8b1-4951-bfa5-bdd932b249f3",
+      "flowSceneUrl": "https://flow.google.com/project/690200b8-e8b1-4951-bfa5-bdd932b249f3",
+      "assembledSceneName": "S4E02 — The Cobalt Glaze",
+      "flowModel": "Omni 1.2 Flash • 1080p",
+      "archiveBiblePath": "13_Season_4_The_Sculpted_Horizon/S4E02_The_Cobalt_Glaze/01_World_Bible.md",
+      "archiveCharsPath": "13_Season_4_The_Sculpted_Horizon/S4E02_The_Cobalt_Glaze/02_Characters_and_Ingredients.md",
+      "archiveStoryboardPath": "13_Season_4_The_Sculpted_Horizon/S4E02_The_Cobalt_Glaze/03_Storyboard_and_Flow_Prompts.md",
+      "archiveFullVideoPath": "13_Season_4_The_Sculpted_Horizon/S4E02_The_Cobalt_Glaze/final/S4E02_The_Cobalt_Glaze_Full_Film.mp4",
+      "archiveShortsVideoPath": "13_Season_4_The_Sculpted_Horizon/S4E02_The_Cobalt_Glaze/final/S4E02_The_Cobalt_Glaze_Shorts_9x16.mp4",
+      "webFullVideoPath": "assets/videos/S4E02_The_Cobalt_Glaze_Full_Film.mp4",
+      "webShortsVideoPath": "assets/videos/S4E02_The_Cobalt_Glaze_Shorts_9x16.mp4",
+      "webPosterPath": "assets/images/posters/the-cobalt-glaze.jpg",
+      "webFullSubArPath": "assets/subtitles/S4E02_The_Cobalt_Glaze_Full_Film.ar.vtt",
+      "webFullSubEnPath": "assets/subtitles/S4E02_The_Cobalt_Glaze_Full_Film.en.vtt",
+      "webShortsSubArPath": "assets/subtitles/S4E02_The_Cobalt_Glaze_Shorts_9x16.ar.vtt",
+      "webShortsSubEnPath": "assets/subtitles/S4E02_The_Cobalt_Glaze_Shorts_9x16.en.vtt",
+      "youtubeFullUrl": "https://youtu.be/GDLdD-0zoUE",
+      "youtubeShortsUrl": "https://youtube.com/shorts/sp-tLnOH7ao",
+      "palettes": [
+        {
+          "sortOrder": 1,
+          "hexCode": "#2B4C7E",
+          "labelEn": "Deep Cobalt Glaze",
+          "labelAr": "طلاء الكوبالت العميق",
+          "showOnCard": true
+        },
+        {
+          "sortOrder": 2,
+          "hexCode": "#F4C44E",
+          "labelEn": "Gleaming Saffron Gold",
+          "labelAr": "خيط الذهب الساطع",
+          "showOnCard": true
+        },
+        {
+          "sortOrder": 3,
+          "hexCode": "#C86442",
+          "labelEn": "Warm Kiln Terracotta",
+          "labelAr": "طين الفرن الدافئ",
+          "showOnCard": true
+        },
+        {
+          "sortOrder": 4,
+          "hexCode": "#B87333",
+          "labelEn": "Hammered Copper Bronze",
+          "labelAr": "النحاس البرونزي المطروق",
+          "showOnCard": true
+        }
+      ],
+      "visualRules": [
+        {
+          "ruleNum": 1,
+          "titleAr": "قفل التطريز المسطّح على قماش اللباد النيلي",
+          "titleEn": "2D Die-Cut Felt Embroidery vs. Reflective Cobalt Glaze",
+          "descriptionAr": "يحافظ حائك الخيوط على هيئته المسطّحة وحافة اللباد النيلي وعينيه الخرزيتين الصغيرتين دون تحوّل إلى دمية ثلاثية الأبعاد، فوق المرآة الزرقاء الساكنة.",
+          "descriptionEn": "Thread Weaver preserves his flat 2D die-cut dark navy frayed felt patch border and tiny dark bead eyes above the mirror-smooth Cobalt Glaze Basin."
+        },
+        {
+          "ruleNum": 2,
+          "titleAr": "جسور الطين والنحاس وخيط التطريز المعلّق",
+          "titleEn": "Suspended Clay, Brass Pin & Saffron-Gold Thread Span",
+          "descriptionAr": "تبني نحّاتة الطين ركائز الطين الدافئ على الحافة الجافة بينما ينسج حائك الخيوط وعصفور السلك جسراً معلّقاً بدبوس نحاسي فوق الطلاء.",
+          "descriptionEn": "Terra Sculptor anchors matte thumbprint clay buttresses on dry stoneware while Thread Weaver and Armature Wren lock a warm brass-pinned saffron-gold suspension bridge."
+        }
+      ],
+      "scenes": [
+        {
+          "id": "s4e02-s1",
+          "sceneNum": 1,
+          "titleAr": "خطاف الافتتاح — خيط الذهب فوق مرآة الكوبالت",
+          "titleEn": "Hook — Golden Thread Touches the Cobalt Mirror",
+          "goalAr": "افتتاحية الحلقة (Hook 0:00-0:05) — لمسة خيط ذهبي على سطح طلاء الكوبالت الصامت",
+          "flowPrompt": "Dramatic fast-to-steady macro push-in at the stoneware rim of the reflective cobalt ceramic glaze basin, illuminated by warm golden-hour sunlight slanting strictly from the left conservatory window across deep cobalt glaze reflections, extreme macro studio detail, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. A loose glowing golden embroidery thread dips toward the mirror-smooth deep cobalt ceramic glaze surface. Deep sapphire ripples shimmer outward and stiffen into glossy ceramic droplets along the stoneware lip. Warm golden light catches the edge of a braided brass wire span leading toward the basin. Audio Lock: Strictly NO spoken dialogue, NO human voices, NO gibberish speech — taut linen thread snap, dense liquid ceramic glaze ripple, soft stoneware chime foley effects ONLY, strictly NO background music.",
+          "voiceId": null,
+          "attachments": [
+            {
+              "type": "ingredient",
+              "refId": "ing-cobalt-glaze-basin",
+              "flowTab": "Images"
+            }
+          ]
+        },
+        {
+          "id": "s4e02-s2",
+          "sceneNum": 2,
+          "titleAr": "صدى الفنان — بين اللمعان الساكن والخيوط الحية",
+          "titleEn": "Maker's Echo — Still Glaze and Living Thread",
+          "goalAr": "قطع مونتاجي — صوت صدى الفنّان خارج الكادر فوق حوض الكوبالت",
+          "flowPrompt": "Smooth slow dolly forward macro shot gliding across the wide stoneware lip of the reflective cobalt ceramic glaze basin, illuminated by warm golden-hour sunlight slanting strictly from the left studio window, extreme macro studio detail, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Warm dust motes drift slowly above the mirror-like deep cobalt ceramic glaze liquid. Camera glides steadily past wooden sculpting ribs toward the braided copper-and-brass wire edge. Cool sapphire reflections frame the distant sunlit rim where movement awaits. Off-screen warm memory narration speaks calmly: \"Glaze locks beauty inside stillness, yet living thread dares to stitch across the deep.\" Voice Lock [The Maker's Echo -> Charon]: Consistent deep, warm nostalgic lower male voiceover (Charon), steady and reflective like an antique studio tape recording. (strictly off-screen disembodied antique studio tape voiceover with NO visible on-screen speaker figure); strictly off-screen disembodied voiceover with NO visible on-screen speaker figure. antique studio tape crackle, gentle stoneware echo, soft studio breeze & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-charon",
+          "attachments": [
+            {
+              "type": "ingredient",
+              "refId": "ing-cobalt-glaze-basin",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-charon",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s4e02-s3",
+          "sceneNum": 3,
+          "titleAr": "حائك الخيوط وعصفور السلك عند جسر النحاس (Save Bridge)",
+          "titleEn": "Thread Weaver & Armature Wren Reach the Glaze Shore",
+          "goalAr": "قطع مونتاجي — تمهيد جسر الإطار الأخير إلى المشهد 4",
+          "flowPrompt": "Steady medium macro two-shot at the sunlit outer end of the braided brass wire bridge span, illuminated by warm golden-hour sunlight slanting strictly from the left studio window, ending on a clean stable pose bridging smoothly to the next shot, tiny finger-sized and thumb-sized macro scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned on the LEFT side facing right, flat 2D die-cut hand-embroidered ragdoll hero Thread Weaver (dark navy frayed felt die-cut patch border, golden-amber yarn-stitched plush head with dark indigo yarn sideburns, tiny dark bead eyes, and strictly stitched plush ragdoll face with yarn texture, tilted dimpled antique silver-brass thimble cap, royal-indigo embroidered jacket and trousers with gleaming saffron-gold chain-stitch trim, wielding a gleaming golden sewing needle staff threaded with glowing golden thread; strictly flat 2D embroidery texture casting real shadow); strictly two hands, natural anatomy: right hand holds his gleaming golden sewing needle staff steadily above the braided wire while left hand anchors a glowing saffron-gold embroidery strand around a brass coil. Positioned on the RIGHT side facing left, silent thumb-sized tactile hand-twisted antique brass-wire songbird companion Armature Wren (coiled brass armature wire frame wrapping a warm natural sculpted cork chest core, two tiny bright amber glass-bead eyes, articulated burnished hammered copper-bronze foil feather wings, slender wire legs perched or fluttering deftly, neat curved brass-wire beak with strictly zero human mouth and zero human hands; realistic tactile wire-craft miniature casting crisp metallic shadows). Thread Weaver braces neatly on the braided wire beside hovering Armature Wren. Thread Weaver points his golden needle staff toward the wide cobalt stoneware rim ahead. Both lean cleanly forward ready to leap onto the stoneware shore. Thread Weaver speaks clearly: \"Steady on the wire, Wren! One drop of that cobalt glaze will freeze our stitches!\" Voice Lock [Thread Weaver -> Puck]: Consistent upbeat, nimble middle-pitch male voice (Puck), agile and courageous. (subtle expressive 2D stitched-mouth lip-sync while keeping tiny dark bead eyes and yarn texture intact); only Thread Weaver speaks while Armature Wren remains silent. taut linen thread swish, needle chime, brisk hammered copper wing flutter & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-puck",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-thread-weaver",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-armature-wren",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-brass-wire-bridge",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-puck",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s4e02-s4",
+          "sceneNum": 4,
+          "titleAr": "القفزة المنسوجة نحو ضفة الحوض (Last-Frame Bridge)",
+          "titleEn": "Leaping Onto the Cobalt Basin Rim",
+          "goalAr": "Last-Frame Bridge من المشهد 3",
+          "flowPrompt": "Smooth lateral macro tracking shot vaulting smoothly from the end of the braided brass wire bridge span onto stoneware, continuing seamlessly from the final frame of S03, illuminated by warm golden-hour sunlight slanting strictly from the left studio window, tiny finger-sized and thumb-sized macro scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned on the LEFT side facing right, flat 2D die-cut hand-embroidered ragdoll hero Thread Weaver (dark navy frayed felt die-cut patch border, golden-amber yarn-stitched plush head with dark indigo yarn sideburns, tiny dark bead eyes, and strictly stitched plush ragdoll face with yarn texture, tilted dimpled antique silver-brass thimble cap, royal-indigo embroidered jacket and trousers with gleaming saffron-gold chain-stitch trim, wielding a gleaming golden sewing needle staff threaded with glowing golden thread; strictly flat 2D embroidery texture casting real shadow); strictly two hands, natural anatomy: right hand swings his gleaming golden sewing needle staff smoothly as a vaulting pole while left hand guides his trailing glowing saffron-gold embroidery thread cleanly. Positioned on the RIGHT side facing left, thumb-sized tactile hand-twisted antique brass-wire songbird companion Armature Wren (coiled brass armature wire frame wrapping a warm natural sculpted cork chest core, two tiny bright amber glass-bead eyes, articulated burnished hammered copper-bronze foil feather wings, slender wire legs perched or fluttering deftly, neat curved brass-wire beak with strictly zero human mouth and zero human hands; realistic tactile wire-craft miniature casting crisp metallic shadows). Continuing seamlessly from the poised forward stance on the braided brass wire. Thread Weaver vaults cleanly across the gap trailing golden thread while Armature Wren banks smoothly beside him. Both land lightly atop the sunlit dry rim beside the cobalt glaze. Audio Lock: Strictly NO spoken dialogue, NO human voices, NO gibberish speech — springy brass wire twang, crisp embroidered boot landing, copper-bronze wing whoosh foley effects ONLY, strictly NO background music.",
+          "voiceId": null,
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-thread-weaver",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-armature-wren",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-brass-wire-bridge",
+              "flowTab": "Images"
+            }
+          ]
+        },
+        {
+          "id": "s4e02-s5",
+          "sceneNum": 5,
+          "titleAr": "لقاء الطين والخيط عند حافة الكوبالت (Save Bridge)",
+          "titleEn": "Terra Sculptor Calls for a Clay-and-Thread Span",
+          "goalAr": "قطع مونتاجي — تمهيد جسر الإطار الأخير إلى المشهد 6",
+          "flowPrompt": "Steady medium macro two-shot standing along the sunlit stoneware edge of the reflective cobalt ceramic glaze basin, illuminated by warm golden-hour sunlight slanting strictly from the left studio window meeting cool cobalt glaze reflections, ending on a clean stable pose bridging smoothly to the next shot, tiny finger-sized macro scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned on the LEFT side facing right, tiny finger-sized stop-motion hand-sculpted terracotta clay heroine Terra Sculptor (visible authentic handmade thumbprint ridges and matte warm kiln terracotta-ochre clay texture with strictly NO glossy plastic 3D cartoon skin, braided raw terracotta clay hair pinned with two miniature twisted brass sculpting loops, expressive hand-sculpted clay face with warm cobalt-glaze oval eyes and subtle sculpted clay mouth, cream linen sculptor apron stitched over a burnt-sienna clay tunic with deep cobalt ceramic glaze shoulder trim, rolled clay sleeves, sturdy sculpted clay boots, wielding a miniature double-ended wooden-and-brass ribbon-loop sculpting tool; tactile handmade stop-motion clay aesthetic casting real shadow); strictly two hands, natural anatomy: right hand holds her wooden-and-brass ribbon-loop sculpting tool poised over a wet clay mound while left hand raises an open damp clay palm toward the center of the glaze basin. Positioned on the RIGHT side facing left, silent flat 2D die-cut hand-embroidered ragdoll hero Thread Weaver (dark navy frayed felt die-cut patch border, golden-amber yarn-stitched plush head with dark indigo yarn sideburns, tiny dark bead eyes, and strictly stitched plush ragdoll face with yarn texture, tilted dimpled antique silver-brass thimble cap, royal-indigo embroidered jacket and trousers with gleaming saffron-gold chain-stitch trim, wielding a gleaming golden sewing needle staff threaded with glowing golden thread; strictly flat 2D embroidery texture casting real shadow); strictly two hands, natural anatomy: right hand grips his gleaming golden sewing needle staff ready to stitch while left hand lifts a glowing loop of saffron-gold thread at chest height. Terra Sculptor and Thread Weaver face each other beside the rising cobalt ceramic glaze pool. She points urgently toward the slick stoneware curve while he readies his golden thread. Both kneel smoothly toward the damp clay rib ready to shape the anchor. Terra Sculptor speaks clearly: \"Thread Weaver! The glaze is rising—help me weave a warm clay arch across the rim!\" Voice Lock [Terra Sculptor -> Pulcherrima]: Consistent warm, forward expressive female voice (Pulcherrima), grounded and courageous with subtle stop-motion clay lip-sync. (subtle stop-motion hand-sculpted clay mouth lip-sync preserving authentic handmade thumbprint clay texture); only Terra Sculptor speaks while Thread Weaver remains silent. wet clay sculpting tool scrape, cream linen apron rustle, taut golden thread hum & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-pulcherrima",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-terra-sculptor",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-thread-weaver",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-cobalt-glaze-basin",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-pulcherrima",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s4e02-s6",
+          "sceneNum": 6,
+          "titleAr": "بناء قوس الطين والخيوط (Last-Frame Bridge)",
+          "titleEn": "Shaping the Terracotta Anchor Arch",
+          "goalAr": "Last-Frame Bridge من المشهد 5",
+          "flowPrompt": "Smooth slow macro push-in along the dry stoneware rim beside the reflective cobalt ceramic glaze basin, continuing seamlessly from the final frame of S05, illuminated by warm golden-hour sunlight slanting strictly from the left studio window, tiny finger-sized stop-motion macro scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned on the LEFT side facing right, tiny finger-sized stop-motion hand-sculpted terracotta clay heroine Terra Sculptor (visible authentic handmade thumbprint ridges and matte warm kiln terracotta-ochre clay texture with strictly NO glossy plastic 3D cartoon skin, braided raw terracotta clay hair pinned with two miniature twisted brass sculpting loops, expressive hand-sculpted clay face with warm cobalt-glaze oval eyes and subtle sculpted clay mouth, cream linen sculptor apron stitched over a burnt-sienna clay tunic with deep cobalt ceramic glaze shoulder trim, rolled clay sleeves, sturdy sculpted clay boots, wielding a miniature double-ended wooden-and-brass ribbon-loop sculpting tool; tactile handmade stop-motion clay aesthetic casting real shadow); strictly two hands, natural anatomy: right hand carves a smooth curved terracotta arch lip with her wooden-and-brass sculpting tool while left hand presses warm damp terracotta clay ribs firmly onto the dry stoneware rim. Positioned on the RIGHT side facing left, flat 2D die-cut hand-embroidered ragdoll hero Thread Weaver (dark navy frayed felt die-cut patch border, golden-amber yarn-stitched plush head with dark indigo yarn sideburns, tiny dark bead eyes, and strictly stitched plush ragdoll face with yarn texture, tilted dimpled antique silver-brass thimble cap, royal-indigo embroidered jacket and trousers with gleaming saffron-gold chain-stitch trim, wielding a gleaming golden sewing needle staff threaded with glowing golden thread; strictly flat 2D embroidery texture casting real shadow); strictly two hands, natural anatomy: right hand draws his gleaming golden sewing needle staff cleanly through the clay loop while left hand pulls the glowing saffron-gold thread taut along the arch base. Continuing seamlessly from the kneeling stance beside the damp clay rib. Terra Sculptor shapes a firm terracotta arch lip while Thread Weaver binds it with glowing golden stitches. The warm clay-and-thread anchor gleams steadily above the deep cobalt liquid. Audio Lock: Strictly NO spoken dialogue, NO human voices, NO gibberish speech — soft wet clay molding, wooden tool smooth pass, taut linen stitch pull foley effects ONLY, strictly NO background music.",
+          "voiceId": null,
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-terra-sculptor",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-thread-weaver",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-cobalt-glaze-basin",
+              "flowTab": "Images"
+            }
+          ]
+        },
+        {
+          "id": "s4e02-s7",
+          "sceneNum": 7,
+          "titleAr": "إنذار الدوّامة الزجاجية من عصفور السلك",
+          "titleEn": "Armature Wren Warns of the Mirror Swirl",
+          "goalAr": "قطع مونتاجي — تحذير عصفور السلك من تجمد السطح",
+          "flowPrompt": "Steady low-angle macro two-shot perched beside stoneware jars overlooking the reflective cobalt ceramic glaze basin, illuminated by cool sapphire-cobalt upward reflections meeting warm left-window studio sunlight, tiny finger-sized and thumb-sized macro scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned on the LEFT side facing right, thumb-sized tactile hand-twisted antique brass-wire songbird companion Armature Wren (coiled brass armature wire frame wrapping a warm natural sculpted cork chest core, two tiny bright amber glass-bead eyes, articulated burnished hammered copper-bronze foil feather wings, slender wire legs perched or fluttering deftly, neat curved brass-wire beak with strictly zero human mouth and zero human hands; realistic tactile wire-craft miniature casting crisp metallic shadows). Positioned on the RIGHT side facing left, silent tiny finger-sized stop-motion hand-sculpted terracotta clay heroine Terra Sculptor (visible authentic handmade thumbprint ridges and matte warm kiln terracotta-ochre clay texture with strictly NO glossy plastic 3D cartoon skin, braided raw terracotta clay hair pinned with two miniature twisted brass sculpting loops, expressive hand-sculpted clay face with warm cobalt-glaze oval eyes and subtle sculpted clay mouth, cream linen sculptor apron stitched over a burnt-sienna clay tunic with deep cobalt ceramic glaze shoulder trim, rolled clay sleeves, sturdy sculpted clay boots, wielding a miniature double-ended wooden-and-brass ribbon-loop sculpting tool; tactile handmade stop-motion clay aesthetic casting real shadow); strictly two hands, natural anatomy: right hand rests her wooden-and-brass sculpting tool cautiously beside her apron while left hand shields her cobalt-glaze oval eyes gently from the bright glare. Armature Wren perches alertly on a stoneware jar rim beside Terra Sculptor. Deep cobalt glaze swells smoothly in a slow reflective wave beneath the clay arch. Terra Sculptor nods sharply as she glances toward Thread Weaver across the span. Armature Wren speaks clearly: \"Watch the center mirror! That thick glaze swells up whenever a shadow crosses it!\" Voice Lock [Armature Wren -> Zubenelgenubi]: Consistent casual, warm jaunty companion voice (Zubenelgenubi), alert and witty beside his curved brass-wire beak without human lip warping. (warm jaunty voice beside his neat curved brass-wire beak with strictly zero human mouth warping and zero human hands); only Armature Wren speaks while Terra Sculptor remains silent. sharp brass-wire chirp ping, copper foil wing flutter, deep liquid glaze swirl & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-zubenelgenubi",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-armature-wren",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-terra-sculptor",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-cobalt-glaze-basin",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-zubenelgenubi",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s4e02-s8",
+          "sceneNum": 8,
+          "titleAr": "اختبار توازن الخيط الذهبي فوق المرآة",
+          "titleEn": "Testing Thread Tension Above the Mirror Surface",
+          "goalAr": "قطع مونتاجي — لقطة فردية لحائك الخيوط فوق مرآة الكوبالت",
+          "flowPrompt": "Close steady macro tripod shot at the edge of the reflective cobalt ceramic glaze basin, illuminated by mirror-smooth cobalt glaze reflection meeting warm golden-hour rim light from the left, tiny finger-sized macro scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned at CENTER facing camera, flat 2D die-cut hand-embroidered ragdoll hero Thread Weaver (dark navy frayed felt die-cut patch border, golden-amber yarn-stitched plush head with dark indigo yarn sideburns, tiny dark bead eyes, and strictly stitched plush ragdoll face with yarn texture, tilted dimpled antique silver-brass thimble cap, royal-indigo embroidered jacket and trousers with gleaming saffron-gold chain-stitch trim, wielding a gleaming golden sewing needle staff threaded with glowing golden thread; strictly flat 2D embroidery texture casting real shadow); strictly two hands, natural anatomy: right hand holds his gleaming golden sewing needle staff horizontally like a balance beam while left hand tests the tension of a glowing saffron-gold guide line near the stoneware rim. Thread Weaver steps cautiously onto the newly stitched clay anchor lip. A golden thread reflection shimmers clearly inside the still cobalt glaze surface below. He steadies his thimble cap and raises his needle staff firmly for the main weave. Audio Lock: Strictly NO spoken dialogue, NO human voices, NO gibberish speech — delicate golden needle hum, taut linen thread vibration, low glossy ceramic ripple foley effects ONLY, strictly NO background music.",
+          "voiceId": null,
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-thread-weaver",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-cobalt-glaze-basin",
+              "flowTab": "Images"
+            }
+          ]
+        },
+        {
+          "id": "s4e02-s9",
+          "sceneNum": 9,
+          "titleAr": "خطة التطريز المعلّق فوق الحوض (Save Bridge)",
+          "titleEn": "Thread Weaver Proposes a Suspended Golden Span",
+          "goalAr": "قطع مونتاجي — تمهيد جسر الإطار الأخير إلى المشهد 10",
+          "flowPrompt": "Steady medium macro two-shot across the upper stoneware rim of the reflective cobalt ceramic glaze basin, illuminated by warm golden-hour sunlight slanting strictly from the left studio window, ending on a clean stable pose bridging smoothly to the next shot, tiny finger-sized macro scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned on the LEFT side facing right, flat 2D die-cut hand-embroidered ragdoll hero Thread Weaver (dark navy frayed felt die-cut patch border, golden-amber yarn-stitched plush head with dark indigo yarn sideburns, tiny dark bead eyes, and strictly stitched plush ragdoll face with yarn texture, tilted dimpled antique silver-brass thimble cap, royal-indigo embroidered jacket and trousers with gleaming saffron-gold chain-stitch trim, wielding a gleaming golden sewing needle staff threaded with glowing golden thread; strictly flat 2D embroidery texture casting real shadow); strictly two hands, natural anatomy: right hand points his gleaming golden sewing needle staff across the upper basin rim while left hand holds two taut loops of glowing saffron-gold thread cleanly apart. Positioned on the RIGHT side facing left, silent tiny finger-sized stop-motion hand-sculpted terracotta clay heroine Terra Sculptor (visible authentic handmade thumbprint ridges and matte warm kiln terracotta-ochre clay texture with strictly NO glossy plastic 3D cartoon skin, braided raw terracotta clay hair pinned with two miniature twisted brass sculpting loops, expressive hand-sculpted clay face with warm cobalt-glaze oval eyes and subtle sculpted clay mouth, cream linen sculptor apron stitched over a burnt-sienna clay tunic with deep cobalt ceramic glaze shoulder trim, rolled clay sleeves, sturdy sculpted clay boots, wielding a miniature double-ended wooden-and-brass ribbon-loop sculpting tool; tactile handmade stop-motion clay aesthetic casting real shadow); strictly two hands, natural anatomy: right hand braces her wooden-and-brass sculpting tool against a terracotta buttress while left hand cups warm clay cleanly around the base anchor seam. Thread Weaver and Terra Sculptor lock eyes across the terracotta anchor lip. He holds two luminous golden loops high above the mirror-like cobalt liquid. Both prepare to cast the suspended golden lines across the rim. Thread Weaver speaks clearly: \"Hold the clay ridge firm! My golden thread can span above without touching the glaze!\" Voice Lock [Thread Weaver -> Puck]: Consistent upbeat, nimble middle-pitch male voice (Puck), agile and courageous. (subtle expressive 2D stitched-mouth lip-sync while keeping tiny dark bead eyes and yarn texture intact); only Thread Weaver speaks while Terra Sculptor remains silent. crisp golden needle ping, taut linen thread tension, soft wet clay pat & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-puck",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-thread-weaver",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-terra-sculptor",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-cobalt-glaze-basin",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-puck",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s4e02-s10",
+          "sceneNum": 10,
+          "titleAr": "نسج الشبكة الذهبية المعلّقة (Last-Frame Bridge)",
+          "titleEn": "Spinning the Suspended Golden Thread Web",
+          "goalAr": "Last-Frame Bridge من المشهد 9",
+          "flowPrompt": "Smooth lateral macro tracking shot sweeping cleanly above the surface of the reflective cobalt ceramic glaze basin, continuing seamlessly from the final frame of S09, illuminated by warm golden-hour sunlight glinting off glowing saffron-gold threads above deep cobalt glaze, tiny finger-sized macro scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned on the LEFT side facing right, flat 2D die-cut hand-embroidered ragdoll hero Thread Weaver (dark navy frayed felt die-cut patch border, golden-amber yarn-stitched plush head with dark indigo yarn sideburns, tiny dark bead eyes, and strictly stitched plush ragdoll face with yarn texture, tilted dimpled antique silver-brass thimble cap, royal-indigo embroidered jacket and trousers with gleaming saffron-gold chain-stitch trim, wielding a gleaming golden sewing needle staff threaded with glowing golden thread; strictly flat 2D embroidery texture casting real shadow); strictly two hands, natural anatomy: right hand sweeps his gleaming golden sewing needle staff in a crisp figure-eight stitch while left hand tensions the glowing saffron-gold anchor cord cleanly. Positioned on the RIGHT side facing left, tiny finger-sized stop-motion hand-sculpted terracotta clay heroine Terra Sculptor (visible authentic handmade thumbprint ridges and matte warm kiln terracotta-ochre clay texture with strictly NO glossy plastic 3D cartoon skin, braided raw terracotta clay hair pinned with two miniature twisted brass sculpting loops, expressive hand-sculpted clay face with warm cobalt-glaze oval eyes and subtle sculpted clay mouth, cream linen sculptor apron stitched over a burnt-sienna clay tunic with deep cobalt ceramic glaze shoulder trim, rolled clay sleeves, sturdy sculpted clay boots, wielding a miniature double-ended wooden-and-brass ribbon-loop sculpting tool; tactile handmade stop-motion clay aesthetic casting real shadow); strictly two hands, natural anatomy: right hand smooths the terracotta buttress wall cleanly with her wooden-and-brass sculpting tool while left hand anchors a damp clay bracket firmly onto the far stoneware edge. Continuing seamlessly from the raised golden loops above the stoneware rim. Luminous golden suspension threads criss-cross cleanly in midair above the deep cobalt mirror. Terra Sculptor presses the far clay bracket down to catch the golden weave. Audio Lock: Strictly NO spoken dialogue, NO human voices, NO gibberish speech — swift rhythmic golden thread weave, needle chime, tactile clay press foley effects ONLY, strictly NO background music.",
+          "voiceId": null,
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-thread-weaver",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-terra-sculptor",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-cobalt-glaze-basin",
+              "flowTab": "Images"
+            }
+          ]
+        },
+        {
+          "id": "s4e02-s11",
+          "sceneNum": 11,
+          "titleAr": "طلب دبوس النحاس الدافئ من عصفور السلك",
+          "titleEn": "Armature Wren Calls for a Warm Brass Pin",
+          "goalAr": "قطع مونتاجي — تنبيه سريع من عصفور السلك أثناء تثبيت الجسر",
+          "flowPrompt": "Steady close macro two-shot hovering near the golden suspension knot above the reflective cobalt ceramic glaze basin, illuminated by warm left-window sunlight illuminating copper wings and cool cobalt reflections below, tiny finger-sized and thumb-sized macro scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned on the LEFT side facing right, thumb-sized tactile hand-twisted antique brass-wire songbird companion Armature Wren (coiled brass armature wire frame wrapping a warm natural sculpted cork chest core, two tiny bright amber glass-bead eyes, articulated burnished hammered copper-bronze foil feather wings, slender wire legs perched or fluttering deftly, neat curved brass-wire beak with strictly zero human mouth and zero human hands; realistic tactile wire-craft miniature casting crisp metallic shadows). Positioned on the RIGHT side facing left, silent flat 2D die-cut hand-embroidered ragdoll hero Thread Weaver (dark navy frayed felt die-cut patch border, golden-amber yarn-stitched plush head with dark indigo yarn sideburns, tiny dark bead eyes, and strictly stitched plush ragdoll face with yarn texture, tilted dimpled antique silver-brass thimble cap, royal-indigo embroidered jacket and trousers with gleaming saffron-gold chain-stitch trim, wielding a gleaming golden sewing needle staff threaded with glowing golden thread; strictly flat 2D embroidery texture casting real shadow); strictly two hands, natural anatomy: right hand holds his gleaming golden sewing needle staff taut against the golden span while left hand braces the stitched rim knot cleanly with his yarn-stitched hand. Armature Wren hovers urgently beside Thread Weaver at the cooling left anchor knot. Tiny droplets of glossy cobalt glaze creep gently along the stoneware base below the knot. Armature Wren darts smoothly back toward the sunlit turntable for a brass pin. Armature Wren speaks clearly: \"That left knot is cooling fast! Let us lock a warm brass pin before it sets!\" Voice Lock [Armature Wren -> Zubenelgenubi]: Consistent casual, warm jaunty companion voice (Zubenelgenubi), alert and witty beside his curved brass-wire beak without human lip warping. (warm jaunty voice beside his neat curved brass-wire beak with strictly zero human mouth warping and zero human hands); only Armature Wren speaks while Thread Weaver remains silent. urgent brass-wire chirp, copper foil wing buzz, taut thread creak & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-zubenelgenubi",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-armature-wren",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-thread-weaver",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-cobalt-glaze-basin",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-zubenelgenubi",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s4e02-s12",
+          "sceneNum": 12,
+          "titleAr": "تجهيز دبوس النحاس فوق الدولاب الدوّار",
+          "titleEn": "Fetching a Warm Brass Armature Pin from the Turntable",
+          "goalAr": "قطع مونتاجي — تعاون نحّاتة الطين وعصفور السلك فوق الدولاب",
+          "flowPrompt": "Warm smooth macro tracking shot at the sunlit oak edge of the sculptor's wooden turntable wheel, illuminated by warm golden-hour sunlight slanting strictly from the left conservatory window, tiny finger-sized and thumb-sized macro scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned on the LEFT side facing right, tiny finger-sized stop-motion hand-sculpted terracotta clay heroine Terra Sculptor (visible authentic handmade thumbprint ridges and matte warm kiln terracotta-ochre clay texture with strictly NO glossy plastic 3D cartoon skin, braided raw terracotta clay hair pinned with two miniature twisted brass sculpting loops, expressive hand-sculpted clay face with warm cobalt-glaze oval eyes and subtle sculpted clay mouth, cream linen sculptor apron stitched over a burnt-sienna clay tunic with deep cobalt ceramic glaze shoulder trim, rolled clay sleeves, sturdy sculpted clay boots, wielding a miniature double-ended wooden-and-brass ribbon-loop sculpting tool; tactile handmade stop-motion clay aesthetic casting real shadow); strictly two hands, natural anatomy: right hand lifts a gleaming coiled brass armature pin with her wooden-and-brass sculpting tool while left hand steadies a warm terracotta coil beside the oak turntable rim. Positioned on the RIGHT side facing left, thumb-sized tactile hand-twisted antique brass-wire songbird companion Armature Wren (coiled brass armature wire frame wrapping a warm natural sculpted cork chest core, two tiny bright amber glass-bead eyes, articulated burnished hammered copper-bronze foil feather wings, slender wire legs perched or fluttering deftly, neat curved brass-wire beak with strictly zero human mouth and zero human hands; realistic tactile wire-craft miniature casting crisp metallic shadows). Terra Sculptor frees a gleaming warm brass armature pin from the coiled wire on the wheel. Armature Wren swoops cleanly down to grasp the brass pin neatly in his curved brass-wire beak. With a bright glint of copper wings, Armature Wren lifts off toward the cobalt basin. Audio Lock: Strictly NO spoken dialogue, NO human voices, NO gibberish speech — crisp brass pin ring, brisk hammered copper wing beats, wooden wheel creak foley effects ONLY, strictly NO background music.",
+          "voiceId": null,
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-terra-sculptor",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-armature-wren",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-sculptors-turntable",
+              "flowTab": "Images"
+            }
+          ]
+        },
+        {
+          "id": "s4e02-s13",
+          "sceneNum": 13,
+          "titleAr": "تثبيت الحجر الأساس بين الطين والخيط (Save Bridge)",
+          "titleEn": "Locking the Clay-and-Thread Keystone Together",
+          "goalAr": "قطع مونتاجي — تمهيد جسر الإطار الأخير إلى المشهد 14",
+          "flowPrompt": "Warm close macro two-shot at the sunlit center arch above the reflective cobalt ceramic glaze basin, illuminated by warm golden-hour sunlight slanting strictly from the left with gleaming saffron-gold rim highlights, ending on a clean stable pose bridging smoothly to the next shot, tiny finger-sized macro scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned on the LEFT side facing right, tiny finger-sized stop-motion hand-sculpted terracotta clay heroine Terra Sculptor (visible authentic handmade thumbprint ridges and matte warm kiln terracotta-ochre clay texture with strictly NO glossy plastic 3D cartoon skin, braided raw terracotta clay hair pinned with two miniature twisted brass sculpting loops, expressive hand-sculpted clay face with warm cobalt-glaze oval eyes and subtle sculpted clay mouth, cream linen sculptor apron stitched over a burnt-sienna clay tunic with deep cobalt ceramic glaze shoulder trim, rolled clay sleeves, sturdy sculpted clay boots, wielding a miniature double-ended wooden-and-brass ribbon-loop sculpting tool; tactile handmade stop-motion clay aesthetic casting real shadow); strictly two hands, natural anatomy: right hand presses the warm brass-pinned clay keystone firmly into place with her wooden-and-brass tool while left hand supports the lower terracotta arch seam with thumbprint clay fingers. Positioned on the RIGHT side facing left, silent flat 2D die-cut hand-embroidered ragdoll hero Thread Weaver (dark navy frayed felt die-cut patch border, golden-amber yarn-stitched plush head with dark indigo yarn sideburns, tiny dark bead eyes, and strictly stitched plush ragdoll face with yarn texture, tilted dimpled antique silver-brass thimble cap, royal-indigo embroidered jacket and trousers with gleaming saffron-gold chain-stitch trim, wielding a gleaming golden sewing needle staff threaded with glowing golden thread; strictly flat 2D embroidery texture casting real shadow); strictly two hands, natural anatomy: right hand anchors his gleaming golden sewing needle staff upright beside the keystone while left hand cinches the glowing saffron-gold suspension cables tight around the brass pin. Terra Sculptor seats the warm brass-pinned terracotta keystone onto the center span. Thread Weaver cinches the glowing golden suspension cords cleanly around the brass pin. A radiant warm golden shimmer ripples neatly across the locked bridge. Terra Sculptor speaks clearly: \"Pull the golden seam tight! Living clay and thread breathe stronger together!\" Voice Lock [Terra Sculptor -> Pulcherrima]: Consistent warm, forward expressive female voice (Pulcherrima), grounded and courageous with subtle stop-motion clay lip-sync. (subtle stop-motion hand-sculpted clay mouth lip-sync preserving authentic handmade thumbprint clay texture); only Terra Sculptor speaks while Thread Weaver remains silent. firm clay keystone press, resonant brass pin click, glowing golden thread chime & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-pulcherrima",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-terra-sculptor",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-thread-weaver",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-cobalt-glaze-basin",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-pulcherrima",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s4e02-s14",
+          "sceneNum": 14,
+          "titleAr": "توهّج الجسر المعلّق فوق مرآة الكوبالت (Last-Frame Bridge)",
+          "titleEn": "The Woven Clay Bridge Glows Above Calm Cobalt",
+          "goalAr": "Last-Frame Bridge من المشهد 13",
+          "flowPrompt": "Smooth rising macro tracking shot rising smoothly above the woven clay-and-gold span over the reflective cobalt ceramic glaze basin, continuing seamlessly from the final frame of S13, illuminated by warm golden-hour sunlight meeting calm mirror-smooth cobalt reflections below, tiny finger-sized macro scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned on the LEFT side facing right, tiny finger-sized stop-motion hand-sculpted terracotta clay heroine Terra Sculptor (visible authentic handmade thumbprint ridges and matte warm kiln terracotta-ochre clay texture with strictly NO glossy plastic 3D cartoon skin, braided raw terracotta clay hair pinned with two miniature twisted brass sculpting loops, expressive hand-sculpted clay face with warm cobalt-glaze oval eyes and subtle sculpted clay mouth, cream linen sculptor apron stitched over a burnt-sienna clay tunic with deep cobalt ceramic glaze shoulder trim, rolled clay sleeves, sturdy sculpted clay boots, wielding a miniature double-ended wooden-and-brass ribbon-loop sculpting tool; tactile handmade stop-motion clay aesthetic casting real shadow); strictly two hands, natural anatomy: right hand lifts her wooden-and-brass sculpting tool cleanly in triumph while left hand rests her clay hand proudly upon the warm terracotta keystone. Positioned on the RIGHT side facing left, flat 2D die-cut hand-embroidered ragdoll hero Thread Weaver (dark navy frayed felt die-cut patch border, golden-amber yarn-stitched plush head with dark indigo yarn sideburns, tiny dark bead eyes, and strictly stitched plush ragdoll face with yarn texture, tilted dimpled antique silver-brass thimble cap, royal-indigo embroidered jacket and trousers with gleaming saffron-gold chain-stitch trim, wielding a gleaming golden sewing needle staff threaded with glowing golden thread; strictly flat 2D embroidery texture casting real shadow); strictly two hands, natural anatomy: right hand raises his gleaming golden sewing needle staff gently beside the glowing weave while left hand places his stitched hand warmly atop his chest. Continuing seamlessly from the golden shimmer rippling across the locked bridge. The warm terracotta and glowing golden-thread suspension span holds firm above the tranquil cobalt glaze. Both heroes stand united in warm amber light as the glaze settles smoothly below. Audio Lock: Strictly NO spoken dialogue, NO human voices, NO gibberish speech — harmonious needle and clay chime swell, calm stoneware ripple, gentle studio breeze foley effects ONLY, strictly NO background music.",
+          "voiceId": null,
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-terra-sculptor",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-thread-weaver",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-cobalt-glaze-basin",
+              "flowTab": "Images"
+            }
+          ]
+        },
+        {
+          "id": "s4e02-s15",
+          "sceneNum": 15,
+          "titleAr": "عهد الإبرة والسلك على دولاب النحت (Save Bridge)",
+          "titleEn": "Thread Weaver & Armature Wren Celebrate the Living Span",
+          "goalAr": "قطع مونتاجي — تمهيد جسر الإطار الأخير إلى المشهد 16",
+          "flowPrompt": "Stirring steady medium macro two-shot standing atop the sunlit oak rim of the sculptor's wooden turntable wheel, illuminated by warm golden-hour sunlight slanting strictly from the left studio window, ending on a clean stable pose bridging smoothly to the next shot, tiny finger-sized and thumb-sized macro scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned on the LEFT side facing right, flat 2D die-cut hand-embroidered ragdoll hero Thread Weaver (dark navy frayed felt die-cut patch border, golden-amber yarn-stitched plush head with dark indigo yarn sideburns, tiny dark bead eyes, and strictly stitched plush ragdoll face with yarn texture, tilted dimpled antique silver-brass thimble cap, royal-indigo embroidered jacket and trousers with gleaming saffron-gold chain-stitch trim, wielding a gleaming golden sewing needle staff threaded with glowing golden thread; strictly flat 2D embroidery texture casting real shadow); strictly two hands, natural anatomy: right hand holds his gleaming golden sewing needle staff upright in salute while left hand waves a warm saffron-gold ribbon thread gently in the breeze. Positioned on the RIGHT side facing left, silent thumb-sized tactile hand-twisted antique brass-wire songbird companion Armature Wren (coiled brass armature wire frame wrapping a warm natural sculpted cork chest core, two tiny bright amber glass-bead eyes, articulated burnished hammered copper-bronze foil feather wings, slender wire legs perched or fluttering deftly, neat curved brass-wire beak with strictly zero human mouth and zero human hands; realistic tactile wire-craft miniature casting crisp metallic shadows). Thread Weaver stands proudly on the sunlit turntable rim beside hovering Armature Wren. Warm saffron-gold embers and copper glints rise cleanly from the needle staff and bronze wings. Golden light drifts smoothly upward into tranquil twilight studio space ready for the final pull-back. Thread Weaver speaks clearly: \"The span holds strong! Even the deepest glaze cannot freeze a living stitch!\" Voice Lock [Thread Weaver -> Puck]: Consistent upbeat, nimble middle-pitch male voice (Puck), agile and courageous. (subtle expressive 2D stitched-mouth lip-sync while keeping tiny dark bead eyes and yarn texture intact); only Thread Weaver speaks while Armature Wren remains silent. joyful needle chime, brisk copper wing flutter, quiet wooden turntable hum & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-puck",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-thread-weaver",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-armature-wren",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-sculptors-turntable",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-puck",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s4e02-s16",
+          "sceneNum": 16,
+          "titleAr": "خاتمة نظيفة لشارة Sketchic.net (Last-Frame Bridge)",
+          "titleEn": "Clean Sculpted Horizon End-Slate",
+          "goalAr": "Last-Frame Bridge من المشهد 15 (Anti-Cutaway Macro Lock)",
+          "flowPrompt": "Solemn slow upward macro drift drifting calmly above the sunlit turntable rim into serene twilight negative space, continuing seamlessly from the final frame of S15, illuminated by serene twilight amber-and-cobalt studio glow with clean dark negative space across the upper-center two-thirds, extreme macro studio end-slate, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Continuing seamlessly upward from the rising golden ember frame. Warm saffron-gold dust motes and soft cobalt reflections fade gently across open dark slate space. Calm uncluttered final frame centered cleanly with zero baked-in text. Audio Lock: Strictly NO spoken dialogue, NO human voices, NO gibberish speech — calm studio room tone, gentle fading golden thread shimmer foley effects ONLY, strictly NO background music.",
+          "voiceId": null,
+          "attachments": []
+        }
+      ]
     }
   ],
   "characters": [
@@ -13520,6 +14024,48 @@ window.SKETCHIC_CANON_DB = {
       "entityType": "ingredient",
       "entityId": "ing-kintsugi-living-chisel",
       "appearanceRole": "climax_relic"
+    },
+    {
+      "worldId": "world-s4-e02",
+      "entityType": "character",
+      "entityId": "char-makers-echo",
+      "appearanceRole": "narrator_hook"
+    },
+    {
+      "worldId": "world-s4-e02",
+      "entityType": "character",
+      "entityId": "char-thread-weaver",
+      "appearanceRole": "crossover_hero"
+    },
+    {
+      "worldId": "world-s4-e02",
+      "entityType": "character",
+      "entityId": "char-terra-sculptor",
+      "appearanceRole": "lead_heroine"
+    },
+    {
+      "worldId": "world-s4-e02",
+      "entityType": "character",
+      "entityId": "char-armature-wren",
+      "appearanceRole": "companion_guide"
+    },
+    {
+      "worldId": "world-s4-e02",
+      "entityType": "ingredient",
+      "entityId": "ing-cobalt-glaze-basin",
+      "appearanceRole": "primary_hazard"
+    },
+    {
+      "worldId": "world-s4-e02",
+      "entityType": "ingredient",
+      "entityId": "ing-brass-wire-bridge",
+      "appearanceRole": "bridge_span"
+    },
+    {
+      "worldId": "world-s4-e02",
+      "entityType": "ingredient",
+      "entityId": "ing-sculptors-turntable",
+      "appearanceRole": "pin_forge"
     }
   ],
   "comics": [
@@ -18952,6 +19498,253 @@ window.SKETCHIC_CANON_DB = {
               "epilogueAr": "ختام ثلاثية Sketchic — اكتشف اللوحة الحيّة على Sketchic.net",
               "epilogueEn": "End of the Sketchic Trilogy — Explore the Living Canvas at Sketchic.net",
               "imagePrompt": "Hybrid 2D/3D cinematic comic frame from Sketchic Universe (The Living Canvas). As twilight fell, the Maker's hand drew one unbroken stroke crossing effortlessly from sketchbook to glass."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "comic-23",
+      "issueNum": "#23",
+      "slug": "the-terracotta-threshold",
+      "worldId": "world-s4-e01",
+      "status": "published",
+      "isPublic": true,
+      "titleAr": "عتبة الطين الحيّ",
+      "titleEn": "The Terracotta Threshold",
+      "mediumTag": "Ink × Vectors × Living Clay",
+      "tagStyle": "tag-finale",
+      "summaryAr": "ينفلت سلك تسليح نحاسي من دولاب النحت الدوّار ليوقظ غبار الجبس، فيعبر فارس الحبر ونبض المتجهات الجسر النحاسي ليلتقيا نحّاتة الطين وعصفور السلك في مواجهة سادن الخزف الأبدي.",
+      "summaryEn": "As a coiled brass wire snaps loose on the studio turntable, Ink Knight and Vector Sprite cross the Brass Wire Bridge Span to meet Terra Sculptor and Armature Wren just as The Porcelain Castellan moves to seal unfired clay inside eternal plaster molds.",
+      "continuityPrefix": "Hybrid 2D/3D cinematic comic frame from Sketchic Universe — The Terracotta Threshold. Tactile collision between 2D black-ink cutouts, luminous neon vectors, matte handmade stop-motion terracotta clay, twisted brass wire, and sealed bisque-porcelain veined with living kintsugi gold. Strictly NO baked text, NO words, NO speech bubbles, NO borders.",
+      "archiveScriptPath": "07_Sketchic_Comics/23_The_Terracotta_Threshold/01_Bilingual_Comic_Script.md",
+      "archivePromptsPath": "07_Sketchic_Comics/23_The_Terracotta_Threshold/02_Panel_Image_Prompts.md",
+      "webAssetsDir": "assets/images/comics/the-terracotta-threshold",
+      "pages": [
+        {
+          "id": "c23-cover",
+          "pageIndex": 0,
+          "pageKey": "cover",
+          "layout": "cover",
+          "labelAr": "الغلاف",
+          "labelEn": "Cover",
+          "coverImage": "assets/images/comics/the-terracotta-threshold/cover.jpg",
+          "coverArchivePath": "07_Sketchic_Comics/23_The_Terracotta_Threshold/panels/cover.jpg",
+          "coverAspectRatio": "3:4",
+          "coverPrompt": "Textless vertical 3:4 comic cover of The Terracotta Threshold featuring clean top and bottom framing.",
+          "masthead": "SKETCHIC COMICS",
+          "issueBadgeAr": "العدد #23 • الموسم الرابع (ح1)",
+          "issueBadgeEn": "ISSUE #23 • SEASON 4 EP 01",
+          "coverTitleAr": "عتبة الطين الحيّ",
+          "coverTitleEn": "The Terracotta Threshold",
+          "taglineAr": "حيث يعبر الحبر والضوء جسر السلك النحاسي إلى طاولة الطين الحيّ.",
+          "taglineEn": "Where ink and vector light cross the braided brass wire onto the living clay wheel.",
+          "panels": []
+        },
+        {
+          "id": "c23-p1",
+          "pageIndex": 1,
+          "pageKey": "page-1",
+          "layout": "grid-p1",
+          "labelAr": "صفحة 1",
+          "labelEn": "Page 1",
+          "coverImage": null,
+          "coverArchivePath": null,
+          "coverAspectRatio": null,
+          "coverPrompt": null,
+          "masthead": null,
+          "issueBadgeAr": null,
+          "issueBadgeEn": null,
+          "coverTitleAr": null,
+          "coverTitleEn": null,
+          "taglineAr": null,
+          "taglineEn": null,
+          "panels": [
+            {
+              "id": "c23-panel-01",
+              "panelNum": 1,
+              "aspectRatio": "16:9",
+              "imageWebPath": "assets/images/comics/the-terracotta-threshold/panel_01.jpg",
+              "imageArchivePath": "07_Sketchic_Comics/23_The_Terracotta_Threshold/panels/panel_01.jpg",
+              "captionAr": "انفلت سلك التسليح النحاسي فوق دولاب النحت الدوّار، فأطلق غبار الجبس نحو اللوح الرقمي.",
+              "captionEn": "A coiled brass wire snapped loose across the oak turntable, sweeping chalky plaster dust toward the tablet rim.",
+              "speakerAr": null,
+              "speakerEn": null,
+              "speechAr": null,
+              "speechEn": null,
+              "sfxAr": "رنين السلك!",
+              "sfxEn": "WIRE TWANG!",
+              "epilogueAr": null,
+              "epilogueEn": null,
+              "imagePrompt": "Hybrid 2D/3D cinematic comic frame from Sketchic Universe (The Terracotta Threshold). A coiled brass wire snapped loose across the oak turntable, sweeping chalky plaster dust toward the tablet rim."
+            },
+            {
+              "id": "c23-panel-02",
+              "panelNum": 2,
+              "aspectRatio": "4:3",
+              "imageWebPath": "assets/images/comics/the-terracotta-threshold/panel_02.jpg",
+              "imageArchivePath": "07_Sketchic_Comics/23_The_Terracotta_Threshold/panels/panel_02.jpg",
+              "captionAr": "اندفع فارس الحبر ونبض المتجهات معاً فوق جسر السلك النحاسي نحو ركن النحت.",
+              "captionEn": "Ink Knight and Vector Sprite dashed side by side across the braided brass wire span toward the clay studio.",
+              "speakerAr": "نبض المتجهات",
+              "speakerEn": "Vector Sprite",
+              "speechAr": "ذلك السلك النحاسي ينقل شرارة الصانع مباشرةً إلى طاولة النحت!",
+              "speechEn": "That copper wire carries the Maker's spark straight onto the sculpting table!",
+              "sfxAr": "خطى نحاسية",
+              "sfxEn": "BRASS STEP!",
+              "epilogueAr": null,
+              "epilogueEn": null,
+              "imagePrompt": "Hybrid 2D/3D cinematic comic frame from Sketchic Universe (The Terracotta Threshold). Ink Knight and Vector Sprite dashed side by side across the braided brass wire span toward the clay studio."
+            },
+            {
+              "id": "c23-panel-03",
+              "panelNum": 3,
+              "aspectRatio": "4:3",
+              "imageWebPath": "assets/images/comics/the-terracotta-threshold/panel_03.jpg",
+              "imageArchivePath": "07_Sketchic_Comics/23_The_Terracotta_Threshold/panels/panel_03.jpg",
+              "captionAr": "رفعت نحّاتة الطين كفّيها ليستقرّ عصفور السلك النحاسي بأجنحته البرونزية فوق أصابعها.",
+              "captionEn": "From the living terracotta mound, Terra Sculptor rose and cradled hammered-copper Armature Wren upon her hand.",
+              "speakerAr": "نحّاتة الطين",
+              "speakerEn": "Terra Sculptor",
+              "speechAr": "أهلاً بكم على الدولاب! إن استقرّ الجبس فقدنا حرية حركتنا.",
+              "speechEn": "Welcome to the wheel! If the plaster settles, we lose our movement!",
+              "sfxAr": "رفرفة البرونز",
+              "sfxEn": "COPPER FLUTTER",
+              "epilogueAr": null,
+              "epilogueEn": null,
+              "imagePrompt": "Hybrid 2D/3D cinematic comic frame from Sketchic Universe (The Terracotta Threshold). From the living terracotta mound, Terra Sculptor rose and cradled hammered-copper Armature Wren upon her hand."
+            }
+          ]
+        },
+        {
+          "id": "c23-p2",
+          "pageIndex": 2,
+          "pageKey": "page-2",
+          "layout": "grid-p2",
+          "labelAr": "صفحة 2",
+          "labelEn": "Page 2",
+          "coverImage": null,
+          "coverArchivePath": null,
+          "coverAspectRatio": null,
+          "coverPrompt": null,
+          "masthead": null,
+          "issueBadgeAr": null,
+          "issueBadgeEn": null,
+          "coverTitleAr": null,
+          "coverTitleEn": null,
+          "taglineAr": null,
+          "taglineEn": null,
+          "panels": [
+            {
+              "id": "c23-panel-04",
+              "panelNum": 4,
+              "aspectRatio": "3:4",
+              "imageWebPath": "assets/images/comics/the-terracotta-threshold/panel_04.jpg",
+              "imageArchivePath": "07_Sketchic_Comics/23_The_Terracotta_Threshold/panels/panel_04.jpg",
+              "captionAr": "في قبو القوالب الصامتة، ارتفع سادن الخزف بقناعه المغلق وهالة الجبس الجامدة.",
+              "captionEn": "Atop a bisque pedestal in the Plaster Mold Vault, The Porcelain Castellan raised a static white mold halo.",
+              "speakerAr": "سادن الخزف",
+              "speakerEn": "The Porcelain Castellan",
+              "speechAr": "الطين الليّن ينثني وينكسر. ادخلوا في القالب كي تبقوا بلا صدع.",
+              "speechEn": "Soft clay bends and breaks. Step into the mold and endure unbroken.",
+              "sfxAr": "طنين الفرجار",
+              "sfxEn": "CALIPER HUM",
+              "epilogueAr": null,
+              "epilogueEn": null,
+              "imagePrompt": "Hybrid 2D/3D cinematic comic frame from Sketchic Universe (The Terracotta Threshold). Atop a bisque pedestal in the Plaster Mold Vault, The Porcelain Castellan raised a static white mold halo."
+            },
+            {
+              "id": "c23-panel-05",
+              "panelNum": 5,
+              "aspectRatio": "16:9",
+              "imageWebPath": "assets/images/comics/the-terracotta-threshold/panel_05.jpg",
+              "imageArchivePath": "07_Sketchic_Comics/23_The_Terracotta_Threshold/panels/panel_05.jpg",
+              "captionAr": "رفعت نحّاتة الطين حاجزاً من الطين الرطب لتصدّ حلقة الجبس بهدوء ودون انكسار.",
+              "captionEn": "Terra Sculptor shaped a supple damp clay ridge, gently catching the Castellan's sweeping plaster ring.",
+              "speakerAr": null,
+              "speakerEn": null,
+              "speechAr": null,
+              "speechEn": null,
+              "sfxAr": "صدّ طيني!",
+              "sfxEn": "CLAY BARRIER!",
+              "epilogueAr": null,
+              "epilogueEn": null,
+              "imagePrompt": "Hybrid 2D/3D cinematic comic frame from Sketchic Universe (The Terracotta Threshold). Terra Sculptor shaped a supple damp clay ridge, gently catching the Castellan's sweeping plaster ring."
+            },
+            {
+              "id": "c23-panel-06",
+              "panelNum": 6,
+              "aspectRatio": "16:9",
+              "imageWebPath": "assets/images/comics/the-terracotta-threshold/panel_06.jpg",
+              "imageArchivePath": "07_Sketchic_Comics/23_The_Terracotta_Threshold/panels/panel_06.jpg",
+              "captionAr": "عند إزميل الكينتسوغي الحيّ، حوّلت نحّاتة الطين الشقوق الباردة إلى شرارة ذهب متوهّج.",
+              "captionEn": "Kneeling beside the Kintsugi Living Chisel, Terra Sculptor and Armature Wren awakened a ribbon of liquid gold.",
+              "speakerAr": "نحّاتة الطين",
+              "speakerEn": "Terra Sculptor",
+              "speechAr": "انظر! حتى الشقّ يغدو نوراً ذهبياً حين نواصل التشكيل معاً.",
+              "speechEn": "Look! Even a crack becomes golden light when we keep shaping together!",
+              "sfxAr": "توهّج الكينتسوغي!",
+              "sfxEn": "KINTSUGI SPARK!",
+              "epilogueAr": null,
+              "epilogueEn": null,
+              "imagePrompt": "Hybrid 2D/3D cinematic comic frame from Sketchic Universe (The Terracotta Threshold). Kneeling beside the Kintsugi Living Chisel, Terra Sculptor and Armature Wren awakened a ribbon of liquid gold."
+            }
+          ]
+        },
+        {
+          "id": "c23-p3",
+          "pageIndex": 3,
+          "pageKey": "page-3",
+          "layout": "grid-p3",
+          "labelAr": "صفحة 3",
+          "labelEn": "Page 3",
+          "coverImage": null,
+          "coverArchivePath": null,
+          "coverAspectRatio": null,
+          "coverPrompt": null,
+          "masthead": null,
+          "issueBadgeAr": null,
+          "issueBadgeEn": null,
+          "coverTitleAr": null,
+          "coverTitleEn": null,
+          "taglineAr": null,
+          "taglineEn": null,
+          "panels": [
+            {
+              "id": "c23-panel-07",
+              "panelNum": 7,
+              "aspectRatio": "16:9",
+              "imageWebPath": "assets/images/comics/the-terracotta-threshold/panel_07.jpg",
+              "imageArchivePath": "07_Sketchic_Comics/23_The_Terracotta_Threshold/panels/panel_07.jpg",
+              "captionAr": "وثب البطلان فوق درجةٍ طينية ملتفة نحو حافة الدولاب المغمورة بضوء الشمس.",
+              "captionEn": "Guided by golden sparks, Terra Sculptor and Armature Wren leapt onto the sunlit terracotta ridge.",
+              "speakerAr": null,
+              "speakerEn": null,
+              "speechAr": null,
+              "speechEn": null,
+              "sfxAr": "وثبة ذهبية",
+              "sfxEn": "GOLD ASCENT",
+              "epilogueAr": null,
+              "epilogueEn": null,
+              "imagePrompt": "Hybrid 2D/3D cinematic comic frame from Sketchic Universe (The Terracotta Threshold). Guided by golden sparks, Terra Sculptor and Armature Wren leapt onto the sunlit terracotta ridge."
+            },
+            {
+              "id": "c23-panel-08",
+              "panelNum": 8,
+              "aspectRatio": "16:9",
+              "imageWebPath": "assets/images/comics/the-terracotta-threshold/panel_08.jpg",
+              "imageArchivePath": "07_Sketchic_Comics/23_The_Terracotta_Threshold/panels/panel_08.jpg",
+              "captionAr": "التقى سنّ الحبر بأداة النحت فوق شرارة الذهب والسماء ليبقى المرسم حيّاً بلا قيود.",
+              "captionEn": "Ink nib and sculpting tool met above gold and cyan sparks as heroes pledged to keep the atelier alive.",
+              "speakerAr": "فارس الحبر",
+              "speakerEn": "Ink Knight",
+              "speechAr": "إذن سنقف معاً؛ فالحبر والنور والطين ستُبقي هذا المرسم حيّاً!",
+              "speechEn": "Then we stand together—ink, light, and clay will keep this atelier alive!",
+              "sfxAr": "عهد المرسم!",
+              "sfxEn": "ATELIER OATH!",
+              "epilogueAr": "نهاية العدد #23 — يتبع في «مرآة الكوبالت»",
+              "epilogueEn": "End of Issue #23 — Next: \"The Cobalt Glaze\"",
+              "imagePrompt": "Hybrid 2D/3D cinematic comic frame from Sketchic Universe (The Terracotta Threshold). Ink nib and sculpting tool met above gold and cyan sparks as heroes pledged to keep the atelier alive."
             }
           ]
         }

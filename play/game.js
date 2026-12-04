@@ -1,6 +1,6 @@
 const GI18N = {
   ar: {
-    headerSub: "اللعبة التفاعلية — الإصدار 3.0",
+    headerSub: "اللعبة التفاعلية — الإصدار 4.0",
     loreVaultBtn: "خزنة المخطوطة السرية 🔑",
     backHome: "← العودة للموقع",
     hudDimLabel: "البُعد الحالي",
@@ -11,32 +11,36 @@ const GI18N = {
     spectrumSkin: "سيف الطيف الحي ✨",
     stageSwitchBtn: "القائمة / المراحل",
     restartBtn: "إعادة المرحلة",
-    overlayKicker: "SKETCHIC UNIVERSE: THE GAME • EDITION 3.0",
-    titleMain: "سكتشيك — الأبطال السبعة واللوحة الحيّة",
+    overlayKicker: "SKETCHIC UNIVERSE: THE GAME • EDITION 4.0",
+    titleMain: "سكتشيك — الأبطال الثمانية والأفق المنحوت",
     titleDesc:
-      "اختر مرحلتك وبطلك من الأبطال السبعة المعتمدين! اقفز بين صفحة السكتش 2D وطاولة البلوط 3D، أو واجه «ناسك الفراغ الأبيض» و«مهندس الطبقات» على أنغام Flow Music.",
+      "اختر مرحلتك وبطلك من الأبطال الثمانية المعتمدين! اقفز بين الورق 2D وطاولة البلوط 3D، أو واجه «سادن الخزف» مع «نحّاتة الطين» و«عصفور السلك» في الأفق المنحوت.",
     stage1Btn: "المرحلة 1: حافة الممحاة",
     stage2Btn: "المرحلة 2: لوحة لا تُمحى (الزعيم) 🎨",
     stage3Btn: "المرحلة 3: اللوحة الحيّة — مهندس الطبقات ⚡",
+    stage4Btn: "المرحلة 4: الأفق المنحوت — سادن الخزف 🏺",
     ctrlMove: "حركة",
     ctrlJump: "قفز",
     ctrlShift: "تبديل 2D ⇄ 3D",
     ctrlBridge: "رسم جسر حبر (في 2D)",
     ctrlStroke: "ضربة طيف للإكمال",
+    ctrlBridgeS4: "جسر سلكي + موجة كينتسوغي",
     ctrlPower: "قدرة البطل",
     startBtn: "ابدأ المغامرة ▶",
     nextStageBtn: "انتقل للمرحلة 2: الزعيم 🎨",
     nextStageBtn3: "انتقل للمرحلة 3: اللوحة الحيّة ⚡",
+    nextStageBtn4: "انتقل للمرحلة 4: الأفق المنحوت 🏺",
     skipBtn: "تخطي المشهد ⏭",
     btnShift: "تبديل 2D⇄3D",
     btnBridge: "جسر حبر ✒",
     btnStroke: "ضربة طيف ✨",
+    btnBridgeS4: "جسر / كينتسوغي 🏺",
     btnPower: "قدرة [Q] ✨",
     btnJump: "قفز ▲",
     powerReady: "جاهزة",
     loreTitle: "خزنة أكواد المخطوطة السرية",
     loreIntro:
-      "أدخل الرموز المخفية في المواسم الثاني والثالث والرابع (مثل DROPLET-01 وVECTOR-01 وCANVAS-08 وCLAY-00 وTERRA-01) لفتح أسرار الصانع وتفعيل سيف «قلم الطيف الحي».",
+      "أدخل الرموز المخفية في المواسم الثاني والثالث والرابع (مثل DROPLET-01 وVECTOR-01 وCANVAS-08 وCLAY-00 وTERRA-01 وGLAZE-02) لفتح أسرار الصانع وتفعيل سيف «قلم الطيف الحي».",
     loreSubmit: "فتح الكود",
     winTitle1: "انتصار القلم الذهبي!",
     winDesc1:
@@ -46,7 +50,10 @@ const GI18N = {
       "أكملت رسم الناسك بألوان الطيف السبعة! انتقل الآن إلى المرحلة 3 لمواجهة «مهندس الطبقات» وتحرير اللوحة الحيّة.",
     winTitle3: "اللوحة الحيّة المفتوحة للجميع! ⚡✨",
     winDesc3:
-      "لم يطمس أحدٌ الآخر — رقص الحبر الفحمي مع الذهب والمتجهات، فتحوّل «مهندس الطبقات» إلى «حافظ الطبقات المفتوحة» في نهاية ثلاثية Sketchic.net.",
+      "لم يطمس أحدٌ الآخر — رقص الحبر الفحمي مع الذهب والمتجهات، فتحوّل «مهندس الطبقات» إلى «حافظ الطبقات المفتوحة»! انتقل للمرحلة 4: الأفق المنحوت.",
+    winTitle4: "إحياء الكينتسوغي في الأفق المنحوت! 🏺✨",
+    winDesc4:
+      "لم يُكسر الخزف ولم يُمحَ الأثر — سرت عروق الذهب الحيّ عبر قناع «سادن الخزف» ليصون مرونة الطين والورق والخيط والشاشة في مرسمٍ مفتوحٍ للجميع!",
     loseTitle: "ابتلع الضباب الصفحة!",
     loseDesc:
       "نفد الحبر أو أدركتك موجة التسطيح — بدّل بين 2D (شحن أسرع للحبر) و3D (قفز أعلى)، واضغط إعادة المحاولة!",
@@ -54,10 +61,10 @@ const GI18N = {
     dim2D: "صفحة 2D",
     dim3D: "طاولة 3D",
     codeValid: "تم فتح القصاصة السرية وتفعيل طيف الألوان ✓",
-    codeInvalid: "كود غير معروف — ابحث في حلقات الموسمين الثاني والثالث.",
+    codeInvalid: "كود غير معروف — ابحث في حلقات المواسم الثاني والثالث والرابع.",
   },
   en: {
-    headerSub: "Interactive Game — Edition 3.0",
+    headerSub: "Interactive Game — Edition 4.0",
     loreVaultBtn: "Secret Blueprint Vault 🔑",
     backHome: "← Back to Sketchic.net",
     hudDimLabel: "Dimension",
@@ -68,32 +75,36 @@ const GI18N = {
     spectrumSkin: "Living Spectrum Blade ✨",
     stageSwitchBtn: "Stages & Heroes",
     restartBtn: "Restart Stage",
-    overlayKicker: "SKETCHIC UNIVERSE: THE GAME • EDITION 3.0",
-    titleMain: "Sketchic Universe — Seven Heroes & The Living Canvas",
+    overlayKicker: "SKETCHIC UNIVERSE: THE GAME • EDITION 4.0",
+    titleMain: "Sketchic Universe — Eight Heroes & The Sculpted Horizon",
     titleDesc:
-      "Pick any of the seven official Sketchic canon heroes! Dash between 2D sketchbook and 3D desk, or face The Pale Draughtsman and The Layer Architect with Flow Music OST.",
+      "Pick any of the eight official Sketchic canon heroes! Dash between 2D sketchbook and 3D desk, or join Terra Sculptor & Armature Wren against The Porcelain Castellan.",
     stage1Btn: "Stage 1: The Eraser's Edge",
     stage2Btn: "Stage 2: Unfinished Masterpiece (Boss) 🎨",
-    stage3Btn: "Stage 3: The Living Canvas (Final Boss) ⚡",
+    stage3Btn: "Stage 3: The Living Canvas — Layer Architect ⚡",
+    stage4Btn: "Stage 4: The Sculpted Horizon — Porcelain Castellan 🏺",
     ctrlMove: "Move",
     ctrlJump: "Jump",
     ctrlShift: "Shift 2D ⇄ 3D",
     ctrlBridge: "Ink Bridge (in 2D)",
     ctrlStroke: "Paint Spectrum Arc",
+    ctrlBridgeS4: "Wire Bridge + Kintsugi Arc",
     ctrlPower: "Hero Power",
     startBtn: "Start Quest ▶",
     nextStageBtn: "Challenge Stage 2 Boss 🎨",
     nextStageBtn3: "Challenge Stage 3: Layer Architect ⚡",
+    nextStageBtn4: "Challenge Stage 4: Porcelain Castellan 🏺",
     skipBtn: "Skip Cutscene ⏭",
     btnShift: "Shift 2D⇄3D",
     btnBridge: "Ink Bridge ✒",
     btnStroke: "Paint Arc ✨",
+    btnBridgeS4: "Wire / Kintsugi 🏺",
     btnPower: "Power [Q] ✨",
     btnJump: "Jump ▲",
     powerReady: "READY",
     loreTitle: "Secret Blueprint Code Vault",
     loreIntro:
-      "Enter hidden Season 2, 3 & 4 episode codes (DROPLET-01..MASTERPIECE-08, DIGITAL-00..CANVAS-08, CLAY-00, TERRA-01) to unlock Maker lore and empower your hero with the Living Spectrum Blade.",
+      "Enter hidden Season 2, 3 & 4 episode codes (DROPLET-01..MASTERPIECE-08, DIGITAL-00..CANVAS-08, CLAY-00, TERRA-01, GLAZE-02) to unlock Maker lore and empower your hero with the Living Spectrum Blade.",
     loreSubmit: "Unlock Code",
     winTitle1: "Victory at The Golden Nib!",
     winDesc1:
@@ -103,7 +114,10 @@ const GI18N = {
       "You painted The Pale Draughtsman whole! Now enter Stage 3 inside the awakened tablet to harmonize The Layer Architect.",
     winTitle3: "The Living Canvas Unlocked! ⚡✨",
     winDesc3:
-      "Ink, gold, origami, stained glass, and neon vectors dance together without erasure—transforming The Layer Architect into Open Studio Curator!",
+      "Ink, gold, origami, stained glass, and neon vectors dance together—transforming The Layer Architect into Open Studio Curator! Step into Stage 4: The Sculpted Horizon.",
+    winTitle4: "Living Kintsugi Awakens! 🏺✨",
+    winDesc4:
+      "Nothing was shattered or erased—gleaming kintsugi-gold flowed through The Porcelain Castellan's mask, uniting terracotta clay, brass wire, ink, thread, and light!",
     loseTitle: "Wiped by the Flattening Wave!",
     loseDesc:
       "Ink ran dry—shift to 2D PAGE to recharge ink faster or 3D DESK to leap higher, and jump right back in!",
@@ -111,7 +125,7 @@ const GI18N = {
     dim2D: "2D PAGE",
     dim3D: "3D DESK",
     codeValid: "Secret Blueprint unlocked + Spectrum Blade enabled ✓",
-    codeInvalid: "Unknown code — watch Season 2 & 3 episodes for clues.",
+    codeInvalid: "Unknown code — watch Season 2, 3 & 4 episodes for clues.",
   },
 };
 
@@ -192,6 +206,10 @@ const LORE_CODES = {
     ar: ["القصاصة السرية S4-01 — عتبة الطين الحيّ", "عبر «فارس الحبر» و«نبض المتجهات» جسر السلك النحاسي لمساندة «نحّاتة الطين» و«عصفور السلك» داخل قبو القوالب، فأشعل إزميل الكينتسوغي شقوق الجبس بذهبٍ حيّ."],
     en: ["Season 4 Vault #01 — The Terracotta Threshold", "Ink Knight and Vector Sprite crossed the Brass Wire Bridge Span to aid Terra Sculptor and Armature Wren against The Porcelain Castellan, sparking living kintsugi gold inside the plaster mold vault."],
   },
+  "GLAZE-02": {
+    ar: ["القصاصة السرية S4-02 — مرآة الكوبالت", "نسج «حائك الخيوط» خيط الذهب فوق حوض طلاء الكوبالت ليعبر مع «نحّاتة الطين» و«عصفور السلك» قبل أن يتجمّد الخزف في مرآته الساكنة."],
+    en: ["Season 4 Vault #02 — The Cobalt Glaze", "Thread Weaver laced golden embroidery across The Cobalt Glaze Basin to guide Terra Sculptor and Armature Wren past the still ceramic mirror."],
+  },
 };
 
 const HERO_ORDER = [
@@ -202,6 +220,7 @@ const HERO_ORDER = [
   "ink_fox",
   "glass_guardian",
   "vector_sprite",
+  "terra_sculptor",
 ];
 
 const HEROES = {
@@ -338,6 +357,25 @@ const HEROES = {
     abilityAr: "جسر بيزييه نيون عريض (135px) + سرعة +12% + [Q] نبض متجهات يبدد الخطر (210px) ويلوّن الزعيم (+16%)",
     abilityEn: "Wide 135px Neon Bezier Bridge + 12% speed + [Q] Bezier Neon Pulse clears hazards (210px) & paints (+16%)",
   },
+  terra_sculptor: {
+    id: "terra_sculptor",
+    ar: "نحّاتة الطين",
+    en: "Terra Sculptor",
+    portrait: "../assets/images/game/portrait_terra_sculptor.png",
+    sprite: "../assets/images/game/sprite_terra_sculptor.png",
+    bridgeFill: "#C86442",
+    bridgeStroke: "#D4A24C",
+    rimColor: "#D4A24C",
+    renderH: 76,
+    speedMul: 1.04,
+    jumpMul: 1.03,
+    bridgeW: 125,
+    bridgeCost: 18,
+    bridgeTtl: 11.5,
+    powerCd: 4.0,
+    abilityAr: "جسر طين وكينتسوغي (125px) + مرافق عصفور السلك + [Q] إزميل الكينتسوغي (ينحت جسراً ذهبياً، يبدد الخطر 210px ويلهم الزعيم +17%)",
+    abilityEn: "125px Clay-Brass Bridge + Armature Wren companion + [Q] Kintsugi Chisel (spawns golden repair bridge, clears hazards 210px & harmonizes +17%)",
+  },
 };
 
 const SPRITES = {};
@@ -350,12 +388,16 @@ SPRITES.pale_draughtsman = new Image();
 SPRITES.pale_draughtsman.src = "../assets/images/game/sprite_pale_draughtsman.png";
 SPRITES.layer_architect = new Image();
 SPRITES.layer_architect.src = "../assets/images/game/sprite_layer_architect.png";
+SPRITES.armature_wren = new Image();
+SPRITES.armature_wren.src = "../assets/images/game/sprite_armature_wren.png";
+SPRITES.porcelain_castellan = new Image();
+SPRITES.porcelain_castellan.src = "../assets/images/game/sprite_porcelain_castellan.png";
 
 let lang = localStorage.getItem("sketchic_lang") || "ar";
 let selectedHeroId = localStorage.getItem("sketchic_game_hero") || "ink_knight";
 if (!HEROES[selectedHeroId]) selectedHeroId = "ink_knight";
 let selectedStage = Number(localStorage.getItem("sketchic_game_stage") || "1");
-if (selectedStage !== 1 && selectedStage !== 2 && selectedStage !== 3) selectedStage = 1;
+if (![1, 2, 3, 4].includes(selectedStage)) selectedStage = 1;
 let unlockedCodes = JSON.parse(localStorage.getItem("sketchic_lore_codes") || "[]");
 let spectrumEnabled = unlockedCodes.length > 0;
 let sfxEnabled = true;
@@ -376,7 +418,7 @@ ostSting.loop = false;
 ostSting.volume = 0.55;
 
 function isBossStage(stageNum = state.stage) {
-  return stageNum === 2 || stageNum === 3;
+  return stageNum === 2 || stageNum === 3 || stageNum === 4;
 }
 
 function getTargetBgmKey() {
@@ -576,37 +618,56 @@ function buildLevel(stageNum = selectedStage) {
   state.rings = [];
   state.rulerBeam = null;
 
-  if (stageNum === 2 || stageNum === 3) {
+  if (stageNum === 2 || stageNum === 3 || stageNum === 4) {
     const isS3 = stageNum === 3;
+    const isS4 = stageNum === 4;
     state.worldWidth = STAGE2_WIDTH;
     state.fogX = -400;
     state.bossCompletion = 0;
     state.bossPhase = 0;
-    state.cubeSpawnTimer = isS3 ? 1.15 : 1.4;
-    state.rulerSpawnTimer = isS3 ? 3.5 : 4.2;
+    state.cubeSpawnTimer = isS4 ? 1.25 : isS3 ? 1.15 : 1.4;
+    state.rulerSpawnTimer = isS4 ? 3.8 : isS3 ? 3.5 : 4.2;
     state.dropSpawnTimer = 3.2;
-    state.player = { x: 110, y: 360, vx: 0, vy: 0, w: 28, h: 42, onGround: false, facing: 1 };
-    state.platforms = isS3
-      ? [
-          { x: 0, y: 448, w: 960, h: 92, zone: "3D", label: "Awakened Tablet Glass Desk" },
-          { x: 40, y: 360, w: 185, h: 16, zone: "2D", label: "Bezier Cyan Layer" },
-          { x: 255, y: 288, w: 190, h: 16, zone: "3D", label: "Magenta Anchor Pane" },
-          { x: 475, y: 342, w: 175, h: 16, zone: "3D", label: "Gold Washi Balcony" },
-          { x: 265, y: 198, w: 205, h: 16, zone: "2D", label: "Prism Halo Platform" },
-        ]
-      : [
-          { x: 0, y: 448, w: 960, h: 92, zone: "3D", label: "Grand Convergence Oak Desk" },
-          { x: 42, y: 365, w: 190, h: 16, zone: "2D", label: "Sketchbook Safe Page" },
-          { x: 265, y: 292, w: 190, h: 16, zone: "2D", label: "Origami Sky Steps" },
-          { x: 480, y: 345, w: 170, h: 18, zone: "3D", label: "Clockwork Brass Gear" },
-          { x: 285, y: 204, w: 195, h: 16, zone: "3D", label: "Stained-Glass Balcony" },
-        ];
+    state.player = { x: isS4 ? 95 : 110, y: 360, vx: 0, vy: 0, w: 28, h: 42, onGround: false, facing: 1 };
+    if (isS4) {
+      state.platforms = [
+        { x: 0, y: 448, w: 230, h: 92, zone: "3D", label: "Sculptor's Turntable Wheel" },
+        { x: 600, y: 448, w: 360, h: 92, zone: "3D", label: "Bisque Plinth & Kiln Floor" },
+        { x: 242, y: 416, w: 168, h: 14, zone: "2D", label: "Brass Wire Bridge Span I" },
+        { x: 426, y: 376, w: 168, h: 14, zone: "2D", label: "Brass Wire Bridge Span II" },
+        { x: 52, y: 326, w: 175, h: 16, zone: "2D", label: "Terracotta Drying Shelf" },
+        { x: 255, y: 268, w: 185, h: 16, zone: "3D", label: "Kiln Ember Archway Step" },
+        { x: 465, y: 296, w: 172, h: 16, zone: "3D", label: "Plaster Mold Balcony" },
+        { x: 260, y: 186, w: 195, h: 16, zone: "2D", label: "Kintsugi Chisel Perch" },
+      ];
+      state.drops = [
+        { x: 140, y: 288, collected: false },
+        { x: 345, y: 230, collected: false },
+        { x: 550, y: 258, collected: false },
+      ];
+    } else {
+      state.platforms = isS3
+        ? [
+            { x: 0, y: 448, w: 960, h: 92, zone: "3D", label: "Awakened Tablet Glass Desk" },
+            { x: 40, y: 360, w: 185, h: 16, zone: "2D", label: "Bezier Cyan Layer" },
+            { x: 255, y: 288, w: 190, h: 16, zone: "3D", label: "Magenta Anchor Pane" },
+            { x: 475, y: 342, w: 175, h: 16, zone: "3D", label: "Gold Washi Balcony" },
+            { x: 265, y: 198, w: 205, h: 16, zone: "2D", label: "Prism Halo Platform" },
+          ]
+        : [
+            { x: 0, y: 448, w: 960, h: 92, zone: "3D", label: "Grand Convergence Oak Desk" },
+            { x: 42, y: 365, w: 190, h: 16, zone: "2D", label: "Sketchbook Safe Page" },
+            { x: 265, y: 292, w: 190, h: 16, zone: "2D", label: "Origami Sky Steps" },
+            { x: 480, y: 345, w: 170, h: 18, zone: "3D", label: "Clockwork Brass Gear" },
+            { x: 285, y: 204, w: 195, h: 16, zone: "3D", label: "Stained-Glass Balcony" },
+          ];
+      state.drops = [
+        { x: 135, y: 325, collected: false },
+        { x: 355, y: 252, collected: false },
+        { x: 560, y: 306, collected: false },
+      ];
+    }
     state.hazards = [];
-    state.drops = [
-      { x: 135, y: 325, collected: false },
-      { x: 355, y: 252, collected: false },
-      { x: 560, y: 306, collected: false },
-    ];
   } else {
     state.worldWidth = STAGE1_WIDTH;
     state.fogX = -160;
@@ -699,9 +760,14 @@ function showOverlay(mode) {
       overlayDesc.textContent = d.winDesc2;
       nextStageBtn.textContent = d.nextStageBtn3;
       nextStageBtn.hidden = false;
-    } else {
+    } else if (state.stage === 3) {
       overlayTitle.textContent = d.winTitle3;
       overlayDesc.textContent = d.winDesc3;
+      nextStageBtn.textContent = d.nextStageBtn4;
+      nextStageBtn.hidden = false;
+    } else {
+      overlayTitle.textContent = d.winTitle4;
+      overlayDesc.textContent = d.winDesc4;
     }
     startGameBtn.textContent = d.playAgain;
     tryPlayCutscene("../assets/videos/game/Game_Victory_Cutscene.mp4", "victory", false);
@@ -777,7 +843,7 @@ function firePrimaryAction() {
   const hero = HEROES[selectedHeroId];
 
   if (isBossStage()) {
-    // Stage 2 & Stage 3: Cast Living Spectrum / Hybrid Brushstroke toward active Boss
+    // Stage 2, 3 & 4: Cast Living Spectrum / Hybrid / Kintsugi-Gold Arc toward active Boss
     const cost = 12;
     if (state.ink < cost) return;
     state.ink = Math.max(0, state.ink - cost);
@@ -785,7 +851,11 @@ function firePrimaryAction() {
     const py = state.player.y + state.player.h * 0.45;
     const targetX = 768 + (Math.random() - 0.5) * 44;
     const targetY = 235 + (Math.random() - 0.5) * 90;
-    const bonus = (spectrumEnabled ? 4 : 0) + (selectedHeroId === "glass_guardian" ? 2 : 0) + (state.stage === 3 && selectedHeroId === "vector_sprite" ? 2 : 0);
+    const bonus =
+      (spectrumEnabled ? 4 : 0) +
+      (selectedHeroId === "glass_guardian" ? 2 : 0) +
+      (state.stage === 3 && selectedHeroId === "vector_sprite" ? 2 : 0) +
+      (state.stage === 4 && selectedHeroId === "terra_sculptor" ? 3 : 0);
     state.paintArcs.push({
       x: px,
       y: py,
@@ -796,8 +866,23 @@ function firePrimaryAction() {
       t: 0,
       dur: 0.34,
       gain: (state.dim === "3D" ? 9 : 7) + bonus,
-      hue: Math.floor(Math.random() * 360),
+      hue: state.stage === 4 ? 40 + Math.floor(Math.random() * 24) : Math.floor(Math.random() * 360),
+      kintsugi: state.stage === 4 || selectedHeroId === "terra_sculptor",
     });
+    // In Stage 4 (The Sculpted Horizon), 2D strokes also sculpt a temporary Brass-Wire / Kintsugi Bridge
+    if (state.stage === 4 && state.dim === "2D" && state.bridges.length < 4) {
+      const bx = Math.max(20, Math.min(590 - hero.bridgeW, state.player.x + (state.player.facing > 0 ? 18 : -(hero.bridgeW - 10))));
+      const by = Math.min(432, state.player.y + state.player.h + 2);
+      state.bridges.push({
+        x: bx,
+        y: by,
+        w: Math.min(125, hero.bridgeW),
+        h: 12,
+        zone: "BOTH",
+        ttl: 7.5,
+        hero: selectedHeroId,
+      });
+    }
     playSfx("stroke");
     updateHud();
     return;
@@ -895,6 +980,22 @@ function triggerHeroPower() {
     state.rings.push({ x: px, y: py, r: 16, maxR: 210, color: "#00E5FF" });
     state.rings.push({ x: px, y: py, r: 8, maxR: 145, color: "#FF4D8D" });
     clearNearbyBossCubes(px, py, 210, 16);
+  } else if (selectedHeroId === "terra_sculptor") {
+    state.rings.push({ x: px, y: py, r: 16, maxR: 215, color: "#D4A24C" });
+    state.rings.push({ x: px, y: py, r: 10, maxR: 150, color: "#2B4C7E" });
+    const bridgeW = 135;
+    const bx = Math.max(16, Math.min((isBossStage() ? 640 : state.worldWidth) - bridgeW, px - bridgeW / 2));
+    const by = Math.min(434, p.y + p.h + 2);
+    state.bridges.push({
+      x: bx,
+      y: by,
+      w: bridgeW,
+      h: 12,
+      zone: "BOTH",
+      ttl: 8.5,
+      hero: "terra_sculptor",
+    });
+    clearNearbyBossCubes(px, py, 210, state.stage === 4 ? 19 : 17);
   }
   updateHud();
 }
@@ -963,7 +1064,7 @@ function update(dt) {
   }
 
   const prevBottom = p.y + p.h;
-  const maxX = state.stage === 2 ? 645 : state.worldWidth - p.w;
+  const maxX = isBossStage() ? 645 : state.worldWidth - p.w;
   p.x = Math.max(16, Math.min(maxX, p.x + p.vx * dt));
   p.y += p.vy * dt;
   p.onGround = false;
@@ -980,6 +1081,16 @@ function update(dt) {
     }
   }
 
+  // Stage 4 Cobalt Glaze Basin gentle bounce hazard (No Gore)
+  if (state.stage === 4 && p.x + p.w > 236 && p.x < 594 && p.y + p.h >= 456) {
+    p.y = 456 - p.h;
+    p.vy = -560;
+    p.onGround = false;
+    state.rings.push({ x: p.x + p.w / 2, y: 454, r: 10, maxR: 68, color: "#2B4C7E" });
+    handleHazardImpact();
+    if (state.mode !== "play") return;
+  }
+
   state.bridges = state.bridges.filter((b) => {
     b.ttl -= dt;
     return b.ttl > 0;
@@ -993,22 +1104,23 @@ function update(dt) {
 
   const hazardTimeScale = state.slowTimer > 0 ? 0.45 : 1.0;
 
-  // Boss Arena Patterns & Paint Arcs (Stage 2 & Stage 3)
+  // Boss Arena Patterns & Paint Arcs (Stages 2, 3 & 4)
   if (isBossStage()) {
-    const tempo = (state.stage === 3 ? 1.18 : 1.0) + state.bossPhase * 0.18;
+    const tempo = (state.stage === 4 ? 1.15 : state.stage === 3 ? 1.18 : 1.0) + state.bossPhase * 0.18;
 
-    // Spawn falling Eraser Cubes
+    // Spawn falling Cubes / Cobalt Glaze / Plaster Molds
     state.cubeSpawnTimer -= dt * tempo * hazardTimeScale;
     if (state.cubeSpawnTimer <= 0) {
       state.cubeSpawnTimer = Math.max(0.85, 2.0 - state.bossPhase * 0.25);
       const cx = 60 + Math.random() * 540;
+      const hazardKind = state.stage === 4 ? (Math.random() < 0.55 ? "glaze" : "mold") : "cube";
       state.hazards.push({
         x: cx,
         y: -26,
         vy: (190 + state.bossPhase * 35) * hazardTimeScale,
         warn: 0.55,
         r: 15,
-        kind: "cube",
+        kind: hazardKind,
       });
     }
 
@@ -1036,27 +1148,36 @@ function update(dt) {
       }
     }
 
-    // Periodic Golden Ink Drop refill in Stage 2
+    // Periodic Golden Ink Drop refill in Boss Stages
     state.dropSpawnTimer -= dt;
     if (state.dropSpawnTimer <= 0 && state.drops.filter((d) => !d.collected).length < 4) {
       state.dropSpawnTimer = 3.8;
-      const spots = [
-        { x: 135, y: 330 },
-        { x: 360, y: 256 },
-        { x: 560, y: 310 },
-        { x: 380, y: 170 },
-        { x: 240, y: 412 },
-      ];
+      const spots =
+        state.stage === 4
+          ? [
+              { x: 140, y: 288 },
+              { x: 345, y: 230 },
+              { x: 550, y: 258 },
+              { x: 355, y: 148 },
+              { x: 325, y: 378 },
+            ]
+          : [
+              { x: 135, y: 330 },
+              { x: 360, y: 256 },
+              { x: 560, y: 310 },
+              { x: 380, y: 170 },
+              { x: 240, y: 412 },
+            ];
       const sp = spots[Math.floor(Math.random() * spots.length)];
       state.drops.push({ x: sp.x, y: sp.y, collected: false });
     }
 
-    // Animate Paint Arcs hitting The Pale Draughtsman
+    // Animate Paint Arcs hitting active Boss
     state.paintArcs = state.paintArcs.filter((arc) => {
       arc.t += dt / arc.dur;
       if (arc.t >= 1) {
         advanceBossCompletion(arc.gain);
-        state.rings.push({ x: arc.tx, y: arc.ty, r: 8, maxR: 62, color: "rainbow" });
+        state.rings.push({ x: arc.tx, y: arc.ty, r: 8, maxR: 62, color: arc.kintsugi ? "#D4A24C" : "rainbow" });
         return false;
       }
       return true;
@@ -1064,7 +1185,7 @@ function update(dt) {
     if (state.mode !== "play") return;
   }
 
-  // Update hazards (Stage 1 + Stage 2 Cubes)
+  // Update hazards (Stage 1 + Boss Cubes/Glaze/Molds)
   const remainingHazards = [];
   for (const h of state.hazards) {
     if (h.kind === "pencil") {
@@ -1073,14 +1194,14 @@ function update(dt) {
     } else if (h.kind === "water") {
       h.y += h.vy * dt * hazardTimeScale;
       if (h.y > h.dropY) h.y = h.baseY;
-    } else if (h.kind === "cube") {
+    } else if (h.kind === "cube" || h.kind === "glaze" || h.kind === "mold") {
       if (h.warn > 0) {
         h.warn -= dt * hazardTimeScale;
         remainingHazards.push(h);
         continue;
       }
       h.y += h.vy * dt * hazardTimeScale;
-      if (h.y > 460) continue; // dissolves on desk floor
+      if (h.y > 460) continue; // dissolves on desk/basin floor
     }
 
     const dx = p.x + p.w / 2 - h.x;
@@ -1089,7 +1210,7 @@ function update(dt) {
       if (h.kind === "water") {
         handleHazardImpact();
         if (state.mode !== "play") return;
-      } else if (h.kind === "cube") {
+      } else if (h.kind === "cube" || h.kind === "glaze" || h.kind === "mold") {
         handleHazardImpact();
         if (state.mode !== "play") return;
         continue;
@@ -1143,7 +1264,30 @@ function draw() {
   ctx.clearRect(0, 0, canvas.width, canvas.height);
   const animTime = performance.now() / 1000;
 
-  if (state.stage === 3) {
+  if (state.stage === 4) {
+    // Stage 4 The Sculpted Horizon: Terracotta kiln atelier morphing into gleaming Kintsugi-gold harmony!
+    const pct = state.bossCompletion / 100;
+    const grad = ctx.createLinearGradient(0, 0, canvas.width, canvas.height);
+    grad.addColorStop(0, state.dim === "2D" ? "#261611" : "#181210");
+    grad.addColorStop(0.55, pct > 0.5 ? "#382117" : "#221614");
+    grad.addColorStop(1, pct > 0.75 ? "#4a3019" : "#2b1c15");
+    ctx.fillStyle = grad;
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+    // Kiln Ember Archway silhouette & warm glow in background
+    const kilnGrad = ctx.createRadialGradient(350, 390, 20, 350, 380, 290);
+    kilnGrad.addColorStop(0, `rgba(200, 100, 66, ${0.22 + pct * 0.24})`);
+    kilnGrad.addColorStop(0.6, `rgba(212, 162, 76, ${0.08 + pct * 0.16})`);
+    kilnGrad.addColorStop(1, "rgba(0, 0, 0, 0)");
+    ctx.fillStyle = kilnGrad;
+    ctx.fillRect(0, 40, canvas.width, 420);
+
+    ctx.strokeStyle = "rgba(212, 162, 76, 0.22)";
+    ctx.lineWidth = 3;
+    ctx.beginPath();
+    ctx.arc(350, 448, 220, Math.PI, 0);
+    ctx.stroke();
+  } else if (state.stage === 3) {
     // Stage 3 The Living Canvas RGB Glass Studio backdrop morphs from cold slate-violet into open studio gold & cyan!
     const pct = state.bossCompletion / 100;
     const grad = ctx.createLinearGradient(0, 0, canvas.width, canvas.height);
@@ -1226,7 +1370,46 @@ function draw() {
 
   // Platforms
   for (const s of state.platforms) {
-    if (state.stage === 3) {
+    if (state.stage === 4) {
+      if (s.label.includes("Brass Wire")) {
+        // Coiled Brass-Wire Bridge Span with copper-bronze tension cables & end posts
+        ctx.fillStyle = "rgba(184, 115, 51, 0.26)";
+        ctx.fillRect(s.x, s.y, s.w, s.h);
+        ctx.strokeStyle = "#D4A24C";
+        ctx.lineWidth = 2.2;
+        ctx.beginPath();
+        ctx.moveTo(s.x, s.y + 3);
+        ctx.lineTo(s.x + s.w, s.y + 3);
+        ctx.moveTo(s.x, s.y + s.h - 2);
+        ctx.lineTo(s.x + s.w, s.y + s.h - 2);
+        for (let wx = s.x + 10; wx < s.x + s.w - 8; wx += 18) {
+          ctx.moveTo(wx, s.y + 2);
+          ctx.lineTo(wx + 9, s.y + s.h - 2);
+          ctx.lineTo(wx + 18, s.y + 2);
+        }
+        ctx.stroke();
+        ctx.fillStyle = "#B87333";
+        ctx.fillRect(s.x - 3, s.y - 4, 8, s.h + 8);
+        ctx.fillRect(s.x + s.w - 5, s.y - 4, 8, s.h + 8);
+      } else if (s.label.includes("Turntable") || s.label.includes("Terracotta") || s.label.includes("Kiln")) {
+        ctx.fillStyle = s.label.includes("Turntable") ? "#5d2e1f" : "#7c3b27";
+        ctx.fillRect(s.x, s.y, s.w, s.h);
+        ctx.strokeStyle = "#D4A24C";
+        ctx.lineWidth = 2;
+        ctx.strokeRect(s.x, s.y, s.w, s.h);
+        if (s.label.includes("Turntable")) {
+          ctx.fillStyle = "#C86442";
+          ctx.fillRect(s.x, s.y, s.w, 12);
+        }
+      } else {
+        // Bisque-porcelain / Plaster Mold shelf
+        ctx.fillStyle = s.label.includes("Plaster") || s.label.includes("Bisque") ? "#d8c7a6" : "#4a3b31";
+        ctx.fillRect(s.x, s.y, s.w, s.h);
+        ctx.strokeStyle = s.label.includes("Kintsugi") ? "#D4A24C" : "#2B4C7E";
+        ctx.lineWidth = 2;
+        ctx.strokeRect(s.x, s.y, s.w, s.h);
+      }
+    } else if (state.stage === 3) {
       const isCyan = s.label.includes("Bezier") || s.label.includes("Halo");
       ctx.fillStyle = isCyan ? "rgba(0, 229, 255, 0.16)" : s.label.includes("Magenta") ? "rgba(255, 62, 165, 0.18)" : "rgba(28, 32, 48, 0.88)";
       ctx.fillRect(s.x, s.y, s.w, s.h);
@@ -1246,6 +1429,24 @@ function draw() {
       ctx.lineWidth = 1.5;
       ctx.strokeRect(s.x, s.y, s.w, s.h);
     }
+  }
+
+  // Stage 4 Cobalt Glaze Basin pool between Turntable Wheel and Bisque Plinth
+  if (state.stage === 4) {
+    const basinGrad = ctx.createLinearGradient(0, 454, 0, 540);
+    basinGrad.addColorStop(0, "#2B4C7E");
+    basinGrad.addColorStop(1, "#12213b");
+    ctx.fillStyle = basinGrad;
+    ctx.fillRect(230, 456, 370, 84);
+    ctx.strokeStyle = "#60a5fa";
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    for (let gx = 232; gx <= 598; gx += 12) {
+      const gy = 458 + Math.sin(animTime * 3.4 + gx * 0.06) * 2.5;
+      if (gx === 232) ctx.moveTo(gx, gy);
+      else ctx.lineTo(gx, gy);
+    }
+    ctx.stroke();
   }
 
   // Drawn hero bridges
@@ -1326,13 +1527,18 @@ function draw() {
 function drawStage2Boss(animTime) {
   const pct = state.bossCompletion / 100;
   const isS3 = state.stage === 3;
+  const isS4 = state.stage === 4;
   const bx = 775;
-  const by = 448 + Math.sin(animTime * 2.1) * 7;
+  const by = 448 + Math.sin(animTime * 2.1) * (isS4 ? 4 : 7);
 
   ctx.save();
-  // Wireframe aura transitions into warm Open Studio glow as harmony approaches 100%!
+  // Wireframe / Bisque aura transitions into warm Kintsugi / Open Studio glow as harmony approaches 100%!
   const auraRad = ctx.createRadialGradient(bx, by - 170, 15, bx, by - 170, 175);
-  if (pct >= 0.5) {
+  if (isS4) {
+    auraRad.addColorStop(0, `rgba(212, 162, 76, ${0.24 + pct * 0.44})`);
+    auraRad.addColorStop(0.55, `rgba(200, 100, 66, ${0.14 + pct * 0.22})`);
+    auraRad.addColorStop(1, "rgba(0,0,0,0)");
+  } else if (pct >= 0.5) {
     auraRad.addColorStop(0, isS3 ? `rgba(0, 229, 255, ${0.28 + pct * 0.35})` : `rgba(244, 196, 78, ${0.28 + pct * 0.35})`);
     auraRad.addColorStop(0.55, isS3 ? `rgba(229, 190, 115, ${0.18 + pct * 0.25})` : `rgba(56, 163, 165, ${0.15 + pct * 0.2})`);
     auraRad.addColorStop(1, "rgba(0,0,0,0)");
@@ -1343,22 +1549,47 @@ function drawStage2Boss(animTime) {
   ctx.fillStyle = auraRad;
   ctx.fillRect(bx - 190, 40, 380, 420);
 
-  const bossImg = isS3 ? SPRITES.layer_architect : SPRITES.pale_draughtsman;
+  // Orbiting antique brass caliper rings behind The Porcelain Castellan
+  if (isS4) {
+    ctx.save();
+    ctx.translate(bx, by - 205);
+    ctx.rotate(animTime * 0.45);
+    ctx.strokeStyle = pct >= 0.5 ? "#D4A24C" : "#B87333";
+    ctx.lineWidth = 3;
+    ctx.beginPath();
+    ctx.arc(0, 0, 104, 0.2, Math.PI * 1.45);
+    ctx.stroke();
+    ctx.rotate(-animTime * 0.85);
+    ctx.strokeStyle = "#D4A24C";
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.arc(0, 0, 82, 0.8, Math.PI * 1.8);
+    ctx.stroke();
+    ctx.restore();
+  }
+
+  const bossImg = isS4 ? SPRITES.porcelain_castellan : isS3 ? SPRITES.layer_architect : SPRITES.pale_draughtsman;
   if (bossImg && bossImg.complete && bossImg.naturalWidth > 0) {
-    const bh = isS3 ? 305 : 315;
+    const bh = isS4 ? 320 : isS3 ? 305 : 315;
     const bw = bh * (bossImg.naturalWidth / bossImg.naturalHeight);
-    ctx.shadowColor = pct >= 0.25 ? `hsl(${(animTime * 90) % 360}, 85%, 62%)` : isS3 ? "rgba(0, 229, 255, 0.45)" : "rgba(216, 223, 230, 0.45)";
+    ctx.shadowColor = isS4
+      ? `rgba(212, 162, 76, ${0.35 + pct * 0.55})`
+      : pct >= 0.25
+        ? `hsl(${(animTime * 90) % 360}, 85%, 62%)`
+        : isS3
+          ? "rgba(0, 229, 255, 0.45)"
+          : "rgba(216, 223, 230, 0.45)";
     ctx.shadowBlur = 10 + pct * 22;
     ctx.drawImage(bossImg, bx - bw / 2, by - bh, bw, bh);
   }
 
-  // Painted Masterpiece Color Ribbons orbiting as completion grows
+  // Kintsugi-gold restoration seams / Painted Masterpiece Color Ribbons orbiting as completion grows
   const ribbonCount = Math.floor(state.bossCompletion / 12);
   for (let i = 0; i < ribbonCount; i++) {
     const ang = animTime * 1.6 + i * 0.78;
     const rx = bx + Math.cos(ang) * 72;
     const ry = by - 170 + Math.sin(ang * 1.3) * 105;
-    ctx.fillStyle = `hsl(${(i * 45 + animTime * 60) % 360}, 92%, 65%)`;
+    ctx.fillStyle = isS4 ? (i % 2 === 0 ? "#D4A24C" : "#C86442") : `hsl(${(i * 45 + animTime * 60) % 360}, 92%, 65%)`;
     ctx.beginPath();
     ctx.arc(rx, ry, 5, 0, Math.PI * 2);
     ctx.fill();
@@ -1369,14 +1600,27 @@ function drawStage2Boss(animTime) {
 function drawStage2RulerBeam(animTime) {
   const rb = state.rulerBeam;
   if (!rb) return;
+  const isS4 = state.stage === 4;
   ctx.save();
   if (rb.state === "warn") {
-    ctx.strokeStyle = `rgba(216, 223, 230, ${0.4 + 0.4 * Math.sin(animTime * 20)})`;
+    ctx.strokeStyle = isS4
+      ? `rgba(212, 162, 76, ${0.45 + 0.4 * Math.sin(animTime * 20)})`
+      : `rgba(216, 223, 230, ${0.4 + 0.4 * Math.sin(animTime * 20)})`;
     ctx.setLineDash([8, 8]);
     ctx.lineWidth = 3;
     ctx.beginPath();
     ctx.moveTo(0, 434);
     ctx.lineTo(660, 434);
+    ctx.stroke();
+  } else if (isS4) {
+    // Antique Brass & Copper-Bronze Kiln Caliper sweeping across workshop floor
+    ctx.fillStyle = "#B87333";
+    ctx.fillRect(rb.x - 26, 420, 52, 28);
+    ctx.strokeStyle = "#D4A24C";
+    ctx.lineWidth = 2.5;
+    ctx.strokeRect(rb.x - 26, 420, 52, 28);
+    ctx.beginPath();
+    ctx.arc(rb.x, 434, 9, 0, Math.PI * 2);
     ctx.stroke();
   } else {
     // Silver metallic drafting straightedge sweeping across floor
@@ -1390,15 +1634,35 @@ function drawStage2RulerBeam(animTime) {
 }
 
 function drawHazard(h, animTime) {
-  if (h.kind === "cube") {
+  if (h.kind === "cube" || h.kind === "glaze" || h.kind === "mold") {
     ctx.save();
     if (h.warn > 0) {
-      ctx.strokeStyle = "rgba(216,223,230,0.45)";
+      ctx.strokeStyle = h.kind === "glaze" ? "rgba(43, 76, 126, 0.72)" : h.kind === "mold" ? "rgba(232, 227, 217, 0.65)" : "rgba(216,223,230,0.45)";
       ctx.setLineDash([6, 6]);
       ctx.beginPath();
       ctx.moveTo(h.x, 0);
       ctx.lineTo(h.x, 448);
       ctx.stroke();
+    } else if (h.kind === "glaze") {
+      ctx.translate(h.x, h.y);
+      ctx.fillStyle = "#2B4C7E";
+      ctx.beginPath();
+      ctx.moveTo(0, -16);
+      ctx.bezierCurveTo(15, -2, 14, 15, 0, 15);
+      ctx.bezierCurveTo(-14, 15, -15, -2, 0, -16);
+      ctx.closePath();
+      ctx.fill();
+      ctx.strokeStyle = "#93c5fd";
+      ctx.lineWidth = 1.8;
+      ctx.stroke();
+    } else if (h.kind === "mold") {
+      ctx.translate(h.x, h.y);
+      ctx.rotate(animTime * 1.8);
+      ctx.fillStyle = "#E8E3D9";
+      ctx.fillRect(-13, -13, 26, 26);
+      ctx.strokeStyle = "#D4A24C";
+      ctx.lineWidth = 1.8;
+      ctx.strokeRect(-13, -13, 26, 26);
     } else {
       ctx.translate(h.x, h.y);
       ctx.rotate(animTime * 2.4);
@@ -1548,6 +1812,21 @@ function drawHeroSprite(p, hero, animTime) {
     ctx.strokeStyle = hero.rimColor;
     ctx.fillRect(-p.w / 2, -p.h, p.w, p.h - 4);
   }
+
+  // Armature Wren brass-wire songbird companion fluttering beside Terra Sculptor (and in Stage 4)
+  if ((hero.id === "terra_sculptor" || state.stage === 4) && SPRITES.armature_wren && SPRITES.armature_wren.complete && SPRITES.armature_wren.naturalWidth > 0) {
+    const wrenImg = SPRITES.armature_wren;
+    const wh = 30 * (1 + Math.sin(animTime * 15) * 0.04);
+    const ww = wh * (wrenImg.naturalWidth / wrenImg.naturalHeight);
+    const wy = -hero.renderH - 6 + Math.sin(animTime * 5.2) * 5;
+    ctx.save();
+    ctx.translate(-30, wy);
+    ctx.scale(-1, 1);
+    ctx.shadowColor = "rgba(212, 162, 76, 0.55)";
+    ctx.shadowBlur = 8;
+    ctx.drawImage(wrenImg, -ww / 2, -wh / 2, ww, wh);
+    ctx.restore();
+  }
   ctx.restore();
 }
 
@@ -1611,8 +1890,8 @@ function updateHud() {
 function syncActionLabels() {
   const d = GI18N[lang];
   const isBoss = isBossStage(selectedStage);
-  if (ctrlActionText) ctrlActionText.textContent = isBoss ? d.ctrlStroke : d.ctrlBridge;
-  if (touchBridgeBtn) touchBridgeBtn.textContent = isBoss ? d.btnStroke : d.btnBridge;
+  if (ctrlActionText) ctrlActionText.textContent = selectedStage === 4 ? d.ctrlBridgeS4 : isBoss ? d.ctrlStroke : d.ctrlBridge;
+  if (touchBridgeBtn) touchBridgeBtn.textContent = selectedStage === 4 ? d.btnBridgeS4 : isBoss ? d.btnStroke : d.btnBridge;
 }
 
 function setSelectedHero(heroId) {
@@ -1624,7 +1903,7 @@ function setSelectedHero(heroId) {
 }
 
 function setSelectedStage(stageNum) {
-  selectedStage = stageNum === 3 ? 3 : stageNum === 2 ? 2 : 1;
+  selectedStage = [1, 2, 3, 4].includes(stageNum) ? stageNum : 1;
   localStorage.setItem("sketchic_game_stage", String(selectedStage));
   if (stageSelector) {
     stageSelector.querySelectorAll(".stage-btn").forEach((btn) => {
@@ -1736,7 +2015,7 @@ if (nextStageBtn) {
   nextStageBtn.addEventListener("click", () => {
     ostSting.pause();
     ostSting.currentTime = 0;
-    const nextS = state.stage === 2 ? 3 : 2;
+    const nextS = state.stage === 1 ? 2 : state.stage === 2 ? 3 : 4;
     setSelectedStage(nextS);
     syncBgmPlayback(true);
     startRunWithIntro(nextS);
@@ -1797,6 +2076,37 @@ loreForm.addEventListener("submit", (e) => {
     loreFeedback.textContent = d.codeInvalid;
   }
 });
+
+function ensureSeason4Dom() {
+  if (stageSelector && !stageSelector.querySelector('[data-stage="4"]')) {
+    const s4Btn = document.createElement("button");
+    s4Btn.type = "button";
+    s4Btn.className = "stage-btn";
+    s4Btn.setAttribute("data-stage", "4");
+    s4Btn.setAttribute("aria-pressed", "false");
+    s4Btn.setAttribute("data-gi18n", "stage4Btn");
+    s4Btn.textContent = GI18N[lang].stage4Btn;
+    stageSelector.appendChild(s4Btn);
+  }
+  if (heroRoster && !heroRoster.querySelector('[data-hero="terra_sculptor"]')) {
+    const tsBtn = document.createElement("button");
+    tsBtn.type = "button";
+    tsBtn.className = "hero-card";
+    tsBtn.setAttribute("data-hero", "terra_sculptor");
+    tsBtn.setAttribute("aria-pressed", "false");
+    const img = document.createElement("img");
+    img.src = HEROES.terra_sculptor.portrait;
+    img.alt = "Terra Sculptor";
+    const span = document.createElement("span");
+    span.setAttribute("data-hero-label", "terra_sculptor");
+    span.textContent = HEROES.terra_sculptor[lang];
+    tsBtn.appendChild(img);
+    tsBtn.appendChild(span);
+    heroRoster.appendChild(tsBtn);
+  }
+}
+
+ensureSeason4Dom();
 
 if (hudHeroBtn) {
   hudHeroBtn.addEventListener("click", () => {

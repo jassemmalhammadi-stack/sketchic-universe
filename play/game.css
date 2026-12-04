@@ -242,14 +242,14 @@ body {
 .overlay-card {
   position: relative;
   z-index: 2;
-  max-width: 760px;
+  max-width: 780px;
   max-height: 100%;
   overflow-y: auto;
   text-align: center;
-  background: rgba(21, 19, 16, 0.84);
+  background: rgba(21, 19, 16, 0.86);
   border: 1px solid rgba(232, 168, 56, 0.35);
   border-radius: 16px;
-  padding: 1.05rem 1.35rem;
+  padding: 0.9rem 1.2rem;
   backdrop-filter: blur(8px);
 }
 
@@ -312,10 +312,10 @@ body {
   background: rgba(12, 11, 10, 0.78);
   border: 1px solid var(--ink-border);
   color: var(--paper-muted);
-  padding: 0.35rem 0.85rem;
+  padding: 0.3rem 0.74rem;
   border-radius: 999px;
   font-family: inherit;
-  font-size: 0.76rem;
+  font-size: 0.73rem;
   font-weight: 700;
   cursor: pointer;
   transition: all 0.16s ease;
@@ -330,6 +330,13 @@ body {
   background: rgba(232, 168, 56, 0.2);
   border-color: var(--gold);
   color: var(--gold);
+}
+
+.stage-btn[data-stage="4"].active {
+  background: rgba(200, 100, 66, 0.24);
+  border-color: #d4a24c;
+  color: #f4d084;
+  box-shadow: 0 0 14px rgba(212, 162, 76, 0.24);
 }
 
 .hero-roster {
@@ -406,6 +413,17 @@ body {
 
 .hero-card.active img {
   border-color: var(--gold);
+}
+
+.hero-card[data-hero="terra_sculptor"].active {
+  border-color: #d4a24c;
+  background: rgba(200, 100, 66, 0.2);
+  color: #f4d084;
+  box-shadow: 0 0 14px rgba(200, 100, 66, 0.28);
+}
+
+.hero-card[data-hero="terra_sculptor"].active img {
+  border-color: #2b4c7e;
 }
 
 @media (max-width: 620px) {
