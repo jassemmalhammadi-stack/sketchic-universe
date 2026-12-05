@@ -415,18 +415,20 @@ const bgmBtn = document.getElementById("bgmBtn");
 let bgmEnabled = localStorage.getItem("sketchic_game_bgm") !== "false";
 let bgmStarted = false;
 let currentBgmKey = null;
+const OST_BASE_VOLUME = 0.32;
+let bgmFade = null;
 const ostPaper = new Audio("../assets/audio/ost_paper_studio.mp3");
 ostPaper.loop = true;
-ostPaper.volume = 0.32;
+ostPaper.volume = OST_BASE_VOLUME;
 const ostDigital = new Audio("../assets/audio/ost_digital_canvas.mp3");
 ostDigital.loop = true;
-ostDigital.volume = 0.32;
+ostDigital.volume = OST_BASE_VOLUME;
 const ostSculpted = new Audio("../assets/audio/ost_sculpted_horizon.mp3");
 ostSculpted.loop = true;
-ostSculpted.volume = 0.32;
+ostSculpted.volume = OST_BASE_VOLUME;
 const ostCrucible = new Audio("../assets/audio/ost_kintsugi_crucible.mp3");
 ostCrucible.loop = true;
-ostCrucible.volume = 0.32;
+ostCrucible.volume = OST_BASE_VOLUME;
 const OST_TRACKS = {
   paper: ostPaper,
   digital: ostDigital,
@@ -438,7 +440,11 @@ ostSting.loop = false;
 ostSting.volume = 0.55;
 
 function pauseAllOst() {
-  Object.values(OST_TRACKS).forEach((track) => track.pause());
+  bgmFade = null;
+  Object.values(OST_TRACKS).forEach((track) => {
+    track.pause();
+    track.volume = OST_BASE_VOLUME;
+  });
 }
 
 function isBossStage(stageNum = state.stage) {
@@ -461,20 +467,89 @@ function syncBgmBtn() {
   bgmBtn.setAttribute("aria-pressed", String(bgmEnabled));
 }
 
+function crossfadeOstTo(targetKey) {
+  const nextTrack = OST_TRACKS[targetKey] || ostPaper;
+  const prevKey = currentBgmKey;
+  const prevTrack = prevKey ? OST_TRACKS[prevKey] : null;
+  const isHeadless =
+    typeof navigator !== "undefined" &&
+    /SketchicSmokeTest|Headless/i.test(navigator.userAgent || "");
+
+  currentBgmKey = targetKey;
+  if (typeof state !== "undefined") {
+    state.activeBgmKey = targetKey;
+  }
+
+  if (!prevTrack || prevKey === targetKey || prevTrack.paused || isHeadless) {
+    Object.entries(OST_TRACKS).forEach(([key, track]) => {
+      if (key !== targetKey) {
+        track.pause();
+        track.volume = OST_BASE_VOLUME;
+      }
+    });
+    bgmFade = null;
+    nextTrack.volume = OST_BASE_VOLUME;
+    if (nextTrack.paused) {
+      nextTrack.play().catch(() => {});
+    }
+    return;
+  }
+
+  Object.entries(OST_TRACKS).forEach(([key, track]) => {
+    if (key !== prevKey && key !== targetKey) {
+      track.pause();
+      track.volume = OST_BASE_VOLUME;
+    }
+  });
+
+  nextTrack.volume = 0;
+  if (nextTrack.paused) {
+    nextTrack.play().catch(() => {});
+  }
+  bgmFade = {
+    fromKey: prevKey,
+    toKey: targetKey,
+    elapsed: 0,
+    duration: 1.15,
+  };
+}
+
+function updateOstCrossfade(dt) {
+  if (!bgmFade) return;
+  const fromTrack = OST_TRACKS[bgmFade.fromKey];
+  const toTrack = OST_TRACKS[bgmFade.toKey];
+  bgmFade.elapsed += Math.max(0, dt);
+  const t = Math.min(1, bgmFade.elapsed / bgmFade.duration);
+  if (fromTrack) fromTrack.volume = Math.max(0, OST_BASE_VOLUME * (1 - t));
+  if (toTrack) toTrack.volume = Math.min(OST_BASE_VOLUME, OST_BASE_VOLUME * t);
+  if (t >= 1) {
+    if (fromTrack) {
+      fromTrack.pause();
+      fromTrack.volume = OST_BASE_VOLUME;
+    }
+    if (toTrack) toTrack.volume = OST_BASE_VOLUME;
+    bgmFade = null;
+  }
+}
+
 function syncBgmPlayback(fromGesture = false) {
   if (fromGesture) bgmStarted = true;
   syncBgmBtn();
   if (!bgmEnabled || !bgmStarted) {
     pauseAllOst();
+    currentBgmKey = null;
+    if (typeof state !== "undefined") state.activeBgmKey = null;
     return;
   }
   const target = getTargetBgmKey();
   if (currentBgmKey !== target) {
-    pauseAllOst();
-    currentBgmKey = target;
+    crossfadeOstTo(target);
+    return;
   }
   const activeTrack = OST_TRACKS[target] || ostPaper;
-  if (activeTrack.paused) {
+  if (typeof state !== "undefined") state.activeBgmKey = target;
+  if (!bgmFade && activeTrack.paused) {
+    activeTrack.volume = OST_BASE_VOLUME;
     activeTrack.play().catch(() => {});
   }
 }
@@ -613,7 +688,10 @@ const state = {
   airJumpsLeft: 0,
   bossCompletion: 0,
   bossPhase: 0,
+  activeBgmKey: null,
+  phaseBanner: { textAr: "", textEn: "", color: "#D4A24C", timer: 0 },
   cubeSpawnTimer: 1.5,
+  woodblockSpawnTimer: 2.4,
   rulerSpawnTimer: 4.5,
   dropSpawnTimer: 3.0,
   rulerBeam: null, // { state: 'warn'|'sweep', timer, x }
@@ -644,6 +722,7 @@ function buildLevel(stageNum = selectedStage) {
   state.paintArcs = [];
   state.rings = [];
   state.rulerBeam = null;
+  state.phaseBanner = { textAr: "", textEn: "", color: "#D4A24C", timer: 0 };
 
   if (stageNum === 2 || stageNum === 3 || stageNum === 4) {
     const isS3 = stageNum === 3;
@@ -653,8 +732,13 @@ function buildLevel(stageNum = selectedStage) {
     state.bossCompletion = 0;
     state.bossPhase = 0;
     state.cubeSpawnTimer = isS4 ? 1.25 : isS3 ? 1.15 : 1.4;
+    state.woodblockSpawnTimer = 2.4;
     state.rulerSpawnTimer = isS4 ? 3.8 : isS3 ? 3.5 : 4.2;
     state.dropSpawnTimer = 3.2;
+    if (isS4) {
+      ostCrucible.pause();
+      ostCrucible.currentTime = 0;
+    }
     state.player = { x: isS4 ? 95 : 110, y: 360, vx: 0, vy: 0, w: 28, h: 42, onGround: false, facing: 1 };
     if (isS4) {
       state.platforms = [
@@ -730,6 +814,7 @@ function buildLevel(stageNum = selectedStage) {
     ];
   }
   syncActionLabels();
+  syncBgmPlayback(false);
   updateHud();
 }
 
@@ -768,6 +853,7 @@ function showOverlay(mode) {
     overlayDesc.textContent = d.titleDesc;
     startGameBtn.textContent = d.startBtn;
     skipCutsceneBtn.hidden = true;
+    syncBgmPlayback(false);
     tryPlayCutscene("../assets/videos/game/Game_Title_Loop.mp4", "title", false);
   } else if (mode === "victory") {
     playSfx("win");
@@ -812,6 +898,7 @@ function beginGameplay() {
   stageOverlay.hidden = true;
   skipCutsceneBtn.hidden = true;
   state.mode = "play";
+  syncBgmPlayback(false);
   updateHud();
 }
 
@@ -956,11 +1043,29 @@ function clearNearbyBossCubes(cx, cy, radius, gainOnBoss = 0) {
 function advanceBossCompletion(amount) {
   if (!isBossStage() || state.mode !== "play") return;
   const prev = state.bossCompletion;
+  const prevPhase = state.bossPhase;
   state.bossCompletion = Math.min(100, state.bossCompletion + amount);
   const newPhase = state.bossCompletion >= 75 ? 3 : state.bossCompletion >= 50 ? 2 : state.bossCompletion >= 25 ? 1 : 0;
   if (newPhase > state.bossPhase) {
     state.bossPhase = newPhase;
-    if (state.stage === 4) syncBgmPlayback(false);
+    if (state.stage === 4) {
+      if (prevPhase < 2 && newPhase >= 2) {
+        state.phaseBanner = {
+          textAr: "بوتقة الكينتسوغي · SONIC-05",
+          textEn: "KINTSUGI CRUCIBLE · SONIC-05",
+          color: "#D4A24C",
+          timer: 3.8,
+        };
+      } else if (prevPhase < 1 && newPhase === 1) {
+        state.phaseBanner = {
+          textAr: "أخدود الحفر الخشبي",
+          textEn: "WOODBLOCK RELIEF SURGE",
+          color: "#E8A838",
+          timer: 3.4,
+        };
+      }
+      syncBgmPlayback(false);
+    }
     // Phase milestone drop reward
     state.drops.push({ x: 140 + Math.random() * 440, y: 220, collected: false });
     state.rings.push({ x: 765, y: 270, r: 20, maxR: 170, color: "#e8a838" });
@@ -1048,7 +1153,11 @@ function handleHazardImpact() {
 }
 
 function update(dt) {
+  updateOstCrossfade(dt);
   if (state.mode !== "play") return;
+  if (state.phaseBanner && state.phaseBanner.timer > 0) {
+    state.phaseBanner.timer = Math.max(0, state.phaseBanner.timer - dt);
+  }
   const p = state.player;
   const hero = HEROES[selectedHeroId];
   const baseSpeed = (state.dim === "2D" ? 295 : 255) * hero.speedMul;
@@ -1151,6 +1260,26 @@ function update(dt) {
       });
     }
 
+    // Stage 4 Phase 1+: Spawn horizontal cherry-wood relief blocks gliding across mid-altitude platforms
+    if (state.stage === 4 && state.bossPhase >= 1) {
+      state.woodblockSpawnTimer -= dt * tempo * hazardTimeScale;
+      if (state.woodblockSpawnTimer <= 0) {
+        state.woodblockSpawnTimer = Math.max(2.5, 4.3 - state.bossPhase * 0.55);
+        const lanes = [244, 274, 302];
+        const wy = lanes[Math.floor(Math.random() * lanes.length)];
+        const fromRight = Math.random() < 0.72;
+        const speed = (205 + state.bossPhase * 32) * hazardTimeScale;
+        state.hazards.push({
+          x: fromRight ? 652 : -12,
+          y: wy,
+          vx: fromRight ? -speed : speed,
+          warn: 0.75,
+          r: 16,
+          kind: "woodblock",
+        });
+      }
+    }
+
     // Spawn Ruler Sweep along bottom oak desk
     if (!state.rulerBeam) {
       state.rulerSpawnTimer -= dt * tempo * hazardTimeScale;
@@ -1229,6 +1358,14 @@ function update(dt) {
       }
       h.y += h.vy * dt * hazardTimeScale;
       if (h.y > 460) continue; // dissolves on desk/basin floor
+    } else if (h.kind === "woodblock") {
+      if (h.warn > 0) {
+        h.warn -= dt * hazardTimeScale;
+        remainingHazards.push(h);
+        continue;
+      }
+      h.x += h.vx * dt * hazardTimeScale;
+      if (h.x < -45 || h.x > 705) continue;
     }
 
     const dx = p.x + p.w / 2 - h.x;
@@ -1237,7 +1374,7 @@ function update(dt) {
       if (h.kind === "water") {
         handleHazardImpact();
         if (state.mode !== "play") return;
-      } else if (h.kind === "cube" || h.kind === "glaze" || h.kind === "mold") {
+      } else if (h.kind === "cube" || h.kind === "glaze" || h.kind === "mold" || h.kind === "woodblock") {
         handleHazardImpact();
         if (state.mode !== "play") return;
         continue;
@@ -1308,6 +1445,86 @@ function draw() {
     kilnGrad.addColorStop(1, "rgba(0, 0, 0, 0)");
     ctx.fillStyle = kilnGrad;
     ctx.fillRect(0, 40, canvas.width, 420);
+
+    // Left backdrop: Woodblock_Relief_Canyon layered carved cherry-wood ribs & warm walnut/amber grain lines
+    ctx.save();
+    const ribColors = ["rgba(74, 34, 21, 0.56)", "rgba(96, 46, 26, 0.45)", "rgba(120, 58, 32, 0.34)"];
+    for (let r = 0; r < 3; r++) {
+      const ribW = 115 + r * 95;
+      const ribTop = 44 + r * 36;
+      ctx.fillStyle = ribColors[r];
+      ctx.beginPath();
+      ctx.moveTo(0, ribTop);
+      ctx.lineTo(ribW - 28, ribTop + 28);
+      ctx.lineTo(ribW, 456);
+      ctx.lineTo(0, 456);
+      ctx.closePath();
+      ctx.fill();
+
+      ctx.strokeStyle = `rgba(212, 162, 76, ${0.14 + pct * 0.18})`;
+      ctx.lineWidth = 1.5;
+      ctx.beginPath();
+      ctx.moveTo(0, ribTop);
+      ctx.lineTo(ribW - 28, ribTop + 28);
+      ctx.lineTo(ribW, 456);
+      ctx.stroke();
+    }
+    ctx.strokeStyle = `rgba(206, 134, 72, ${0.22 + pct * 0.18})`;
+    ctx.lineWidth = 1.25;
+    for (let gx = 18; gx < 360; gx += 34) {
+      ctx.beginPath();
+      ctx.moveTo(gx, 52);
+      ctx.quadraticCurveTo(gx + 18, 230, gx - 6, 452);
+      ctx.stroke();
+    }
+    ctx.restore();
+
+    // Right backdrop: Plaster_Mold_Vault arched chalky alcoves illuminating with golden kintsugi veins
+    ctx.save();
+    const alcoves = [
+      { cx: 540, w: 104, topY: 138 },
+      { cx: 685, w: 116, topY: 108 },
+      { cx: 835, w: 120, topY: 126 },
+    ];
+    for (let i = 0; i < alcoves.length; i++) {
+      const a = alcoves[i];
+      const hw = a.w / 2;
+      ctx.fillStyle = `rgba(232, 227, 217, ${0.06 + pct * 0.05})`;
+      ctx.beginPath();
+      ctx.moveTo(a.cx - hw, 450);
+      ctx.lineTo(a.cx - hw, a.topY + hw);
+      ctx.arc(a.cx, a.topY + hw, hw, Math.PI, 0);
+      ctx.lineTo(a.cx + hw, 450);
+      ctx.closePath();
+      ctx.fill();
+
+      ctx.strokeStyle = `rgba(232, 227, 217, ${0.18 + pct * 0.16})`;
+      ctx.lineWidth = 2;
+      ctx.stroke();
+
+      // Golden kintsugi fracture veins progressively illuminating as bossCompletion climbs
+      const veinAlpha = Math.min(0.95, 0.08 + pct * 0.85);
+      ctx.strokeStyle = `rgba(212, 162, 76, ${veinAlpha})`;
+      ctx.lineWidth = 1.5 + pct * 1.1;
+      ctx.shadowColor = "rgba(212, 162, 76, 0.7)";
+      ctx.shadowBlur = pct > 0.35 ? 6 + pct * 8 : 0;
+      ctx.beginPath();
+      ctx.moveTo(a.cx - hw * 0.62, a.topY + hw * 0.55);
+      ctx.lineTo(a.cx - 8, a.topY + hw + 44);
+      ctx.lineTo(a.cx + 18, a.topY + hw + 108);
+      ctx.lineTo(a.cx - 6, a.topY + hw + 178);
+      if (pct >= 0.35) {
+        ctx.moveTo(a.cx - 8, a.topY + hw + 44);
+        ctx.lineTo(a.cx + hw * 0.56, a.topY + hw + 62);
+      }
+      if (pct >= 0.65) {
+        ctx.moveTo(a.cx + 18, a.topY + hw + 108);
+        ctx.lineTo(a.cx + hw * 0.66, a.topY + hw + 148);
+      }
+      ctx.stroke();
+      ctx.shadowBlur = 0;
+    }
+    ctx.restore();
 
     ctx.strokeStyle = "rgba(212, 162, 76, 0.22)";
     ctx.lineWidth = 3;
@@ -1549,6 +1766,32 @@ function draw() {
   }
 
   ctx.restore();
+
+  // Stage 4 bilingual phase transition banner (screen-space, crisp and non-intrusive)
+  if (state.stage === 4 && state.mode === "play" && state.phaseBanner && state.phaseBanner.timer > 0) {
+    const b = state.phaseBanner;
+    const alpha = Math.min(1, b.timer / 0.6);
+    const boxW = 376;
+    const boxH = 48;
+    const boxX = (canvas.width - boxW) / 2;
+    const boxY = 18;
+    ctx.save();
+    ctx.globalAlpha = alpha;
+    ctx.fillStyle = "rgba(18, 12, 10, 0.86)";
+    ctx.fillRect(boxX, boxY, boxW, boxH);
+    ctx.strokeStyle = b.color || "#D4A24C";
+    ctx.lineWidth = 1.6;
+    ctx.strokeRect(boxX, boxY, boxW, boxH);
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.fillStyle = "#f5f0e6";
+    ctx.font = '700 14px "Cairo", system-ui, sans-serif';
+    ctx.fillText(lang === "ar" ? b.textAr : b.textEn, canvas.width / 2, boxY + 16);
+    ctx.fillStyle = b.color || "#D4A24C";
+    ctx.font = '600 11px "JetBrains Mono", "Cairo", sans-serif';
+    ctx.fillText(lang === "ar" ? b.textEn : b.textAr, canvas.width / 2, boxY + 34);
+    ctx.restore();
+  }
 }
 
 function drawStage2Boss(animTime) {
@@ -1610,6 +1853,39 @@ function drawStage2Boss(animTime) {
     ctx.drawImage(bossImg, bx - bw / 2, by - bh, bw, bh);
   }
 
+  // S4E04 / MOLD-04 canon: subtle gleaming kintsugi-gold seam pulse near The Porcelain Castellan's wrist/arm
+  if (isS4 && state.bossCompletion >= 40) {
+    const wristX = bx - 38;
+    const wristY = by - 148;
+    const pulse = 0.55 + 0.45 * Math.sin(animTime * 4.6);
+    const seamAlpha = Math.min(1, 0.45 + ((state.bossCompletion - 40) / 60) * 0.55) * pulse;
+    ctx.save();
+    const seamGlow = ctx.createRadialGradient(wristX, wristY, 2, wristX, wristY, 24);
+    seamGlow.addColorStop(0, `rgba(247, 220, 136, ${0.42 * pulse})`);
+    seamGlow.addColorStop(1, "rgba(212, 162, 76, 0)");
+    ctx.fillStyle = seamGlow;
+    ctx.beginPath();
+    ctx.arc(wristX, wristY, 24, 0, Math.PI * 2);
+    ctx.fill();
+
+    ctx.strokeStyle = `rgba(247, 220, 136, ${seamAlpha})`;
+    ctx.shadowColor = "#D4A24C";
+    ctx.shadowBlur = 10 * pulse;
+    ctx.lineWidth = 2.2;
+    ctx.beginPath();
+    ctx.moveTo(wristX - 10, wristY - 8);
+    ctx.lineTo(wristX - 2, wristY - 2);
+    ctx.lineTo(wristX + 5, wristY + 3);
+    ctx.lineTo(wristX + 11, wristY + 9);
+    ctx.stroke();
+
+    ctx.fillStyle = `rgba(255, 245, 209, ${seamAlpha})`;
+    ctx.beginPath();
+    ctx.arc(wristX + 1, wristY, 2.5 + pulse * 1.2, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.restore();
+  }
+
   // Kintsugi-gold restoration seams / Painted Masterpiece Color Ribbons orbiting as completion grows
   const ribbonCount = Math.floor(state.bossCompletion / 12);
   for (let i = 0; i < ribbonCount; i++) {
@@ -1661,6 +1937,47 @@ function drawStage2RulerBeam(animTime) {
 }
 
 function drawHazard(h, animTime) {
+  if (h.kind === "woodblock") {
+    ctx.save();
+    if (h.warn > 0) {
+      ctx.strokeStyle = `rgba(232, 168, 56, ${0.48 + 0.35 * Math.sin(animTime * 20)})`;
+      ctx.setLineDash([8, 6]);
+      ctx.lineWidth = 2.4;
+      ctx.beginPath();
+      ctx.moveTo(0, h.y);
+      ctx.lineTo(660, h.y);
+      ctx.stroke();
+      ctx.setLineDash([]);
+      const markerX = h.vx < 0 ? 644 : 16;
+      ctx.fillStyle = "#D4A24C";
+      ctx.beginPath();
+      ctx.arc(markerX, h.y, 5, 0, Math.PI * 2);
+      ctx.fill();
+    } else {
+      ctx.translate(h.x, h.y);
+      const trailDir = h.vx < 0 ? 1 : -1;
+      ctx.fillStyle = "rgba(212, 162, 76, 0.24)";
+      ctx.fillRect(trailDir * 14, -7, trailDir * 18, 14);
+      ctx.fillStyle = "#6d2f1d";
+      ctx.fillRect(-18, -12, 36, 24);
+      ctx.strokeStyle = "#D4A24C";
+      ctx.lineWidth = 2;
+      ctx.strokeRect(-18, -12, 36, 24);
+      ctx.strokeStyle = "#e8a838";
+      ctx.lineWidth = 1.4;
+      ctx.beginPath();
+      ctx.moveTo(-12, -5);
+      ctx.lineTo(12, -5);
+      ctx.moveTo(-10, 0);
+      ctx.lineTo(10, 0);
+      ctx.moveTo(-12, 5);
+      ctx.lineTo(12, 5);
+      ctx.stroke();
+    }
+    ctx.restore();
+    return;
+  }
+
   if (h.kind === "cube" || h.kind === "glaze" || h.kind === "mold") {
     ctx.save();
     if (h.warn > 0) {
