@@ -485,7 +485,7 @@ function rebuildRegistriesFromCanon() {
   });
 
   COMICS = {};
-  const worldsList = Array.isArray(CANON_DB && CANON_DB.worlds) ? CANON_DB.worlds : [];
+  const worldsList = (canonDb && Array.isArray(canonDb.worlds)) ? canonDb.worlds : [];
   getVisibleComics().forEach((c) => {
     if (!Array.isArray(c.pages) || c.pages.length === 0) return;
     const worldMatch = worldsList.find((w) => w.id === c.worldId);
