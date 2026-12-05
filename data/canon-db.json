@@ -1,7 +1,7 @@
 {
   "meta": {
     "id": "sketchic-universe",
-    "dbVersion": "2.3.0",
+    "dbVersion": "2.4.0",
     "nameAr": "عالم سكتشيك",
     "nameEn": "Sketchic Universe",
     "websiteUrl": "https://Sketchic.net",
@@ -11,7 +11,7 @@
     "youtubeUrl": "https://www.youtube.com/channel/UCztH7trk7F9wglxWYWsZXNg",
     "showConvergence": true,
     "showSeason2": true,
-    "updatedAt": "2026-12-04",
+    "updatedAt": "2026-12-05",
     "showSeason3": true,
     "showSeason4": true
   },
@@ -11914,6 +11914,500 @@
           "attachments": []
         }
       ]
+    },
+    {
+      "id": "world-s4-e03",
+      "worldNum": 28,
+      "slug": "the-woodblock-canyon",
+      "folderName": "13_Season_4_The_Sculpted_Horizon/S4E03_The_Woodblock_Canyon",
+      "season": 4,
+      "episode": 3,
+      "isPublic": true,
+      "isFinale": false,
+      "titleAr": "أخدود الحفر الخشبي",
+      "titleEn": "The Woodblock Canyon",
+      "genreAr": "مغامرة حفر خشبي وفانوس وظلال",
+      "genreEn": "Live-Action Relief Woodblock & Wireframe Adventure",
+      "tagStyle": "tag-finale",
+      "mediumTag": "Woodblock × Charcoal × Smoked Glass",
+      "visualStyleAr": "تصادم ملموس بين رسّام الخرائط الواقعي بفانوس الزيت النحاسي الدافئ، وثعلب الحبر الفحمي ثنائي الأبعاد، ومهندس الطبقات الزجاجي العائد كحليف بخوذته الداكنة المغلقة داخل أخاديد خشب الكرز المحفورة.",
+      "visualStyleEn": "Tactile collision between photorealistic live-action Cartographer, nimble 2D charcoal spirit Ink Fox, and returning glass-and-wireframe ally Layer Architect inside deeply carved cherry-woodblock relief canyons sealed by chalky plaster wedges.",
+      "loglineAr": "تسدّ كتلُ الجبس الطباشيري قنواتِ خشب الكرز المحفورة في «أخدود الحفر الخشبي»، فيتّحد «رسّام الخرائط» و«ثعلب الحبر» مع الحليف العائد «مهندس الطبقات» لرفع حواجز الجبس بألواح الطبقات المضيئة وإثبات أن البُنية خُلقت لتسند الحِرفة الحيّة لا لتسجنها.",
+      "loglineEn": "When chalky plaster wedges choke the warm ink grooves of The Woodblock Canyon, live-action Cartographer and 2D charcoal spirit Ink Fox team up with returning ally Layer Architect to lift the heavy blocks and prove that structure exists to support living craft.",
+      "durationSec": 127,
+      "durationBadge": "2:07 • 1080p S4",
+      "flowProjectId": "215a0e6d-9232-4fc0-ace5-bc4887c76f8d",
+      "flowProjectUrl": "https://flow.google.com/project/215a0e6d-9232-4fc0-ace5-bc4887c76f8d",
+      "flowSceneUrl": "https://flow.google.com/project/215a0e6d-9232-4fc0-ace5-bc4887c76f8d",
+      "assembledSceneName": "S4E03 — The Woodblock Canyon",
+      "flowModel": "Omni 1.2 Flash • 1080p",
+      "archiveBiblePath": "13_Season_4_The_Sculpted_Horizon/S4E03_The_Woodblock_Canyon/01_World_Bible.md",
+      "archiveCharsPath": "13_Season_4_The_Sculpted_Horizon/S4E03_The_Woodblock_Canyon/02_Characters_and_Ingredients.md",
+      "archiveStoryboardPath": "13_Season_4_The_Sculpted_Horizon/S4E03_The_Woodblock_Canyon/03_Storyboard_and_Flow_Prompts.md",
+      "archiveFullVideoPath": "13_Season_4_The_Sculpted_Horizon/S4E03_The_Woodblock_Canyon/final/S4E03_The_Woodblock_Canyon_Full_Film.mp4",
+      "archiveShortsVideoPath": "13_Season_4_The_Sculpted_Horizon/S4E03_The_Woodblock_Canyon/final/S4E03_The_Woodblock_Canyon_Shorts_9x16.mp4",
+      "webFullVideoPath": "assets/videos/S4E03_The_Woodblock_Canyon_Full_Film.mp4",
+      "webShortsVideoPath": "assets/videos/S4E03_The_Woodblock_Canyon_Shorts_9x16.mp4",
+      "webPosterPath": "assets/images/posters/the-woodblock-canyon.jpg",
+      "webFullSubArPath": "assets/subtitles/S4E03_The_Woodblock_Canyon_Full_Film.ar.vtt",
+      "webFullSubEnPath": "assets/subtitles/S4E03_The_Woodblock_Canyon_Full_Film.en.vtt",
+      "webShortsSubArPath": "assets/subtitles/S4E03_The_Woodblock_Canyon_Shorts_9x16.ar.vtt",
+      "webShortsSubEnPath": "assets/subtitles/S4E03_The_Woodblock_Canyon_Shorts_9x16.en.vtt",
+      "youtubeFullUrl": "https://youtu.be/j1T47Xyf3ks",
+      "youtubeShortsUrl": "https://youtube.com/shorts/mTdIe6z0VPE",
+      "palettes": [
+        {
+          "sortOrder": 1,
+          "hexCode": "#7C3F2C",
+          "labelEn": "Carved Cherry Woodblock",
+          "labelAr": "خشب الكرز المحفور",
+          "showOnCard": true
+        },
+        {
+          "sortOrder": 2,
+          "hexCode": "#F0A830",
+          "labelEn": "Amber Brass Lantern",
+          "labelAr": "وهج الفانوس الكهرماني",
+          "showOnCard": true
+        },
+        {
+          "sortOrder": 3,
+          "hexCode": "#6E44FF",
+          "labelEn": "Royal-Violet Wireframe",
+          "labelAr": "الشبكة البنفسجية الملكية",
+          "showOnCard": true
+        },
+        {
+          "sortOrder": 4,
+          "hexCode": "#ECE8E1",
+          "labelEn": "Chalky Plaster Seal",
+          "labelAr": "الجبس الطباشيري الأبيض",
+          "showOnCard": true
+        }
+      ],
+      "visualRules": [
+        {
+          "ruleNum": 1,
+          "titleAr": "قفل الخوذة الزجاجية المغلقة لمهندس الطبقات الحليف",
+          "titleEn": "Sealed Monolithic Visor Lock on Ally Layer Architect",
+          "descriptionAr": "يحافظ مهندس الطبقات عند عودته حليفاً على خوذته الزجاجية الداكنة المغلقة بالكامل بخط الأفق السماوي الهادئ دون أي فم أو ملامح مكشوفة، لرفع كتل الجبس بألواح شفافة.",
+          "descriptionEn": "Returning ally Layer Architect keeps his strictly faceless sealed monolithic dark smoked-glass helmet with calm neon-cyan horizon visor beam while cradling plaster blocks on translucent wireframe trays."
+        },
+        {
+          "ruleNum": 2,
+          "titleAr": "ثبات الأخدود الخشبي وتباين الفحم والفانوس",
+          "titleEn": "Carved Cherry Woodcut Depth & Charcoal Rim Contrast",
+          "descriptionAr": "يبقى ثعلب الحبر ثنائي الأبعاد مرسوماً بتهشير الفحم وهالته البيضاء المتوهجة فوق ألواح خشب الكرز الحقيقية دون تحوّل ثلاثي الأبعاد، إلى جانب رسّام الخرائط الواقعي.",
+          "descriptionEn": "2D charcoal Ink Fox preserves his directional fur hatching and luminous white spirit rim-aura beside photorealistic Cartographer across real macro cherry-woodcut reliefs."
+        }
+      ],
+      "scenes": [
+        {
+          "id": "s4e03-s1",
+          "sceneNum": 1,
+          "titleAr": "خطاف الافتتاح — الغبار الجبسي داخل أخدود الحفر الخشبي",
+          "titleEn": "Hook — Plaster Dust in the Woodblock Canyon",
+          "goalAr": "افتتاحية الحلقة (Hook 0:00-0:05) — استيقاظ أخاديد خشب الكرز وبرادة النحت",
+          "flowPrompt": "Dramatic fast-to-steady macro push-in into the terraced ridges of the carved cherry woodblock relief canyon, illuminated by warm golden-hour sunlight slanting strictly from the left conservatory window across deep cherry woodcut shadows, extreme macro studio detail, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Pale chalky plaster dust cascades silently across deeply carved cherry-wood relief grooves. Curled cedar wood shavings tremble softly as warm ink droplets gleam along the canyon floor. A thin luminous cyan gridline pulses faintly beneath a sealed wooden terrace ahead. Audio Lock: Strictly NO spoken dialogue, NO human voices, NO gibberish speech — dry cedar wood shaving rustle, soft falling chalky plaster dust, faint hollow woodblock resonance foley effects ONLY, strictly NO background music.",
+          "voiceId": null,
+          "attachments": [
+            {
+              "type": "ingredient",
+              "refId": "ing-woodblock-relief-canyon",
+              "flowTab": "Images"
+            }
+          ]
+        },
+        {
+          "id": "s4e03-s2",
+          "sceneNum": 2,
+          "titleAr": "صدى الفنان — ذاكرة الحفر على خشب الكرز",
+          "titleEn": "Maker's Echo — Every Carved Ridge Remembers",
+          "goalAr": "قطع مونتاجي — صوت صدى الفنّان خارج الكادر فوق الأخدود الخشبي",
+          "flowPrompt": "Smooth slow dolly forward macro shot gliding above the sunlit carved ridges of the carved cherry woodblock relief canyon, illuminated by warm golden-hour sunlight slanting strictly from the left conservatory window across deep cherry woodcut shadows, extreme macro studio detail, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Golden dust motes float steadily above hand-gouged cherry-wood contours and chisel marks. Camera drifts forward along shadowed woodgrain valleys lit by warm amber reflections. Warm studio glow settles on a weathered brass lantern beacon at the canyon rim. Off-screen warm memory narration speaks calmly: \"Every carved ridge remembers the hand that pressed ink into warm cherry wood.\" Voice Lock [The Maker's Echo -> Charon]: Consistent deep, warm nostalgic lower male voiceover (Charon), steady and reflective like an antique studio tape recording. (strictly off-screen disembodied antique studio tape voiceover with NO visible on-screen speaker figure); strictly off-screen disembodied voiceover with NO visible on-screen speaker figure. antique studio tape crackle, warm woodblock grain creak, gentle studio breeze & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-charon",
+          "attachments": [
+            {
+              "type": "ingredient",
+              "refId": "ing-woodblock-relief-canyon",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-charon",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s4e03-s3",
+          "sceneNum": 3,
+          "titleAr": "رسّام الخرائط وثعلب الحبر عند حافة الأخدود (Save Bridge)",
+          "titleEn": "The Cartographer & Ink Fox Discover the Sealed Valley",
+          "goalAr": "قطع مونتاجي — تمهيد جسر الإطار الأخير (Save frame bridge to S04)",
+          "flowPrompt": "Steady medium macro two-shot at the sunlit upper rim of the carved cherry woodblock relief canyon, illuminated by warm golden-hour sunlight slanting strictly from the left conservatory window across deep cherry woodcut shadows, ending on a clean stable pose bridging smoothly to the next shot, photorealistic human and tiny 2D charcoal fox macro scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned on the LEFT side facing right, 100% photorealistic live-action male The Cartographer in his mid-to-late 20s (strictly NO 3D cartoon style; neatly side-parted swept-back short dark-brown hair with clean visible forehead and strictly NO bangs, heavy dark charcoal-black wool greatcoat with upturned collar, full-fingered black leather gloves, weathered brown leather map satchel stuffed with parchment scrolls, holding a warm amber curved-glass wire-caged brass oil lantern); strictly two hands, natural anatomy: right hand raises his warm amber curved-glass wire-caged brass oil lantern steadily while left hand traces a carved woodcut ridge lightly with his black leather-gloved fingers. Positioned on the RIGHT side facing left, silent nimble 2D hand-drawn black charcoal sketch fox Ink Fox (dynamic directional silvery-grey charcoal fur hatching, bright glowing solid-white almond eyes with strictly NO dark animal pupils, chalk-white inner ear tufts, muzzle, chest ruff, paws, and bushy white-tipped tail framed by crisp glowing chalk-white spirit rim-aura, gliding flat and weightless with natural charcoal fox snout and strictly ZERO human lip-sync distortion). The Cartographer kneels attentively with his warm amber lantern while Ink Fox sniffs the woodcut rim. Chalky plaster wedges seal the lower carved relief channels across the deep timber valley. Both allies lean forward cleanly poised to descend onto the terraced ledge. The Cartographer speaks clearly: \"These carved channels are clogged with chalky plaster—someone sealed the ink valley.\" Voice Lock [The Cartographer -> Achird]: Consistent calm, contemplative middle-pitch male voice (Achird), thoughtful and steady. (natural photorealistic calm lip-sync); only The Cartographer speaks while The Charcoal Ink Fox remains silent. brass oil lantern flame crackle, crisp parchment rustle, light charcoal paw tap & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-achird",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-cartographer",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-ink-fox",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-woodblock-relief-canyon",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-achird",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s4e03-s4",
+          "sceneNum": 4,
+          "titleAr": "الهبوط نحو المصاطب الخشبية المحفورة (Last-Frame Bridge)",
+          "titleEn": "Descending Along the Terraced Woodcut Ledges",
+          "goalAr": "Last-Frame Bridge من المشهد 3",
+          "flowPrompt": "Smooth lateral macro tracking shot descending along the terraced ledges of the carved cherry woodblock relief canyon, continuing seamlessly from the final frame of S03, illuminated by warm golden-hour sunlight slanting strictly from the left conservatory window across deep cherry woodcut shadows, photorealistic human and nimble 2D charcoal fox macro scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned on the LEFT side facing right, 100% photorealistic live-action male The Cartographer in his mid-to-late 20s (strictly NO 3D cartoon style; neatly side-parted swept-back short dark-brown hair with clean visible forehead and strictly NO bangs, heavy dark charcoal-black wool greatcoat with upturned collar, full-fingered black leather gloves, weathered brown leather map satchel stuffed with parchment scrolls, holding a warm amber curved-glass wire-caged brass oil lantern); strictly two hands, natural anatomy: right hand holds his warm amber brass oil lantern high to light the terrace while left hand steadies his open weathered brown leather map satchel securely. Positioned on the RIGHT side facing left, nimble 2D hand-drawn black charcoal sketch fox Ink Fox (dynamic directional silvery-grey charcoal fur hatching, bright glowing solid-white almond eyes with strictly NO dark animal pupils, chalk-white inner ear tufts, muzzle, chest ruff, paws, and bushy white-tipped tail framed by crisp glowing chalk-white spirit rim-aura, gliding flat and weightless with natural charcoal fox snout and strictly ZERO human lip-sync distortion). Continuing seamlessly from their poised inspection along the upper canyon rim. The Cartographer steps carefully down carved wood tiers while Ink Fox bounds weightlessly ahead. Both pause beside an echoing archway where faint cyan light flickers across dark woodgrain. Audio Lock: Strictly NO spoken dialogue, NO human voices, NO gibberish speech — steady boot step on cherry wood, soft leather coat swish, swift charcoal brush whisper foley effects ONLY, strictly NO background music.",
+          "voiceId": null,
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-cartographer",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-ink-fox",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-woodblock-relief-canyon",
+              "flowTab": "Images"
+            }
+          ]
+        },
+        {
+          "id": "s4e03-s5",
+          "sceneNum": 5,
+          "titleAr": "إنذار ثعلب الحبر من بوابات الطبقات",
+          "titleEn": "Ink Fox Spots the Cold Grid Locking the Gates",
+          "goalAr": "قطع مونتاجي — استكشاف الممر المسدود",
+          "flowPrompt": "Agile low-angle macro push-in along a shadowed groove inside the carved cherry woodblock relief canyon, illuminated by cool electric neon-cyan and luminous royal-violet grid reflections meeting warm amber oil-lantern glow, tiny 2D charcoal fox macro scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned at CENTER facing camera, nimble 2D hand-drawn black charcoal sketch fox Ink Fox (dynamic directional silvery-grey charcoal fur hatching, bright glowing solid-white almond eyes with strictly NO dark animal pupils, chalk-white inner ear tufts, muzzle, chest ruff, paws, and bushy white-tipped tail framed by crisp glowing chalk-white spirit rim-aura, gliding flat and weightless with natural charcoal fox snout and strictly ZERO human lip-sync distortion). Ink Fox crouches low atop a curved woodblock crest with his bushy white-tipped tail raised. Glowing solid-white almond eyes narrow as translucent gridlines shimmer along the sealed gate below. Ink Fox perks his chalk-white ear tufts toward a tall silhouette emerging from the mist. The Charcoal Ink Fox speaks clearly: \"A cold grid is locking the woodblock gates—and the shadow smells like glass!\" Voice Lock [The Charcoal Ink Fox -> Aoede]: Consistent breezy, light ethereal telepathic female whisper (Aoede), swift and mysterious. (heard as an ambient spirit echo while the 2D charcoal fox snout stays natural with zero human lip-sync distortion and NO visible on-screen speaker figure); ONLY The Charcoal Ink Fox speaks in this shot. fast charcoal chalk scrape, low neon grid hum, light studio draft & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-aoede",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-ink-fox",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-woodblock-relief-canyon",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-aoede",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s4e03-s6",
+          "sceneNum": 6,
+          "titleAr": "عودة مهندس الطبقات حليفاً أمام الأخدود",
+          "titleEn": "The Layer Architect Returns as an Ally",
+          "goalAr": "قطع مونتاجي — ظهور مهندس الطبقات بخوذته الزجاجية المغلقة",
+          "flowPrompt": "Imposing slow macro push-in across a wide terraced shelf in the carved cherry woodblock relief canyon, illuminated by cool electric neon-cyan and luminous royal-violet grid reflections meeting warm amber oil-lantern glow, tall monumental glass-and-wireframe construct scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned at CENTER facing camera, tall monumental construct Layer Architect crafted from floating overlapping beveled translucent deep obsidian-slate glass UI armor panes and crisp luminous royal-violet wireframe mesh grids with concentric floating geometric layer-halo behind his shoulders, wearing a strictly rigid faceless eyeless mouthless full-head sealed monolithic dark smoked-glass helmet completely enclosing eyes, nose, lips, and chin (ZERO exposed human skin, nose, lips, or chin; strictly NOT an open-face half-helmet) crossed cleanly by one calm horizontal electric neon-cyan horizon light beam with strictly zero mouth movement, holding his illuminated Grid Stylus Scepter; strictly two hands, natural anatomy: right hand holds his illuminated Grid Stylus Scepter vertically beside his robe while left hand projects a calm translucent royal-violet wireframe plane above the relief. The Layer Architect stands calmly beneath his floating geometric layer-halo with his sealed smoked-glass helmet completely still. His calm horizontal electric neon-cyan visor beam scans the blocked cherry-wood channels without forcing them flat. Translucent royal-violet wireframe alignment planes open gently above the woodcut ridges. The Layer Architect speaks clearly: \"Do not mistake structure for stillness. Even carved wood breathes between every layer.\" Voice Lock [The Layer Architect -> Umbriel]: Consistent sleek, calm measured lower-middle male voice (Umbriel), authoritative glass-resonant timbre. (authoritative resonant tone behind his motionless full-head sealed dark smoked-glass helmet with strictly zero mouth movement); ONLY The Layer Architect speaks in this shot. clear glass pane glide, low synth ping, gentle woodblock creak & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-umbriel",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-layer-architect",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-woodblock-relief-canyon",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-umbriel",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s4e03-s7",
+          "sceneNum": 7,
+          "titleAr": "تحالف الفانوس والشبكة الهندسية (Save Bridge)",
+          "titleEn": "Lantern Light Meets Royal-Violet Wireframe",
+          "goalAr": "قطع مونتاجي — تمهيد جسر الإطار الأخير (Save frame bridge to S08)",
+          "flowPrompt": "Steady medium macro two-shot at the central crossroad of the carved cherry woodblock relief canyon, illuminated by cool electric neon-cyan and luminous royal-violet grid reflections meeting warm amber oil-lantern glow, ending on a clean stable pose bridging smoothly to the next shot, photorealistic human and tall glass construct scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned on the LEFT side facing right, 100% photorealistic live-action male The Cartographer in his mid-to-late 20s (strictly NO 3D cartoon style; neatly side-parted swept-back short dark-brown hair with clean visible forehead and strictly NO bangs, heavy dark charcoal-black wool greatcoat with upturned collar, full-fingered black leather gloves, weathered brown leather map satchel stuffed with parchment scrolls, holding a warm amber curved-glass wire-caged brass oil lantern); strictly two hands, natural anatomy: right hand holds his warm amber brass oil lantern forward between them while left hand unrolls a weathered parchment relief map cleanly with his black-gloved hand. Positioned on the RIGHT side facing left, tall monumental construct Layer Architect crafted from floating overlapping beveled translucent deep obsidian-slate glass UI armor panes and crisp luminous royal-violet wireframe mesh grids with concentric floating geometric layer-halo behind his shoulders, wearing a strictly rigid faceless eyeless mouthless full-head sealed monolithic dark smoked-glass helmet completely enclosing eyes, nose, lips, and chin (ZERO exposed human skin, nose, lips, or chin; strictly NOT an open-face half-helmet) crossed cleanly by one calm horizontal electric neon-cyan horizon light beam with strictly zero mouth movement, holding his illuminated Grid Stylus Scepter; strictly two hands, natural anatomy: right hand tilts his illuminated Grid Stylus Scepter toward the unrolled parchment while left hand guides a translucent cyan wireframe grid gently over the woodgrain. The Cartographer and The Layer Architect stand face to face above the deeply carved timber valley. Warm amber oil-lantern glow mingles cleanly with crisp electric neon-cyan wireframe guidelines. Both raise their map scroll and stylus scepter cleanly toward the center relief ledge. Audio Lock: Strictly NO spoken dialogue, NO human voices, NO gibberish speech — warm lantern flame flicker, soft parchment unroll, crisp glass chime foley effects ONLY, strictly NO background music.",
+          "voiceId": null,
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-cartographer",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-layer-architect",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-woodblock-relief-canyon",
+              "flowTab": "Images"
+            }
+          ]
+        },
+        {
+          "id": "s4e03-s8",
+          "sceneNum": 8,
+          "titleAr": "قراءة الخرائط المحفورة بين الخشب والزجاج (Last-Frame Bridge)",
+          "titleEn": "Aligning the Parchment Map With the Wireframe Grid",
+          "goalAr": "Last-Frame Bridge من المشهد 7",
+          "flowPrompt": "Smooth steady close macro two-shot above the illuminated map ledge inside the carved cherry woodblock relief canyon, continuing seamlessly from the final frame of S07, illuminated by cool electric neon-cyan and luminous royal-violet grid reflections meeting warm amber oil-lantern glow, photorealistic human and tall glass construct scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned on the LEFT side facing right, silent 100% photorealistic live-action male The Cartographer in his mid-to-late 20s (strictly NO 3D cartoon style; neatly side-parted swept-back short dark-brown hair with clean visible forehead and strictly NO bangs, heavy dark charcoal-black wool greatcoat with upturned collar, full-fingered black leather gloves, weathered brown leather map satchel stuffed with parchment scrolls, holding a warm amber curved-glass wire-caged brass oil lantern); strictly two hands, natural anatomy: right hand steadies his brass oil lantern steadily beside the parchment edge while left hand traces the newly revealed passage route with his black-gloved forefinger. Positioned on the RIGHT side facing left, tall monumental construct Layer Architect crafted from floating overlapping beveled translucent deep obsidian-slate glass UI armor panes and crisp luminous royal-violet wireframe mesh grids with concentric floating geometric layer-halo behind his shoulders, wearing a strictly rigid faceless eyeless mouthless full-head sealed monolithic dark smoked-glass helmet completely enclosing eyes, nose, lips, and chin (ZERO exposed human skin, nose, lips, or chin; strictly NOT an open-face half-helmet) crossed cleanly by one calm horizontal electric neon-cyan horizon light beam with strictly zero mouth movement, holding his illuminated Grid Stylus Scepter; strictly two hands, natural anatomy: right hand anchors his illuminated Grid Stylus Scepter firmly atop the ledge while left hand folds a glowing blueprint layer neatly to clear the sightline. Continuing seamlessly from their converging lantern and wireframe stance. Cyan vector contours snap cleanly onto the Cartographer's parchment lines, revealing a hidden under-groove. The sealed smoked-glass helmet nods once calmly as a narrow passage opens beneath the ridge. The Layer Architect speaks clearly: \"Your lantern warms the grain, Cartographer. Align your map with my grid.\" Voice Lock [The Layer Architect -> Umbriel]: Consistent sleek, calm measured lower-middle male voice (Umbriel), authoritative glass-resonant timbre. (authoritative resonant tone behind his motionless full-head sealed dark smoked-glass helmet with strictly zero mouth movement); only The Layer Architect speaks while The Cartographer remains silent. crisp wireframe lock chime, gentle paper brush, brass lantern ring & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-umbriel",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-cartographer",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-layer-architect",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-woodblock-relief-canyon",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-umbriel",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s4e03-s9",
+          "sceneNum": 9,
+          "titleAr": "دليل الظلال المضيئة عبر الشقّ الخشبي",
+          "titleEn": "Ink Fox Slips Through the Parted Glass Panes",
+          "goalAr": "قطع مونتاجي — تعاون مهندس الطبقات وثعلب الحبر",
+          "flowPrompt": "Steady medium macro tracking two-shot before the narrow carved underpass of the carved cherry woodblock relief canyon, illuminated by cool electric neon-cyan and luminous royal-violet grid reflections meeting warm amber oil-lantern glow, tall glass construct and nimble 2D charcoal fox scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned on the LEFT side facing right, silent tall monumental construct Layer Architect crafted from floating overlapping beveled translucent deep obsidian-slate glass UI armor panes and crisp luminous royal-violet wireframe mesh grids with concentric floating geometric layer-halo behind his shoulders, wearing a strictly rigid faceless eyeless mouthless full-head sealed monolithic dark smoked-glass helmet completely enclosing eyes, nose, lips, and chin (ZERO exposed human skin, nose, lips, or chin; strictly NOT an open-face half-helmet) crossed cleanly by one calm horizontal electric neon-cyan horizon light beam with strictly zero mouth movement, holding his illuminated Grid Stylus Scepter; strictly two hands, natural anatomy: right hand lifts his illuminated Grid Stylus Scepter to hold the passage open while left hand parts two translucent deep obsidian-slate glass UI panes cleanly aside. Positioned on the RIGHT side facing left, nimble 2D hand-drawn black charcoal sketch fox Ink Fox (dynamic directional silvery-grey charcoal fur hatching, bright glowing solid-white almond eyes with strictly NO dark animal pupils, chalk-white inner ear tufts, muzzle, chest ruff, paws, and bushy white-tipped tail framed by crisp glowing chalk-white spirit rim-aura, gliding flat and weightless with natural charcoal fox snout and strictly ZERO human lip-sync distortion). The Layer Architect parts a curtain of floating translucent glass panes along the dark woodcut cleft. Ink Fox darts neatly past the lifted grid edge with his glowing white spirit rim-aura illuminating the woodgrain. Chalk-white charcoal trails curve gracefully into the hidden channel ahead. The Charcoal Ink Fox speaks clearly: \"This narrow groove leads straight under the plaster seal—follow my tail!\" Voice Lock [The Charcoal Ink Fox -> Aoede]: Consistent breezy, light ethereal telepathic female whisper (Aoede), swift and mysterious. (heard as an ambient spirit echo while the 2D charcoal fox snout stays natural with zero human lip-sync distortion and NO visible on-screen speaker figure); only The Charcoal Ink Fox speaks while The Layer Architect remains silent. swift charcoal streak whisper, shimmering obsidian glass slide, gentle breeze & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-aoede",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-ink-fox",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-layer-architect",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-woodblock-relief-canyon",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-aoede",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s4e03-s10",
+          "sceneNum": 10,
+          "titleAr": "انسياب ثعلب الحبر في أخاديد الكرز",
+          "titleEn": "Gliding Across Sinuous Cherry-Wood Valleys",
+          "goalAr": "قطع مونتاجي — لقطة حركية صامتة لثعلب الحبر",
+          "flowPrompt": "Agile smooth forward macro tracking shot weaving smoothly through narrow channels inside the carved cherry woodblock relief canyon, illuminated by warm golden-hour sunlight slanting strictly from the left conservatory window across deep cherry woodcut shadows, tiny 2D charcoal fox macro scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned at CENTER facing right, nimble 2D hand-drawn black charcoal sketch fox Ink Fox (dynamic directional silvery-grey charcoal fur hatching, bright glowing solid-white almond eyes with strictly NO dark animal pupils, chalk-white inner ear tufts, muzzle, chest ruff, paws, and bushy white-tipped tail framed by crisp glowing chalk-white spirit rim-aura, gliding flat and weightless with natural charcoal fox snout and strictly ZERO human lip-sync distortion). Ink Fox glides flat and weightless along sinuous carved cherry-wood valleys. He leaps gracefully past chalky white plaster wedges and curled wood shavings without harm. He lands cleanly beside a sunken central relief chamber dusted in pale chalk. Audio Lock: Strictly NO spoken dialogue, NO human voices, NO gibberish speech — rapid dry charcoal brush strokes, soft cedar shaving scatter, airy spirit whoosh foley effects ONLY, strictly NO background music.",
+          "voiceId": null,
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-ink-fox",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-woodblock-relief-canyon",
+              "flowTab": "Images"
+            }
+          ]
+        },
+        {
+          "id": "s4e03-s11",
+          "sceneNum": 11,
+          "titleAr": "اكتشاف الختم الخشبي المدفون (Save Bridge)",
+          "titleEn": "Uncovering the Buried Heart Block Under White Dust",
+          "goalAr": "قطع مونتاجي — تمهيد جسر الإطار الأخير (Save frame bridge to S12)",
+          "flowPrompt": "Warm close macro two-shot inside the sunken amphitheater of the carved cherry woodblock relief canyon, illuminated by warm golden-hour sunlight slanting strictly from the left conservatory window across deep cherry woodcut shadows, ending on a clean stable pose bridging smoothly to the next shot, photorealistic human and tiny 2D charcoal fox macro scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned on the LEFT side facing right, 100% photorealistic live-action male The Cartographer in his mid-to-late 20s (strictly NO 3D cartoon style; neatly side-parted swept-back short dark-brown hair with clean visible forehead and strictly NO bangs, heavy dark charcoal-black wool greatcoat with upturned collar, full-fingered black leather gloves, weathered brown leather map satchel stuffed with parchment scrolls, holding a warm amber curved-glass wire-caged brass oil lantern); strictly two hands, natural anatomy: right hand lowers his warm amber brass oil lantern close to the relief carving while left hand reaches carefully toward the chalk-dusted woodcut edge with his gloved hand. Positioned on the RIGHT side facing left, silent nimble 2D hand-drawn black charcoal sketch fox Ink Fox (dynamic directional silvery-grey charcoal fur hatching, bright glowing solid-white almond eyes with strictly NO dark animal pupils, chalk-white inner ear tufts, muzzle, chest ruff, paws, and bushy white-tipped tail framed by crisp glowing chalk-white spirit rim-aura, gliding flat and weightless with natural charcoal fox snout and strictly ZERO human lip-sync distortion). The Cartographer kneels beside the sunken center while Ink Fox circles an encrusted carved woodblock. Warm amber lantern rays catch golden ink seams peeking faintly beneath dry white plaster dust. Both lean over the dusted relief seal ready to sweep the chalky layer clear. The Cartographer speaks clearly: \"There it is—the heart block of the canyon, buried under dry white dust.\" Voice Lock [The Cartographer -> Achird]: Consistent calm, contemplative middle-pitch male voice (Achird), thoughtful and steady. (natural photorealistic calm lip-sync); only The Cartographer speaks while The Charcoal Ink Fox remains silent. warm oil flame crackle, dry plaster powder hiss, soft paw pat & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-achird",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-cartographer",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-ink-fox",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-woodblock-relief-canyon",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-achird",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s4e03-s12",
+          "sceneNum": 12,
+          "titleAr": "تحرير عروق الخشب المضيئة (Last-Frame Bridge)",
+          "titleEn": "Clearing the Chalk to Awaken the Golden Seal",
+          "goalAr": "Last-Frame Bridge من المشهد 11",
+          "flowPrompt": "Smooth close macro push-in over the central carved seal inside the carved cherry woodblock relief canyon, continuing seamlessly from the final frame of S11, illuminated by warm golden-hour sunlight slanting strictly from the left conservatory window across deep cherry woodcut shadows, photorealistic human and tiny 2D charcoal fox macro scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned on the LEFT side facing right, 100% photorealistic live-action male The Cartographer in his mid-to-late 20s (strictly NO 3D cartoon style; neatly side-parted swept-back short dark-brown hair with clean visible forehead and strictly NO bangs, heavy dark charcoal-black wool greatcoat with upturned collar, full-fingered black leather gloves, weathered brown leather map satchel stuffed with parchment scrolls, holding a warm amber curved-glass wire-caged brass oil lantern); strictly two hands, natural anatomy: right hand holds his brass oil lantern steady above the restored relief while left hand sweeps dry chalky dust cleanly off the cherry wood with his black leather glove. Positioned on the RIGHT side facing left, nimble 2D hand-drawn black charcoal sketch fox Ink Fox (dynamic directional silvery-grey charcoal fur hatching, bright glowing solid-white almond eyes with strictly NO dark animal pupils, chalk-white inner ear tufts, muzzle, chest ruff, paws, and bushy white-tipped tail framed by crisp glowing chalk-white spirit rim-aura, gliding flat and weightless with natural charcoal fox snout and strictly ZERO human lip-sync distortion). Continuing seamlessly from their close inspection over the buried heart block. The Cartographer brushes dry white plaster cleanly away as Ink Fox paws loose shavings aside. Warm amber and glowing ink veins illuminate the intricate carved cherry-wood pattern. Audio Lock: Strictly NO spoken dialogue, NO human voices, NO gibberish speech — soft leather glove brush, crisp cedar flake tumble, warm resonant ink hum foley effects ONLY, strictly NO background music.",
+          "voiceId": null,
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-cartographer",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-ink-fox",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-woodblock-relief-canyon",
+              "flowTab": "Images"
+            }
+          ]
+        },
+        {
+          "id": "s4e03-s13",
+          "sceneNum": 13,
+          "titleAr": "رفع حواجز الجبس بألواح الطبقات المفتوحة",
+          "titleEn": "Layer Architect Lifts the Heavy Plaster Wedges",
+          "goalAr": "قطع مونتاجي — تحرير الممرات الخشبية بهدوء",
+          "flowPrompt": "Majestic low-angle macro push-in above the towering relief walls of the carved cherry woodblock relief canyon, illuminated by cool electric neon-cyan and luminous royal-violet grid reflections meeting warm amber oil-lantern glow, tall monumental glass construct scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned at CENTER facing camera, tall monumental construct Layer Architect crafted from floating overlapping beveled translucent deep obsidian-slate glass UI armor panes and crisp luminous royal-violet wireframe mesh grids with concentric floating geometric layer-halo behind his shoulders, wearing a strictly rigid faceless eyeless mouthless full-head sealed monolithic dark smoked-glass helmet completely enclosing eyes, nose, lips, and chin (ZERO exposed human skin, nose, lips, or chin; strictly NOT an open-face half-helmet) crossed cleanly by one calm horizontal electric neon-cyan horizon light beam with strictly zero mouth movement, holding his illuminated Grid Stylus Scepter; strictly two hands, natural anatomy: right hand raises his illuminated Grid Stylus Scepter vertically in calm focus while left hand guides floating translucent wireframe trays carrying plaster blocks aside. The Layer Architect raises both arms evenly above the central woodblock channel. Floating royal-violet wireframe planes cradle the heavy plaster wedges and lift them harmlessly aside. His sealed smoked-glass helmet and cyan visor beam remain completely still as every groove opens. The Layer Architect speaks clearly: \"Layers exist to support the craft, never to imprison its living grain.\" Voice Lock [The Layer Architect -> Umbriel]: Consistent sleek, calm measured lower-middle male voice (Umbriel), authoritative glass-resonant timbre. (authoritative resonant tone behind his motionless full-head sealed dark smoked-glass helmet with strictly zero mouth movement); ONLY The Layer Architect speaks in this shot. deep harmonic glass hum, soft stone-plaster lift, resonant synth chord & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-umbriel",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-layer-architect",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-woodblock-relief-canyon",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-umbriel",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s4e03-s14",
+          "sceneNum": 14,
+          "titleAr": "انسياب الضوء الذهبي في الأخاديد المحررة",
+          "titleEn": "Golden Lantern Light Flows Through the Freed Grooves",
+          "goalAr": "قطع مونتاجي — انسجام الضوء والورق والخشب",
+          "flowPrompt": "Smooth sweeping lateral macro pan across the newly opened valleys of the carved cherry woodblock relief canyon, illuminated by warm golden-hour sunlight slanting strictly from the left conservatory window across deep cherry woodcut shadows, photorealistic human and tall glass construct scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned on the LEFT side facing right, 100% photorealistic live-action male The Cartographer in his mid-to-late 20s (strictly NO 3D cartoon style; neatly side-parted swept-back short dark-brown hair with clean visible forehead and strictly NO bangs, heavy dark charcoal-black wool greatcoat with upturned collar, full-fingered black leather gloves, weathered brown leather map satchel stuffed with parchment scrolls, holding a warm amber curved-glass wire-caged brass oil lantern); strictly two hands, natural anatomy: right hand lowers his warm amber brass oil lantern gently toward the channel while left hand rests his black-gloved hand on the edge of his open map satchel. Positioned on the RIGHT side facing left, tall monumental construct Layer Architect crafted from floating overlapping beveled translucent deep obsidian-slate glass UI armor panes and crisp luminous royal-violet wireframe mesh grids with concentric floating geometric layer-halo behind his shoulders, wearing a strictly rigid faceless eyeless mouthless full-head sealed monolithic dark smoked-glass helmet completely enclosing eyes, nose, lips, and chin (ZERO exposed human skin, nose, lips, or chin; strictly NOT an open-face half-helmet) crossed cleanly by one calm horizontal electric neon-cyan horizon light beam with strictly zero mouth movement, holding his illuminated Grid Stylus Scepter; strictly two hands, natural anatomy: right hand holds his illuminated Grid Stylus Scepter diagonally in quiet salute while left hand lowers his translucent wireframe guide cleanly beside his robe. The Cartographer lowers his brass lantern toward the open carved trough while Layer Architect watches. Warm golden lantern light and delicate cyan contour lines flow peacefully down every cherry-wood channel. The entire carved relief canyon glows with harmonious living depth. Audio Lock: Strictly NO spoken dialogue, NO human voices, NO gibberish speech — warm studio wind chime, lantern glass resonance, soft woodgrain echo foley effects ONLY, strictly NO background music.",
+          "voiceId": null,
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-cartographer",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-layer-architect",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-woodblock-relief-canyon",
+              "flowTab": "Images"
+            }
+          ]
+        },
+        {
+          "id": "s4e03-s15",
+          "sceneNum": 15,
+          "titleAr": "وعد المسير نحو قبو القوالب الصامتة (Save Bridge)",
+          "titleEn": "Onward Toward the Silent Mold Vault",
+          "goalAr": "قطع مونتاجي — تمهيد جسر الإطار الأخير (Save frame bridge to S16)",
+          "flowPrompt": "Stirring steady medium macro two-shot atop the sunlit eastern overlook of the carved cherry woodblock relief canyon, illuminated by warm golden-hour sunlight slanting strictly from the left conservatory window across deep cherry woodcut shadows, ending on a clean stable pose bridging smoothly to the next shot, photorealistic human and tiny 2D charcoal fox macro scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned on the LEFT side facing right, 100% photorealistic live-action male The Cartographer in his mid-to-late 20s (strictly NO 3D cartoon style; neatly side-parted swept-back short dark-brown hair with clean visible forehead and strictly NO bangs, heavy dark charcoal-black wool greatcoat with upturned collar, full-fingered black leather gloves, weathered brown leather map satchel stuffed with parchment scrolls, holding a warm amber curved-glass wire-caged brass oil lantern); strictly two hands, natural anatomy: right hand holds his warm amber brass oil lantern raised toward the horizon while left hand tucks the restored parchment map securely into his weathered leather satchel. Positioned on the RIGHT side facing left, silent nimble 2D hand-drawn black charcoal sketch fox Ink Fox (dynamic directional silvery-grey charcoal fur hatching, bright glowing solid-white almond eyes with strictly NO dark animal pupils, chalk-white inner ear tufts, muzzle, chest ruff, paws, and bushy white-tipped tail framed by crisp glowing chalk-white spirit rim-aura, gliding flat and weightless with natural charcoal fox snout and strictly ZERO human lip-sync distortion). The Cartographer stands beside the restored canyon ridge while Ink Fox perches alertly beside his boots. Golden dust motes swirl warmly around the brass oil lantern as distant white mold silhouettes loom ahead. Warm embers drift upward into calm twilight space ready for the final pull-back. The Cartographer speaks clearly: \"Every groove is open again—onward to the silent mold vault.\" Voice Lock [The Cartographer -> Achird]: Consistent calm, contemplative middle-pitch male voice (Achird), thoughtful and steady. (natural photorealistic calm lip-sync); only The Cartographer speaks while The Charcoal Ink Fox remains silent. warm brass lantern click, parchment tuck, soft charcoal tail swish & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-achird",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-cartographer",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-ink-fox",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-woodblock-relief-canyon",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-achird",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s4e03-s16",
+          "sceneNum": 16,
+          "titleAr": "خاتمة نظيفة لشارة Sketchic.net (Last-Frame Bridge)",
+          "titleEn": "Clean Sculpted Horizon End-Slate",
+          "goalAr": "Last-Frame Bridge من المشهد 15 (Anti-Cutaway Macro Lock)",
+          "flowPrompt": "Solemn slow upward macro drift drifting calmly above the sunlit cherry-wood ridge into serene twilight negative space, continuing seamlessly from the final frame of S15, illuminated by serene twilight amber-and-slate studio glow with clean dark negative space across the upper-center two-thirds, extreme macro studio end-slate, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Continuing seamlessly upward from the glowing ember canyon overlook. Warm amber dust and delicate cyan motes rise gently across open dark slate space. Calm uncluttered final frame centered cleanly with zero baked-in text. Audio Lock: Strictly NO spoken dialogue, NO human voices, NO gibberish speech — calm studio room tone, gentle fading woodblock shimmer foley effects ONLY, strictly NO background music.",
+          "voiceId": null,
+          "attachments": []
+        }
+      ]
     }
   ],
   "characters": [
@@ -14065,6 +14559,42 @@
       "entityType": "ingredient",
       "entityId": "ing-sculptors-turntable",
       "appearanceRole": "pin_forge"
+    },
+    {
+      "worldId": "world-s4-e03",
+      "entityType": "character",
+      "entityId": "char-makers-echo",
+      "appearanceRole": "narrator_hook"
+    },
+    {
+      "worldId": "world-s4-e03",
+      "entityType": "character",
+      "entityId": "char-cartographer",
+      "appearanceRole": "lead_hero"
+    },
+    {
+      "worldId": "world-s4-e03",
+      "entityType": "character",
+      "entityId": "char-ink-fox",
+      "appearanceRole": "companion_guide"
+    },
+    {
+      "worldId": "world-s4-e03",
+      "entityType": "character",
+      "entityId": "char-layer-architect",
+      "appearanceRole": "returning_ally"
+    },
+    {
+      "worldId": "world-s4-e03",
+      "entityType": "ingredient",
+      "entityId": "ing-woodblock-relief-canyon",
+      "appearanceRole": "primary_setting"
+    },
+    {
+      "worldId": "world-s4-e03",
+      "entityType": "ingredient",
+      "entityId": "ing-plaster-mold-vault",
+      "appearanceRole": "plaster_blockade"
     }
   ],
   "comics": [
@@ -19744,6 +20274,253 @@
               "epilogueAr": "نهاية العدد #23 — يتبع في «مرآة الكوبالت»",
               "epilogueEn": "End of Issue #23 — Next: \"The Cobalt Glaze\"",
               "imagePrompt": "Hybrid 2D/3D cinematic comic frame from Sketchic Universe (The Terracotta Threshold). Ink nib and sculpting tool met above gold and cyan sparks as heroes pledged to keep the atelier alive."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "comic-24",
+      "issueNum": "#24",
+      "slug": "the-cobalt-glaze",
+      "worldId": "world-s4-e02",
+      "status": "published",
+      "isPublic": true,
+      "titleAr": "مرآة الكوبالت",
+      "titleEn": "The Cobalt Glaze",
+      "mediumTag": "Thread × Clay × Brass Wire",
+      "tagStyle": "tag-finale",
+      "summaryAr": "تلامس خيوط التطريز الذهبية سطح حوض طلاء الكوبالت العاكس فتتجمّد التموجات إلى قطرات زجاجية، فيتّحد حائك الخيوط ونحّاتة الطين وعصفور السلك لبناء جسر معلّق من الطين والذهب فوق المرآة الزرقاء.",
+      "summaryEn": "When loose golden thread dips into the mirror-smooth Cobalt Glaze Basin, Thread Weaver, Terra Sculptor, and Armature Wren unite to weave a living suspension bridge of warm clay, brass pins, and saffron-gold stitches above the still sapphire surface.",
+      "continuityPrefix": "Hybrid 2D/3D cinematic comic frame from Sketchic Universe — The Cobalt Glaze. Tactile collision between 2D hand-embroidered ragdoll hero Thread Weaver, matte thumbprint-textured stop-motion terracotta clay heroine Terra Sculptor, and twisted brass-wire Armature Wren spanning the mirror-smooth Cobalt Glaze Basin. Strictly NO baked text, NO words, NO speech bubbles, NO borders.",
+      "archiveScriptPath": "07_Sketchic_Comics/24_The_Cobalt_Glaze/01_Bilingual_Comic_Script.md",
+      "archivePromptsPath": "07_Sketchic_Comics/24_The_Cobalt_Glaze/02_Panel_Image_Prompts.md",
+      "webAssetsDir": "assets/images/comics/the-cobalt-glaze",
+      "pages": [
+        {
+          "id": "c24-cover",
+          "pageIndex": 0,
+          "pageKey": "cover",
+          "layout": "cover",
+          "labelAr": "الغلاف",
+          "labelEn": "Cover",
+          "coverImage": "assets/images/comics/the-cobalt-glaze/cover.jpg",
+          "coverArchivePath": "07_Sketchic_Comics/24_The_Cobalt_Glaze/panels/cover.jpg",
+          "coverAspectRatio": "3:4",
+          "coverPrompt": "Textless vertical 3:4 comic cover of The Cobalt Glaze featuring clean top and bottom framing.",
+          "masthead": "SKETCHIC COMICS",
+          "issueBadgeAr": "العدد #24 • الموسم الرابع (ح2)",
+          "issueBadgeEn": "ISSUE #24 • SEASON 4 EP 02",
+          "coverTitleAr": "مرآة الكوبالت",
+          "coverTitleEn": "The Cobalt Glaze",
+          "taglineAr": "حيث ينسج الخيط الذهبي والطين الدافئ جسراً حيّاً فوق مرآة الكوبالت الساكنة.",
+          "taglineEn": "Where golden embroidery thread and living clay weave a suspension span across the still cobalt mirror.",
+          "panels": []
+        },
+        {
+          "id": "c24-p1",
+          "pageIndex": 1,
+          "pageKey": "page-1",
+          "layout": "grid-p1",
+          "labelAr": "صفحة 1",
+          "labelEn": "Page 1",
+          "coverImage": null,
+          "coverArchivePath": null,
+          "coverAspectRatio": null,
+          "coverPrompt": null,
+          "masthead": null,
+          "issueBadgeAr": null,
+          "issueBadgeEn": null,
+          "coverTitleAr": null,
+          "coverTitleEn": null,
+          "taglineAr": null,
+          "taglineEn": null,
+          "panels": [
+            {
+              "id": "c24-panel-01",
+              "panelNum": 1,
+              "aspectRatio": "16:9",
+              "imageWebPath": "assets/images/comics/the-cobalt-glaze/panel_01.jpg",
+              "imageArchivePath": "07_Sketchic_Comics/24_The_Cobalt_Glaze/panels/panel_01.jpg",
+              "captionAr": "انغمس خيط التطريز الذهبي نحو مرآة طلاء الكوبالت العميقة، فتجمّدت التموجات إلى قطرات زجاجية صلبة.",
+              "captionEn": "A glowing golden embroidery thread dipped toward the cobalt glaze basin, stiffening sapphire ripples into glassy droplets.",
+              "speakerAr": null,
+              "speakerEn": null,
+              "speechAr": null,
+              "speechEn": null,
+              "sfxAr": "رنين الكوبالت!",
+              "sfxEn": "GLAZE RIPPLE!",
+              "epilogueAr": null,
+              "epilogueEn": null,
+              "imagePrompt": "Hybrid 2D/3D cinematic comic frame from Sketchic Universe (The Cobalt Glaze). A glowing golden embroidery thread dipped toward the cobalt glaze basin, stiffening sapphire ripples into glassy droplets."
+            },
+            {
+              "id": "c24-panel-02",
+              "panelNum": 2,
+              "aspectRatio": "4:3",
+              "imageWebPath": "assets/images/comics/the-cobalt-glaze/panel_02.jpg",
+              "imageArchivePath": "07_Sketchic_Comics/24_The_Cobalt_Glaze/panels/panel_02.jpg",
+              "captionAr": "توازن حائك الخيوط وعصفور السلك النحاسي فوق الجسر المجدول قبيل القفز إلى ضفة الحوض.",
+              "captionEn": "Thread Weaver and Armature Wren steadied on the braided brass wire span overlooking the slick stoneware shore.",
+              "speakerAr": "حائك الخيوط",
+              "speakerEn": "Thread Weaver",
+              "speechAr": "اثبت على السلك يا عصفور! قطرة واحدة من طلاء الكوبالت ستجمّد غرزنا!",
+              "speechEn": "Steady on the wire, Wren! One drop of that cobalt glaze will freeze our stitches!",
+              "sfxAr": "توتر السلك",
+              "sfxEn": "WIRE BALANCE!",
+              "epilogueAr": null,
+              "epilogueEn": null,
+              "imagePrompt": "Hybrid 2D/3D cinematic comic frame from Sketchic Universe (The Cobalt Glaze). Thread Weaver and Armature Wren steadied on the braided brass wire span overlooking the slick stoneware shore."
+            },
+            {
+              "id": "c24-panel-03",
+              "panelNum": 3,
+              "aspectRatio": "4:3",
+              "imageWebPath": "assets/images/comics/the-cobalt-glaze/panel_03.jpg",
+              "imageArchivePath": "07_Sketchic_Comics/24_The_Cobalt_Glaze/panels/panel_03.jpg",
+              "captionAr": "عند حافة الحوض المشمسة، ركعت نحّاتة الطين مع حائك الخيوط لتشكيل قوسٍ طيني دافئ.",
+              "captionEn": "Along the sunlit stoneware lip, Terra Sculptor knelt beside Thread Weaver to raise a warm terracotta arch.",
+              "speakerAr": "نحّاتة الطين",
+              "speakerEn": "Terra Sculptor",
+              "speechAr": "يا حائك الخيوط! الطلاء يرتفع — ساعدني في نسج قوسٍ طيني دافئ فوق الحافة!",
+              "speechEn": "Thread Weaver! The glaze is rising—help me weave a warm clay arch across the rim!",
+              "sfxAr": "تشكيل الطين",
+              "sfxEn": "CLAY ARCH!",
+              "epilogueAr": null,
+              "epilogueEn": null,
+              "imagePrompt": "Hybrid 2D/3D cinematic comic frame from Sketchic Universe (The Cobalt Glaze). Along the sunlit stoneware lip, Terra Sculptor knelt beside Thread Weaver to raise a warm terracotta arch."
+            }
+          ]
+        },
+        {
+          "id": "c24-p2",
+          "pageIndex": 2,
+          "pageKey": "page-2",
+          "layout": "grid-p2",
+          "labelAr": "صفحة 2",
+          "labelEn": "Page 2",
+          "coverImage": null,
+          "coverArchivePath": null,
+          "coverAspectRatio": null,
+          "coverPrompt": null,
+          "masthead": null,
+          "issueBadgeAr": null,
+          "issueBadgeEn": null,
+          "coverTitleAr": null,
+          "coverTitleEn": null,
+          "taglineAr": null,
+          "taglineEn": null,
+          "panels": [
+            {
+              "id": "c24-panel-04",
+              "panelNum": 4,
+              "aspectRatio": "3:4",
+              "imageWebPath": "assets/images/comics/the-cobalt-glaze/panel_04.jpg",
+              "imageArchivePath": "07_Sketchic_Comics/24_The_Cobalt_Glaze/panels/panel_04.jpg",
+              "captionAr": "ارتفع عصفور السلك فوق الجرار الفخارية محذّراً من تموّج المرآة الزرقاء في العمق.",
+              "captionEn": "Perched atop a stoneware jar, Armature Wren spotted a slow cobalt swell rising beneath the clay arch.",
+              "speakerAr": "عصفور السلك",
+              "speakerEn": "Armature Wren",
+              "speechAr": "راقبا المرآة في الوسط! هذا الطلاء الكثيف ينتفخ كلّما مرّ ظلّ فوقه!",
+              "speechEn": "Watch the center mirror! That thick glaze swells up whenever a shadow crosses it!",
+              "sfxAr": "صفير التحذير!",
+              "sfxEn": "WREN ALERT!",
+              "epilogueAr": null,
+              "epilogueEn": null,
+              "imagePrompt": "Hybrid 2D/3D cinematic comic frame from Sketchic Universe (The Cobalt Glaze). Perched atop a stoneware jar, Armature Wren spotted a slow cobalt swell rising beneath the clay arch."
+            },
+            {
+              "id": "c24-panel-05",
+              "panelNum": 5,
+              "aspectRatio": "16:9",
+              "imageWebPath": "assets/images/comics/the-cobalt-glaze/panel_05.jpg",
+              "imageArchivePath": "07_Sketchic_Comics/24_The_Cobalt_Glaze/panels/panel_05.jpg",
+              "captionAr": "تقاطعت خيوط الزعفران المضيئة في الهواء فوق الكوبالت بينما ثبّتت نحّاتة الطين الدعامة البعيدة.",
+              "captionEn": "Luminous saffron-gold threads criss-crossed midair above the cobalt mirror as Terra Sculptor anchored the far clay bracket.",
+              "speakerAr": null,
+              "speakerEn": null,
+              "speechAr": null,
+              "speechEn": null,
+              "sfxAr": "نسجٌ متقاطع!",
+              "sfxEn": "GOLDEN WEAVE!",
+              "epilogueAr": null,
+              "epilogueEn": null,
+              "imagePrompt": "Hybrid 2D/3D cinematic comic frame from Sketchic Universe (The Cobalt Glaze). Luminous saffron-gold threads criss-crossed midair above the cobalt mirror as Terra Sculptor anchored the far clay bracket."
+            },
+            {
+              "id": "c24-panel-06",
+              "panelNum": 6,
+              "aspectRatio": "16:9",
+              "imageWebPath": "assets/images/comics/the-cobalt-glaze/panel_06.jpg",
+              "imageArchivePath": "07_Sketchic_Comics/24_The_Cobalt_Glaze/panels/panel_06.jpg",
+              "captionAr": "عند دولاب النحت الدوّار، حرّرت نحّاتة الطين دبوساً نحاسياً دافئاً التقطه عصفور السلك بمنقاره.",
+              "captionEn": "Back at the oak turntable, Terra Sculptor freed a warm brass armature pin and Armature Wren snatched it mid-swoop.",
+              "speakerAr": null,
+              "speakerEn": null,
+              "speechAr": null,
+              "speechEn": null,
+              "sfxAr": "بريق النحاس!",
+              "sfxEn": "BRASS PIN SNAP!",
+              "epilogueAr": null,
+              "epilogueEn": null,
+              "imagePrompt": "Hybrid 2D/3D cinematic comic frame from Sketchic Universe (The Cobalt Glaze). Back at the oak turntable, Terra Sculptor freed a warm brass armature pin and Armature Wren snatched it mid-swoop."
+            }
+          ]
+        },
+        {
+          "id": "c24-p3",
+          "pageIndex": 3,
+          "pageKey": "page-3",
+          "layout": "grid-p3",
+          "labelAr": "صفحة 3",
+          "labelEn": "Page 3",
+          "coverImage": null,
+          "coverArchivePath": null,
+          "coverAspectRatio": null,
+          "coverPrompt": null,
+          "masthead": null,
+          "issueBadgeAr": null,
+          "issueBadgeEn": null,
+          "coverTitleAr": null,
+          "coverTitleEn": null,
+          "taglineAr": null,
+          "taglineEn": null,
+          "panels": [
+            {
+              "id": "c24-panel-07",
+              "panelNum": 7,
+              "aspectRatio": "16:9",
+              "imageWebPath": "assets/images/comics/the-cobalt-glaze/panel_07.jpg",
+              "imageArchivePath": "07_Sketchic_Comics/24_The_Cobalt_Glaze/panels/panel_07.jpg",
+              "captionAr": "ثبّتت نحّاتة الطين حجر الأساس الموشّى بالنحاس فيما شدّ حائك الخيوط الحبال الذهبية بإحكام.",
+              "captionEn": "Terra Sculptor seated the brass-pinned clay keystone while Thread Weaver cinched the glowing golden cords tight.",
+              "speakerAr": "نحّاتة الطين",
+              "speakerEn": "Terra Sculptor",
+              "speechAr": "شُدّ الخيط الذهبيّ بإحكام! الطين الحيّ والخيط يتنفّسان أقوى معاً!",
+              "speechEn": "Pull the golden seam tight! Living clay and thread breathe stronger together!",
+              "sfxAr": "قفل الأساس!",
+              "sfxEn": "KEYSTONE LOCK!",
+              "epilogueAr": null,
+              "epilogueEn": null,
+              "imagePrompt": "Hybrid 2D/3D cinematic comic frame from Sketchic Universe (The Cobalt Glaze). Terra Sculptor seated the brass-pinned clay keystone while Thread Weaver cinched the glowing golden cords tight."
+            },
+            {
+              "id": "c24-panel-08",
+              "panelNum": 8,
+              "aspectRatio": "16:9",
+              "imageWebPath": "assets/images/comics/the-cobalt-glaze/panel_08.jpg",
+              "imageArchivePath": "07_Sketchic_Comics/24_The_Cobalt_Glaze/panels/panel_08.jpg",
+              "captionAr": "توهّجت شرارات الزعفران والنحاس فوق الدولاب بينما صمد الجسر الحيّ فوق أعمق طلاءٍ ساكن.",
+              "captionEn": "Golden embers and copper glints rose above the oak wheel as the living span held strong over the quiet glaze.",
+              "speakerAr": "حائك الخيوط",
+              "speakerEn": "Thread Weaver",
+              "speechAr": "الجسر صامدٌ بقوّة! حتى أعمق طلاء لا يستطيع تجميد غرزةٍ حيّة!",
+              "speechEn": "The span holds strong! Even the deepest glaze cannot freeze a living stitch!",
+              "sfxAr": "نصر الغرزة!",
+              "sfxEn": "LIVING STITCH!",
+              "epilogueAr": "نهاية العدد #24 — يتبع في «أخدود الحفر الخشبي»",
+              "epilogueEn": "End of Issue #24 — Next: \"The Woodblock Canyon\"",
+              "imagePrompt": "Hybrid 2D/3D cinematic comic frame from Sketchic Universe (The Cobalt Glaze). Golden embers and copper glints rose above the oak wheel as the living span held strong over the quiet glaze."
             }
           ]
         }

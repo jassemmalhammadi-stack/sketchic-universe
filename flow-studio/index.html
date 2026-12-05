@@ -159,6 +159,22 @@
     cursor: pointer; color: var(--gold); font-size: 0.85rem; font-weight: 600;
     user-select: none; padding: 4px 0;
   }
+  .legacy-archive-banner {
+    max-width: 1320px; margin: 16px auto 0; padding: 14px 20px;
+    background: linear-gradient(135deg, rgba(244, 196, 78, 0.14), rgba(56, 163, 165, 0.12));
+    border: 1px solid rgba(244, 196, 78, 0.48); border-radius: 14px;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+  }
+  .legacy-archive-banner strong { color: var(--gold); font-size: 0.96rem; display: block; margin-bottom: 3px; }
+  .legacy-archive-banner p { margin: 0; font-size: 0.84rem; color: var(--text); opacity: 0.92; }
+  .legacy-archive-links { display: flex; flex-wrap: wrap; gap: 8px; }
+  .legacy-archive-links a {
+    text-decoration: none; font-weight: 700; font-size: 0.82rem; padding: 8px 13px; border-radius: 9px;
+    border: 1px solid var(--border); background: var(--card2); color: var(--gold);
+  }
+  .legacy-archive-links a.primary {
+    background: linear-gradient(135deg, #f4c44e, #d99b26); color: #16131c; border-color: transparent;
+  }
   .agent-details .prompt-box { margin-top: 10px; margin-bottom: 0; max-height: 320px; overflow-y: auto; }
   .actions-group { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
   .btn-agent-scene {
@@ -185,6 +201,17 @@
   </div>
   <div class="tabs-wrap" id="tabsBar"></div>
 </header>
+<div class="legacy-archive-banner" role="note" aria-label="Legacy Season 2 Archive Notice">
+  <div>
+    <strong>📦 أرشيف الموسم الثاني الساكن — Legacy Season 2 Static Prompt Archive (`S2E01–S2E08`)</strong>
+    <p>هذه اللوحة محفوظة كمرجع أرشيفي لحلقات الموسم الثاني فقط. للإنتاج النشط عبر المواسم <strong>1–4</strong> (مع قاعدة البيانات الكونية الحية، مدقّق Kaizen v4.6، العرض الجانبي، والحفظ التلقائي)، استخدم تطبيق الاستوديو المحلي <code>12_Flow_Studio_App</code> على <code>http://127.0.0.1:8765</code>.</p>
+  </div>
+  <div class="legacy-archive-links">
+    <a class="primary" href="http://127.0.0.1:8765" target="_blank" rel="noopener noreferrer">فتح Flow Studio المحلي (127.0.0.1:8765) ↗</a>
+    <a href="../index.html">العودة إلى Sketchic.net</a>
+  </div>
+</div>
+
 <main id="boardMain"></main>
 <div class="toast" id="toast">تم النسخ!</div>
 

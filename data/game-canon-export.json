@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2.0",
   "universe": "Sketchic Universe",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "cosmicLaws": [
     {
       "id": "law-01",
@@ -1326,6 +1326,49 @@
           "hexCode": "#B87333",
           "labelEn": "Hammered Copper Bronze",
           "labelAr": "النحاس البرونزي المطروق",
+          "showOnCard": true
+        }
+      ]
+    },
+    {
+      "id": "world-s4-e03",
+      "worldNum": 28,
+      "season": 4,
+      "episode": 3,
+      "slug": "the-woodblock-canyon",
+      "titleAr": "أخدود الحفر الخشبي",
+      "titleEn": "The Woodblock Canyon",
+      "mediumTag": "Woodblock × Charcoal × Smoked Glass",
+      "durationSec": 127,
+      "posterPath": "assets/images/posters/the-woodblock-canyon.jpg",
+      "youtubeFullUrl": "https://youtu.be/j1T47Xyf3ks",
+      "palettes": [
+        {
+          "sortOrder": 1,
+          "hexCode": "#7C3F2C",
+          "labelEn": "Carved Cherry Woodblock",
+          "labelAr": "خشب الكرز المحفور",
+          "showOnCard": true
+        },
+        {
+          "sortOrder": 2,
+          "hexCode": "#F0A830",
+          "labelEn": "Amber Brass Lantern",
+          "labelAr": "وهج الفانوس الكهرماني",
+          "showOnCard": true
+        },
+        {
+          "sortOrder": 3,
+          "hexCode": "#6E44FF",
+          "labelEn": "Royal-Violet Wireframe",
+          "labelAr": "الشبكة البنفسجية الملكية",
+          "showOnCard": true
+        },
+        {
+          "sortOrder": 4,
+          "hexCode": "#ECE8E1",
+          "labelEn": "Chalky Plaster Seal",
+          "labelAr": "الجبس الطباشيري الأبيض",
           "showOnCard": true
         }
       ]

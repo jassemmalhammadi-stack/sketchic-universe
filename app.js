@@ -178,16 +178,60 @@ let canonSourceMode = "bundle";
 let FILMS = {};
 let COMICS = {};
 
+const SPOT_STORAGE_KEY = "sketchic_browsing_spot_v1";
+
+function loadBrowsingSpot() {
+  try {
+    const raw = localStorage.getItem(SPOT_STORAGE_KEY);
+    if (!raw) return {};
+    const parsed = JSON.parse(raw);
+    return parsed && typeof parsed === "object" ? parsed : {};
+  } catch {
+    return {};
+  }
+}
+
+const savedSpot = loadBrowsingSpot();
+
 let currentLang = localStorage.getItem("sketchic_lang") || "ar";
-let activeSeasonFilter = "all";
-let activeCharFilter = "all";
+let activeSeasonFilter = typeof savedSpot.activeSeasonFilter === "string" ? savedSpot.activeSeasonFilter : "all";
+let activeCharFilter = typeof savedSpot.activeCharFilter === "string" ? savedSpot.activeCharFilter : "all";
 let activeFilmKey = null;
 let activeFormat = "16:9";
 let activeSubLang = currentLang;
-let activeComicKey = null;
-let activeComicPageIndex = 0;
-let comicViewMode = "page";
-let comicCleanArt = false;
+let activeComicKey = typeof savedSpot.lastComicKey === "string" ? savedSpot.lastComicKey : null;
+let activeComicPageIndex = Number.isInteger(savedSpot.lastComicPageIndex) ? Math.max(0, savedSpot.lastComicPageIndex) : 0;
+let comicViewMode = savedSpot.comicViewMode === "scroll" ? "scroll" : "page";
+let comicCleanArt = Boolean(savedSpot.comicCleanArt);
+let canonDrawerMode =
+  savedSpot.canonDrawerMode === "docked" || savedSpot.canonDrawerMode === "expanded"
+    ? savedSpot.canonDrawerMode
+    : "modal";
+let canonDrawerWidth =
+  typeof savedSpot.canonDrawerWidth === "number" && savedSpot.canonDrawerWidth >= 360 && savedSpot.canonDrawerWidth <= 780
+    ? savedSpot.canonDrawerWidth
+    : 460;
+let activeCanonInspector = null;
+
+function saveBrowsingSpot() {
+  try {
+    localStorage.setItem(
+      SPOT_STORAGE_KEY,
+      JSON.stringify({
+        activeSeasonFilter,
+        activeCharFilter,
+        lastComicKey: activeComicKey,
+        lastComicPageIndex: activeComicPageIndex,
+        comicViewMode,
+        comicCleanArt,
+        canonDrawerMode,
+        canonDrawerWidth,
+      })
+    );
+  } catch {
+    // Ignore storage quota / private-mode errors
+  }
+}
 
 const langToggle = document.getElementById("langToggle");
 const mobileMenuBtn = document.getElementById("mobileMenuBtn");
@@ -226,9 +270,44 @@ const comicLangBtn = document.getElementById("comicLangBtn");
 const comicPrintBtn = document.getElementById("comicPrintBtn");
 
 let comicOstEnabled = false;
-const comicOstAudio = new Audio("assets/audio/ost_paper_studio.mp3");
+const COMIC_OST_FALLBACK_SRC = "assets/audio/ost_paper_studio.mp3";
+const comicOstAudio = new Audio(COMIC_OST_FALLBACK_SRC);
 comicOstAudio.loop = true;
 comicOstAudio.volume = 0.28;
+let currentComicOstSrc = COMIC_OST_FALLBACK_SRC;
+
+function getComicOstSrc(comic) {
+  const season = Number(comic && comic.season) || 1;
+  if (season >= 4) return "assets/audio/ost_sculpted_horizon.mp3";
+  if (season === 3) return "assets/audio/ost_digital_canvas.mp3";
+  return COMIC_OST_FALLBACK_SRC;
+}
+
+comicOstAudio.addEventListener("error", () => {
+  if (currentComicOstSrc !== COMIC_OST_FALLBACK_SRC) {
+    currentComicOstSrc = COMIC_OST_FALLBACK_SRC;
+    comicOstAudio.src = COMIC_OST_FALLBACK_SRC;
+    if (comicOstEnabled) {
+      comicOstAudio.play().catch(() => {
+        comicOstEnabled = false;
+      });
+    }
+  }
+});
+
+function syncComicOstForIssue(comic) {
+  const nextSrc = getComicOstSrc(comic);
+  if (currentComicOstSrc === nextSrc) return;
+  currentComicOstSrc = nextSrc;
+  const wasPlaying = comicOstEnabled;
+  comicOstAudio.pause();
+  comicOstAudio.src = nextSrc;
+  if (wasPlaying) {
+    comicOstAudio.play().catch(() => {
+      comicOstEnabled = false;
+    });
+  }
+}
 
 function setComicOst(enabled) {
   comicOstEnabled = Boolean(enabled);
@@ -247,10 +326,77 @@ function setComicOst(enabled) {
 
 const canonModal = document.getElementById("canonModal");
 const canonBackdrop = document.getElementById("canonBackdrop");
+const canonDialog = document.getElementById("canonDialog");
+const canonResizeHandle = document.getElementById("canonResizeHandle");
+const canonDockToggle = document.getElementById("canonDockToggle");
+const canonExpandToggle = document.getElementById("canonExpandToggle");
 const canonModalClose = document.getElementById("canonModalClose");
 const canonModalKicker = document.getElementById("canonModalKicker");
 const canonModalTitle = document.getElementById("canonModalTitle");
 const canonModalBody = document.getElementById("canonModalBody");
+const resumeComicSpotBtn = document.getElementById("resumeComicSpotBtn");
+
+function vaultPathToWebThumb(vaultPath, folder) {
+  if (!vaultPath || typeof vaultPath !== "string") return null;
+  const cleaned = vaultPath.replace(/\\/g, "/").trim();
+  const parts = cleaned.split("/");
+  const filename = parts[parts.length - 1];
+  if (!filename) return null;
+  const stem = filename.replace(/\.[^.]+$/, "");
+  if (!stem) return null;
+  return `assets/images/vault/${folder}/${stem}.webp`;
+}
+
+function getCardVaultVisuals(card) {
+  if (!card) return [];
+  const visuals = [];
+  const seen = new Set();
+  const pushVisual = (src, labelAr, labelEn, isWide = false) => {
+    if (!src || seen.has(src)) return;
+    seen.add(src);
+    visuals.push({ src, labelAr, labelEn, isWide });
+  };
+
+  if (card.entityType === "character") {
+    const portrait = vaultPathToWebThumb(card.vaultPortraitPath, "characters");
+    const explicit4Panel = vaultPathToWebThumb(card.vault4PanelSheetPath, "characters");
+    const fullBody = vaultPathToWebThumb(card.vaultFullBodyPath, "characters");
+    const fullBodyIs4Panel = Boolean(card.vaultFullBodyPath && /4Panel_Sheet/i.test(card.vaultFullBodyPath));
+
+    if (portrait) {
+      pushVisual(portrait, "بطاقة البورتريه (Portrait)", "Portrait Card", false);
+    }
+    if (explicit4Panel) {
+      pushVisual(explicit4Panel, "لوحة الزوايا الأربع (4-Panel Sheet)", "4-Panel Turnaround Sheet", true);
+    } else if (fullBodyIs4Panel && fullBody) {
+      pushVisual(fullBody, "لوحة الزوايا الأربع (4-Panel Sheet)", "4-Panel Turnaround Sheet", true);
+    } else if (portrait && /_Portrait\.webp$/i.test(portrait)) {
+      pushVisual(
+        portrait.replace(/_Portrait\.webp$/i, "_4Panel_Sheet.webp"),
+        "لوحة الزوايا الأربع (4-Panel Sheet)",
+        "4-Panel Turnaround Sheet",
+        true
+      );
+    }
+    if (fullBody && !fullBodyIs4Panel) {
+      pushVisual(fullBody, "بطاقة الجسم الكامل (Full Body)", "Full-Body Reference", false);
+    }
+  } else {
+    const plate = vaultPathToWebThumb(card.vaultPlatePath, "plates");
+    if (plate) {
+      pushVisual(plate, "لوحة المكوّن المرجعية (Vault Plate)", "Vault Reference Plate", true);
+    }
+  }
+  return visuals;
+}
+
+function getCardPrimaryThumb(card) {
+  if (!card) return null;
+  if (card.entityType === "character") {
+    return vaultPathToWebThumb(card.vaultPortraitPath, "characters");
+  }
+  return vaultPathToWebThumb(card.vaultPlatePath, "plates");
+}
 
 function isConvergenceUnlocked() {
   return Boolean(SHOW_CONVERGENCE || (canonDb && canonDb.meta && canonDb.meta.showConvergence));
@@ -339,10 +485,13 @@ function rebuildRegistriesFromCanon() {
   });
 
   COMICS = {};
+  const worldsList = Array.isArray(CANON_DB && CANON_DB.worlds) ? CANON_DB.worlds : [];
   getVisibleComics().forEach((c) => {
     if (!Array.isArray(c.pages) || c.pages.length === 0) return;
+    const worldMatch = worldsList.find((w) => w.id === c.worldId);
     COMICS[c.slug] = {
       issueNum: c.issueNum,
+      season: worldMatch ? Number(worldMatch.season || 1) : 1,
       titleAr: c.titleAr,
       titleEn: c.titleEn,
       pages: c.pages.map((pg) => {
@@ -778,6 +927,23 @@ function renderComicsCatalog() {
         comicsSeriesGrid.appendChild(card);
       });
   }
+  updateResumeComicSpotBtn();
+}
+
+function updateResumeComicSpotBtn() {
+  if (!resumeComicSpotBtn) return;
+  const comic = activeComicKey ? COMICS[activeComicKey] : null;
+  if (!comic || !Array.isArray(comic.pages) || !comic.pages.length) {
+    resumeComicSpotBtn.hidden = true;
+    return;
+  }
+  const safePageIdx = Math.max(0, Math.min(activeComicPageIndex, comic.pages.length - 1));
+  const isAr = currentLang === "ar";
+  const pageText = safePageIdx === 0 ? (isAr ? "الغلاف" : "Cover") : `${isAr ? "ص" : "P."}${safePageIdx}`;
+  resumeComicSpotBtn.textContent = isAr
+    ? `🔖 متابعة القراءة: ${comic.issueNum} ${comic.titleAr} (${pageText})`
+    : `🔖 Resume Spot: ${comic.issueNum} ${comic.titleEn} (${pageText})`;
+  resumeComicSpotBtn.hidden = false;
 }
 
 function renderCosmicLaws() {
@@ -845,6 +1011,23 @@ function renderCatalogCards() {
       const card = makeEl("div", "char-card");
       card.setAttribute("data-film-group", groupSlug);
       card.setAttribute("data-canon-id", item.id);
+
+      const primaryThumb = getCardPrimaryThumb(item);
+      if (primaryThumb) {
+        const thumbBtn = makeEl("button", "char-card-thumb");
+        thumbBtn.type = "button";
+        thumbBtn.setAttribute("data-open-canon-card", item.id);
+        thumbBtn.setAttribute("aria-label", `Inspect ${item.nameEn}`);
+        const thumbImg = document.createElement("img");
+        thumbImg.src = primaryThumb;
+        thumbImg.alt = isAr ? `${item.nameAr} — بطاقة القبو` : `${item.nameEn} — Vault Reference`;
+        thumbImg.loading = "lazy";
+        thumbImg.addEventListener("error", () => {
+          thumbBtn.remove();
+        });
+        thumbBtn.appendChild(thumbImg);
+        card.appendChild(thumbBtn);
+      }
 
       const top = makeEl("div", "char-top");
       top.appendChild(makeEl("span", "char-role", isAr ? item.roleAr : item.roleEn));
@@ -953,6 +1136,15 @@ function applyLanguage(lang) {
   }
   if (comicModal && !comicModal.hidden && activeComicKey) {
     renderComicReader();
+  }
+  if (canonModal && !canonModal.hidden && activeCanonInspector) {
+    if (activeCanonInspector.type === "world") {
+      openCanonWorldModal(activeCanonInspector.key);
+    } else if (activeCanonInspector.type === "card") {
+      openCanonCardModal(activeCanonInspector.key);
+    }
+  } else {
+    syncCanonDrawerButtons();
   }
 }
 
@@ -1295,7 +1487,9 @@ function renderComicReader() {
       pill.textContent = idx === 0 ? (isAr ? "الغلاف" : "Cover") : `0${idx}`;
       pill.addEventListener("click", () => {
         activeComicPageIndex = idx;
+        saveBrowsingSpot();
         renderComicReader();
+        updateResumeComicSpotBtn();
       });
       comicPagePills.appendChild(pill);
     });
@@ -1307,6 +1501,9 @@ function openComicModal(comicKey, startPageIndex = 0) {
   if (!comic || !comicModal) return;
   activeComicKey = comicKey;
   activeComicPageIndex = Math.max(0, Math.min(startPageIndex, comic.pages.length - 1));
+  syncComicOstForIssue(comic);
+  saveBrowsingSpot();
+  updateResumeComicSpotBtn();
   comicModal.hidden = false;
   document.body.style.overflow = "hidden";
   renderComicReader();
@@ -1337,6 +1534,107 @@ function printComicIssue(comicKey) {
   setTimeout(() => {
     window.print();
   }, 80);
+}
+
+function isDesktopViewport() {
+  return window.innerWidth >= 960;
+}
+
+function syncCanonDrawerButtons() {
+  const isAr = currentLang === "ar";
+  const isDocked = canonDrawerMode === "docked" && isDesktopViewport();
+  const isExpanded = canonDrawerMode === "expanded";
+  if (canonDockToggle) {
+    canonDockToggle.classList.toggle("active", isDocked);
+    canonDockToggle.setAttribute("aria-pressed", String(isDocked));
+    canonDockToggle.textContent = isDocked
+      ? isAr
+        ? "◫ نافذة وسطى"
+        : "◫ Center Modal"
+      : isAr
+      ? "◫ عرض جانبي"
+      : "◫ Dock Side-by-Side";
+  }
+  if (canonExpandToggle) {
+    canonExpandToggle.classList.toggle("active", isExpanded);
+    canonExpandToggle.setAttribute("aria-pressed", String(isExpanded));
+    canonExpandToggle.textContent = isExpanded
+      ? isAr
+        ? "⛶ استعادة"
+        : "⛶ Restore"
+      : isAr
+      ? "⛶ توسيع"
+      : "⛶ Expand";
+  }
+}
+
+function applyCanonDrawerLayout() {
+  if (!canonModal) return;
+  const isOpen = !canonModal.hidden;
+  const effectiveDocked = isOpen && canonDrawerMode === "docked" && isDesktopViewport();
+  const effectiveExpanded = isOpen && canonDrawerMode === "expanded";
+
+  canonModal.classList.toggle("is-docked", effectiveDocked);
+  canonModal.classList.toggle("is-expanded", effectiveExpanded);
+  canonModal.setAttribute("aria-modal", effectiveDocked ? "false" : "true");
+
+  document.documentElement.style.setProperty("--canon-drawer-width", `${canonDrawerWidth}px`);
+  document.body.classList.toggle("canon-drawer-open", effectiveDocked);
+
+  if (isOpen) {
+    document.body.style.overflow = effectiveDocked ? "" : "hidden";
+  } else {
+    document.body.style.overflow = "";
+  }
+  syncCanonDrawerButtons();
+}
+
+function buildVaultGalleryBlock(card) {
+  const visuals = getCardVaultVisuals(card);
+  if (!visuals.length) return null;
+  const isAr = currentLang === "ar";
+
+  const block = makeEl("div", "canon-block");
+  block.appendChild(
+    makeEl(
+      "div",
+      "canon-block-title",
+      isAr ? "بطاقات المرجعية البصرية (00_Canon_Vault)" : "Visual Vault Reference Cards (00_Canon_Vault)"
+    )
+  );
+  const gallery = makeEl("div", "canon-vault-gallery");
+
+  visuals.forEach((vis) => {
+    const fig = makeEl("figure", `canon-vault-figure${vis.isWide ? " is-wide" : ""}`);
+    const link = document.createElement("a");
+    link.href = vis.src;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.title = isAr ? "فتح الصورة بالحجم الكامل ↗" : "Open full image ↗";
+
+    const img = document.createElement("img");
+    img.src = vis.src;
+    img.alt = `${isAr ? card.nameAr : card.nameEn} — ${isAr ? vis.labelAr : vis.labelEn}`;
+    img.loading = "lazy";
+    img.addEventListener("error", () => {
+      fig.remove();
+      if (!gallery.children.length) {
+        block.remove();
+      }
+    });
+    link.appendChild(img);
+    fig.appendChild(link);
+
+    const cap = makeEl("figcaption", "canon-vault-caption");
+    cap.appendChild(makeEl("strong", "", isAr ? vis.labelAr : vis.labelEn));
+    cap.appendChild(makeEl("span", "", "↗"));
+    fig.appendChild(cap);
+
+    gallery.appendChild(fig);
+  });
+
+  block.appendChild(gallery);
+  return block;
 }
 
 // Canon DB Inspector Modal
@@ -1477,8 +1775,9 @@ function openCanonWorldModal(worldSlug) {
   scenesBlock.appendChild(scenesList);
   canonModalBody.appendChild(scenesBlock);
 
+  activeCanonInspector = { type: "world", key: world.slug };
   canonModal.hidden = false;
-  document.body.style.overflow = "hidden";
+  applyCanonDrawerLayout();
 }
 
 function openCanonCardModal(cardId) {
@@ -1492,6 +1791,11 @@ function openCanonCardModal(cardId) {
   canonModalKicker.textContent = `CANON ${card.entityType.toUpperCase()} #${padTwo(card.cardOrder)} • ${card.id}`;
   canonModalTitle.textContent = isAr ? `${card.nameAr} — ${card.nameEn}` : card.nameEn;
   canonModalBody.innerHTML = "";
+
+  const vaultGallery = buildVaultGalleryBlock(card);
+  if (vaultGallery) {
+    canonModalBody.appendChild(vaultGallery);
+  }
 
   const metaGrid = makeEl("div", "canon-meta-grid");
   const addMeta = (label, value) => {
@@ -1560,18 +1864,75 @@ function openCanonCardModal(cardId) {
     canonModalBody.appendChild(appBlock);
   }
 
+  activeCanonInspector = { type: "card", key: card.id };
   canonModal.hidden = false;
-  document.body.style.overflow = "hidden";
+  applyCanonDrawerLayout();
 }
 
 function closeCanonModal() {
   if (!canonModal) return;
   canonModal.hidden = true;
-  document.body.style.overflow = "";
+  activeCanonInspector = null;
+  applyCanonDrawerLayout();
 }
 
 if (canonModalClose) canonModalClose.addEventListener("click", closeCanonModal);
 if (canonBackdrop) canonBackdrop.addEventListener("click", closeCanonModal);
+
+if (canonDockToggle) {
+  canonDockToggle.addEventListener("click", () => {
+    if (!isDesktopViewport()) return;
+    canonDrawerMode = canonDrawerMode === "docked" ? "modal" : "docked";
+    saveBrowsingSpot();
+    applyCanonDrawerLayout();
+  });
+}
+
+if (canonExpandToggle) {
+  canonExpandToggle.addEventListener("click", () => {
+    canonDrawerMode = canonDrawerMode === "expanded" ? "modal" : "expanded";
+    saveBrowsingSpot();
+    applyCanonDrawerLayout();
+  });
+}
+
+if (canonResizeHandle && canonDialog) {
+  let isResizingDrawer = false;
+  canonResizeHandle.addEventListener("pointerdown", (e) => {
+    if (canonDrawerMode !== "docked" || !isDesktopViewport()) return;
+    isResizingDrawer = true;
+    document.body.classList.add("canon-drawer-resizing");
+    canonResizeHandle.setPointerCapture(e.pointerId);
+  });
+  window.addEventListener("pointermove", (e) => {
+    if (!isResizingDrawer) return;
+    const isRtl = document.documentElement.dir === "rtl";
+    const rawWidth = isRtl ? e.clientX : window.innerWidth - e.clientX;
+    const maxW = Math.min(780, Math.round(window.innerWidth * 0.72));
+    canonDrawerWidth = Math.max(360, Math.min(maxW, Math.round(rawWidth)));
+    document.documentElement.style.setProperty("--canon-drawer-width", `${canonDrawerWidth}px`);
+  });
+  window.addEventListener("pointerup", () => {
+    if (!isResizingDrawer) return;
+    isResizingDrawer = false;
+    document.body.classList.remove("canon-drawer-resizing");
+    saveBrowsingSpot();
+  });
+}
+
+window.addEventListener("resize", () => {
+  if (canonModal && !canonModal.hidden) {
+    applyCanonDrawerLayout();
+  }
+});
+
+if (resumeComicSpotBtn) {
+  resumeComicSpotBtn.addEventListener("click", () => {
+    if (activeComicKey && COMICS[activeComicKey]) {
+      openComicModal(activeComicKey, activeComicPageIndex);
+    }
+  });
+}
 
 // Delegated click handlers so dynamic re-renders never break bindings
 document.addEventListener("click", (e) => {
@@ -1583,6 +1944,7 @@ document.addEventListener("click", (e) => {
     activeSeasonFilter = seasonBtn.getAttribute("data-season-filter") || "all";
     filmsFilterBar.querySelectorAll("[data-season-filter]").forEach((b) => b.classList.remove("active"));
     seasonBtn.classList.add("active");
+    saveBrowsingSpot();
     applySeasonFilter();
     return;
   }
@@ -1592,6 +1954,7 @@ document.addEventListener("click", (e) => {
     activeCharFilter = filterBtn.getAttribute("data-filter") || "all";
     charsFilterBar.querySelectorAll(".filter-btn").forEach((b) => b.classList.remove("active"));
     filterBtn.classList.add("active");
+    saveBrowsingSpot();
     applyCharFilter();
     return;
   }
@@ -1608,7 +1971,6 @@ document.addEventListener("click", (e) => {
   if (openComicBtn) {
     const comicKey = openComicBtn.getAttribute("data-open-comic");
     const pageIndex = Number(openComicBtn.getAttribute("data-comic-page") || 0);
-    comicViewMode = "page";
     openComicModal(comicKey, pageIndex);
     return;
   }
@@ -1663,6 +2025,7 @@ document.addEventListener("click", (e) => {
 document.querySelectorAll("[data-comic-view]").forEach((btn) => {
   btn.addEventListener("click", () => {
     comicViewMode = btn.getAttribute("data-comic-view") || "page";
+    saveBrowsingSpot();
     renderComicReader();
   });
 });
@@ -1670,6 +2033,7 @@ document.querySelectorAll("[data-comic-view]").forEach((btn) => {
 if (comicCleanArtBtn) {
   comicCleanArtBtn.addEventListener("click", () => {
     comicCleanArt = !comicCleanArt;
+    saveBrowsingSpot();
     renderComicReader();
   });
 }
@@ -1698,7 +2062,9 @@ if (comicPrevBtn) {
   comicPrevBtn.addEventListener("click", () => {
     if (activeComicPageIndex > 0) {
       activeComicPageIndex -= 1;
+      saveBrowsingSpot();
       renderComicReader();
+      updateResumeComicSpotBtn();
     }
   });
 }
@@ -1708,7 +2074,9 @@ if (comicNextBtn) {
     const comic = COMICS[activeComicKey];
     if (comic && activeComicPageIndex < comic.pages.length - 1) {
       activeComicPageIndex += 1;
+      saveBrowsingSpot();
       renderComicReader();
+      updateResumeComicSpotBtn();
     }
   });
 }
@@ -1739,18 +2107,26 @@ document.addEventListener("keydown", (e) => {
     if (e.key === "ArrowLeft") {
       if (isAr && activeComicPageIndex < comic.pages.length - 1) {
         activeComicPageIndex += 1;
+        saveBrowsingSpot();
         renderComicReader();
+        updateResumeComicSpotBtn();
       } else if (!isAr && activeComicPageIndex > 0) {
         activeComicPageIndex -= 1;
+        saveBrowsingSpot();
         renderComicReader();
+        updateResumeComicSpotBtn();
       }
     } else if (e.key === "ArrowRight") {
       if (isAr && activeComicPageIndex > 0) {
         activeComicPageIndex -= 1;
+        saveBrowsingSpot();
         renderComicReader();
+        updateResumeComicSpotBtn();
       } else if (!isAr && activeComicPageIndex < comic.pages.length - 1) {
         activeComicPageIndex += 1;
+        saveBrowsingSpot();
         renderComicReader();
+        updateResumeComicSpotBtn();
       }
     }
   }

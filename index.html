@@ -22,7 +22,7 @@
     gtag('config', 'G-4CBW83FGDH', { anonymize_ip: true });
   </script>
 
-  <link rel="stylesheet" href="styles.css?v=20261204-s4e02" />
+  <link rel="stylesheet" href="styles.css?v=20261205-s4e03" />
 </head>
 <body>
   <!-- Subtle Paper & Ink Grain Overlay -->
@@ -152,6 +152,7 @@
 
       <div class="comics-roadmap-header">
         <span class="roadmap-label" data-i18n="comicsRoadmapLabel">خارطة إصدارات الموسم الأول القادمة</span>
+        <button type="button" class="btn-resume-spot" id="resumeComicSpotBtn" hidden></button>
       </div>
 
       <div class="comics-series-grid" id="comicsSeriesGrid" aria-live="polite">
@@ -328,22 +329,27 @@
     </div>
   </div>
 
-  <!-- Canon DB Inspector Modal -->
+  <!-- Canon DB Inspector Modal / Side-by-Side Docked Drawer -->
   <div class="canon-modal" id="canonModal" role="dialog" aria-modal="true" aria-labelledby="canonModalTitle" hidden>
     <div class="canon-backdrop" id="canonBackdrop"></div>
-    <div class="canon-dialog">
+    <div class="canon-dialog" id="canonDialog">
+      <div class="canon-resize-handle" id="canonResizeHandle" aria-hidden="true" title="Resize Drawer"></div>
       <div class="canon-modal-header">
         <div class="canon-modal-meta">
           <span class="section-kicker" id="canonModalKicker">SKETCHIC CANON DB</span>
           <h3 id="canonModalTitle">Canon Inspector</h3>
         </div>
-        <button type="button" class="modal-close" id="canonModalClose" aria-label="Close">✕</button>
+        <div class="canon-header-actions">
+          <button type="button" class="canon-tool-btn" id="canonDockToggle" aria-pressed="false" title="Toggle Side-by-Side Docked Drawer">◫</button>
+          <button type="button" class="canon-tool-btn" id="canonExpandToggle" aria-pressed="false" title="Expand / Restore">⛶</button>
+          <button type="button" class="modal-close" id="canonModalClose" aria-label="Close">✕</button>
+        </div>
       </div>
       <div class="canon-modal-body" id="canonModalBody"></div>
     </div>
   </div>
 
-  <script src="data/canon-db.js?v=20261204-s4e02"></script>
-  <script src="app.js?v=20261204-s4e02"></script>
+  <script src="data/canon-db.js?v=20261205-s4e03"></script>
+  <script src="app.js?v=20261205-s4e03"></script>
 </body>
 </html>

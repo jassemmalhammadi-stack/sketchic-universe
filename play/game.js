@@ -40,7 +40,7 @@ const GI18N = {
     powerReady: "جاهزة",
     loreTitle: "خزنة أكواد المخطوطة السرية",
     loreIntro:
-      "أدخل الرموز المخفية في المواسم الثاني والثالث والرابع (مثل DROPLET-01 وVECTOR-01 وCANVAS-08 وCLAY-00 وTERRA-01 وGLAZE-02) لفتح أسرار الصانع وتفعيل سيف «قلم الطيف الحي».",
+      "أدخل الرموز المخفية في المواسم الثاني والثالث والرابع (مثل DROPLET-01 وVECTOR-01 وCANVAS-08 وCLAY-00 وTERRA-01 وGLAZE-02 وRELIEF-03) لفتح أسرار الصانع وتفعيل سيف «قلم الطيف الحي».",
     loreSubmit: "فتح الكود",
     winTitle1: "انتصار القلم الذهبي!",
     winDesc1:
@@ -104,7 +104,7 @@ const GI18N = {
     powerReady: "READY",
     loreTitle: "Secret Blueprint Code Vault",
     loreIntro:
-      "Enter hidden Season 2, 3 & 4 episode codes (DROPLET-01..MASTERPIECE-08, DIGITAL-00..CANVAS-08, CLAY-00, TERRA-01, GLAZE-02) to unlock Maker lore and empower your hero with the Living Spectrum Blade.",
+      "Enter hidden Season 2, 3 & 4 episode codes (DROPLET-01..MASTERPIECE-08, DIGITAL-00..CANVAS-08, CLAY-00, TERRA-01, GLAZE-02, RELIEF-03) to unlock Maker lore and empower your hero with the Living Spectrum Blade.",
     loreSubmit: "Unlock Code",
     winTitle1: "Victory at The Golden Nib!",
     winDesc1:
@@ -209,6 +209,10 @@ const LORE_CODES = {
   "GLAZE-02": {
     ar: ["القصاصة السرية S4-02 — مرآة الكوبالت", "نسج «حائك الخيوط» خيط الذهب فوق حوض طلاء الكوبالت ليعبر مع «نحّاتة الطين» و«عصفور السلك» قبل أن يتجمّد الخزف في مرآته الساكنة."],
     en: ["Season 4 Vault #02 — The Cobalt Glaze", "Thread Weaver laced golden embroidery across The Cobalt Glaze Basin to guide Terra Sculptor and Armature Wren past the still ceramic mirror."],
+  },
+  "RELIEF-03": {
+    ar: ["القصاصة السرية S4-03 — أخدود الحفر الخشبي", "تعاون «رسّام الخرائط» بفانوسه و«ثعلب الحبر» مع الحليف العائد «مهندس الطبقات» لرفع كتل الجبس الطباشيري عن عروق خشب الكرز الدافئ، فتدفّق نور الحبر الذهبي عبر الأخاديد الحيّة نحو قبو القوالب الصامتة."],
+    en: ["Season 4 Vault #03 — The Woodblock Canyon", "The Cartographer and Ink Fox united with returning ally The Layer Architect to lift chalky plaster wedges from the carved cherry-wood canyon, proving structure exists to support living grain."],
   },
 };
 
@@ -413,16 +417,37 @@ ostPaper.volume = 0.32;
 const ostDigital = new Audio("../assets/audio/ost_digital_canvas.mp3");
 ostDigital.loop = true;
 ostDigital.volume = 0.32;
+const ostSculpted = new Audio("../assets/audio/ost_sculpted_horizon.mp3");
+ostSculpted.loop = true;
+ostSculpted.volume = 0.32;
+const ostCrucible = new Audio("../assets/audio/ost_kintsugi_crucible.mp3");
+ostCrucible.loop = true;
+ostCrucible.volume = 0.32;
+const OST_TRACKS = {
+  paper: ostPaper,
+  digital: ostDigital,
+  sculpted: ostSculpted,
+  crucible: ostCrucible,
+};
 const ostSting = new Audio("../assets/audio/sonic_logo_sting.mp3");
 ostSting.loop = false;
 ostSting.volume = 0.55;
+
+function pauseAllOst() {
+  Object.values(OST_TRACKS).forEach((track) => track.pause());
+}
 
 function isBossStage(stageNum = state.stage) {
   return stageNum === 2 || stageNum === 3 || stageNum === 4;
 }
 
 function getTargetBgmKey() {
-  const stageVal = typeof state !== "undefined" && state.mode === "play" ? state.stage : selectedStage;
+  const isPlaying = typeof state !== "undefined" && state.mode === "play";
+  const stageVal = isPlaying ? state.stage : selectedStage;
+  if (stageVal === 4) {
+    return isPlaying && state.bossPhase >= 2 ? "crucible" : "sculpted";
+  }
+  if (selectedHeroId === "terra_sculptor") return "sculpted";
   return isBossStage(stageVal) || selectedHeroId === "vector_sprite" ? "digital" : "paper";
 }
 
@@ -436,17 +461,15 @@ function syncBgmPlayback(fromGesture = false) {
   if (fromGesture) bgmStarted = true;
   syncBgmBtn();
   if (!bgmEnabled || !bgmStarted) {
-    ostPaper.pause();
-    ostDigital.pause();
+    pauseAllOst();
     return;
   }
   const target = getTargetBgmKey();
   if (currentBgmKey !== target) {
-    ostPaper.pause();
-    ostDigital.pause();
+    pauseAllOst();
     currentBgmKey = target;
   }
-  const activeTrack = target === "digital" ? ostDigital : ostPaper;
+  const activeTrack = OST_TRACKS[target] || ostPaper;
   if (activeTrack.paused) {
     activeTrack.play().catch(() => {});
   }
@@ -745,8 +768,7 @@ function showOverlay(mode) {
   } else if (mode === "victory") {
     playSfx("win");
     if (bgmEnabled) {
-      ostPaper.pause();
-      ostDigital.pause();
+      pauseAllOst();
       ostSting.currentTime = 0;
       ostSting.play().catch(() => {});
     }
@@ -934,6 +956,7 @@ function advanceBossCompletion(amount) {
   const newPhase = state.bossCompletion >= 75 ? 3 : state.bossCompletion >= 50 ? 2 : state.bossCompletion >= 25 ? 1 : 0;
   if (newPhase > state.bossPhase) {
     state.bossPhase = newPhase;
+    if (state.stage === 4) syncBgmPlayback(false);
     // Phase milestone drop reward
     state.drops.push({ x: 140 + Math.random() * 440, y: 220, collected: false });
     state.rings.push({ x: 765, y: 270, r: 20, maxR: 170, color: "#e8a838" });
