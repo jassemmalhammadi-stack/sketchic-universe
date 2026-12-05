@@ -40,7 +40,7 @@ const GI18N = {
     powerReady: "جاهزة",
     loreTitle: "خزنة أكواد المخطوطة السرية",
     loreIntro:
-      "أدخل الرموز المخفية في المواسم الثاني والثالث والرابع (مثل DROPLET-01 وVECTOR-01 وCANVAS-08 وCLAY-00 وTERRA-01 وGLAZE-02 وRELIEF-03) لفتح أسرار الصانع وتفعيل سيف «قلم الطيف الحي».",
+      "أدخل الرموز المخفية في المواسم الثاني والثالث والرابع (مثل DROPLET-01 وVECTOR-01 وCANVAS-08 وCLAY-00 وTERRA-01 وGLAZE-02 وRELIEF-03 وMOLD-04) لفتح أسرار الصانع وتفعيل سيف «قلم الطيف الحي».",
     loreSubmit: "فتح الكود",
     winTitle1: "انتصار القلم الذهبي!",
     winDesc1:
@@ -104,7 +104,7 @@ const GI18N = {
     powerReady: "READY",
     loreTitle: "Secret Blueprint Code Vault",
     loreIntro:
-      "Enter hidden Season 2, 3 & 4 episode codes (DROPLET-01..MASTERPIECE-08, DIGITAL-00..CANVAS-08, CLAY-00, TERRA-01, GLAZE-02, RELIEF-03) to unlock Maker lore and empower your hero with the Living Spectrum Blade.",
+      "Enter hidden Season 2, 3 & 4 episode codes (DROPLET-01..MASTERPIECE-08, DIGITAL-00..CANVAS-08, CLAY-00, TERRA-01, GLAZE-02, RELIEF-03, MOLD-04) to unlock Maker lore and empower your hero with the Living Spectrum Blade.",
     loreSubmit: "Unlock Code",
     winTitle1: "Victory at The Golden Nib!",
     winDesc1:
@@ -213,6 +213,10 @@ const LORE_CODES = {
   "RELIEF-03": {
     ar: ["القصاصة السرية S4-03 — أخدود الحفر الخشبي", "تعاون «رسّام الخرائط» بفانوسه و«ثعلب الحبر» مع الحليف العائد «مهندس الطبقات» لرفع كتل الجبس الطباشيري عن عروق خشب الكرز الدافئ، فتدفّق نور الحبر الذهبي عبر الأخاديد الحيّة نحو قبو القوالب الصامتة."],
     en: ["Season 4 Vault #03 — The Woodblock Canyon", "The Cartographer and Ink Fox united with returning ally The Layer Architect to lift chalky plaster wedges from the carved cherry-wood canyon, proving structure exists to support living grain."],
+  },
+  "MOLD-04": {
+    ar: ["القصاصة السرية S4-04 — قبو القوالب الصامتة", "دخلت «المستكشفة» و«حارسة الأوريغامي» قبو القوالب الصامتة لمواجهة «سادن الخزف» وإنقاذ الطين الحيّ على جسر أوريغامي ذهبي، فكشف ضوء الدفتر عرق كينتسوغي ذهبياً خفياً في معصم السادن نفسه."],
+    en: ["Season 4 Vault #04 — Vault of Silent Molds", "The Explorer and Origami Warden entered the Vault of Silent Molds to guide living terracotta clay across a golden origami bridge, revealing a hidden kintsugi-gold seam on The Porcelain Castellan's own wrist."],
   },
 };
 

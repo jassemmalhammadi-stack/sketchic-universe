@@ -1,7 +1,7 @@
 {
   "meta": {
     "id": "sketchic-universe",
-    "dbVersion": "2.4.0",
+    "dbVersion": "2.5.0",
     "nameAr": "عالم سكتشيك",
     "nameEn": "Sketchic Universe",
     "websiteUrl": "https://Sketchic.net",
@@ -11,7 +11,7 @@
     "youtubeUrl": "https://www.youtube.com/channel/UCztH7trk7F9wglxWYWsZXNg",
     "showConvergence": true,
     "showSeason2": true,
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-06",
     "showSeason3": true,
     "showSeason4": true
   },
@@ -12408,6 +12408,505 @@
           "attachments": []
         }
       ]
+    },
+    {
+      "id": "world-s4-e04",
+      "worldNum": 29,
+      "slug": "vault-of-silent-molds",
+      "folderName": "13_Season_4_The_Sculpted_Horizon/S4E04_Vault_of_Silent_Molds",
+      "season": 4,
+      "episode": 4,
+      "isPublic": true,
+      "isFinale": false,
+      "titleAr": "قبو القوالب الصامتة",
+      "titleEn": "Vault of Silent Molds",
+      "genreAr": "مغامرة خزف وأوريغامي وكينتسوغي",
+      "genreEn": "Live-Action Origami, Porcelain & Kintsugi Adventure",
+      "tagStyle": "tag-finale",
+      "mediumTag": "Live-Action × Origami Washi × Bisque Porcelain",
+      "visualStyleAr": "تصادم ملموس بين المستكشفة الواقعية بدفترها الشفاف المتوهّج، وحارسة الأوريغامي المطوية من ورق الواشي الكريمي بحدود الذهب، وسادن الخزف بقناعه الخزفي الأبيض المغلق بالكامل داخل قبو القوالب الصامتة.",
+      "visualStyleEn": "Tactile collision between photorealistic live-action Explorer with her glowing vellum sketchbook, tiny folded Japanese washi samurai Origami Warden, and monumental sealed-mask Porcelain Castellan inside the shadowy Plaster Mold Vault.",
+      "loglineAr": "تنزلق أنصاف قوالب الجبس الطباشيري بصمت لحبس نواة الطين الحيّ، فتدخل «المستكشفة» و«حارسة الأوريغامي» إلى قبو القوالب الصامتة لمواجهة «سادن الخزف» بقناعه المغلق، وتُثبتا دون عنف أن كل رسم ينمو بالتغيير والإصلاح وتكشفا عرق كينتسوغي ذهبياً خفياً في معصم السادن نفسه.",
+      "loglineEn": "When chalky plaster half-shells glide silently to trap warm living terracotta clay, live-action Explorer and folded-washi samurai Origami Warden enter the Vault of Silent Molds to face The Porcelain Castellan—proving without violence that every sketch grows through change and repair, and revealing a hidden kintsugi-gold seam on his own wrist.",
+      "durationSec": 127,
+      "durationBadge": "2:07 • 1080p S4",
+      "flowProjectId": "392cbfc6-ac33-4365-848d-0290f2d3e1f4",
+      "flowProjectUrl": "https://flow.google.com/project/392cbfc6-ac33-4365-848d-0290f2d3e1f4",
+      "flowSceneUrl": "https://flow.google.com/project/392cbfc6-ac33-4365-848d-0290f2d3e1f4",
+      "assembledSceneName": "S4E04 — Vault of Silent Molds",
+      "flowModel": "Omni 1.2 Flash • 1080p",
+      "archiveBiblePath": "13_Season_4_The_Sculpted_Horizon/S4E04_Vault_of_Silent_Molds/01_World_Bible.md",
+      "archiveCharsPath": "13_Season_4_The_Sculpted_Horizon/S4E04_Vault_of_Silent_Molds/02_Characters_and_Ingredients.md",
+      "archiveStoryboardPath": "13_Season_4_The_Sculpted_Horizon/S4E04_Vault_of_Silent_Molds/03_Storyboard_and_Flow_Prompts.md",
+      "archiveFullVideoPath": "13_Season_4_The_Sculpted_Horizon/S4E04_Vault_of_Silent_Molds/final/S4E04_Vault_of_Silent_Molds_Full_Film.mp4",
+      "archiveShortsVideoPath": "13_Season_4_The_Sculpted_Horizon/S4E04_Vault_of_Silent_Molds/final/S4E04_Vault_of_Silent_Molds_Shorts_9x16.mp4",
+      "webFullVideoPath": "assets/videos/S4E04_Vault_of_Silent_Molds_Full_Film.mp4",
+      "webShortsVideoPath": "assets/videos/S4E04_Vault_of_Silent_Molds_Shorts_9x16.mp4",
+      "webPosterPath": "assets/images/posters/vault-of-silent-molds.jpg",
+      "webFullSubArPath": "assets/subtitles/S4E04_Vault_of_Silent_Molds_Full_Film.ar.vtt",
+      "webFullSubEnPath": "assets/subtitles/S4E04_Vault_of_Silent_Molds_Full_Film.en.vtt",
+      "webShortsSubArPath": "assets/subtitles/S4E04_Vault_of_Silent_Molds_Shorts_9x16.ar.vtt",
+      "webShortsSubEnPath": "assets/subtitles/S4E04_Vault_of_Silent_Molds_Shorts_9x16.en.vtt",
+      "youtubeFullUrl": "https://youtu.be/-bY5lcmNBL8",
+      "youtubeShortsUrl": "https://youtube.com/shorts/mDbBtH8UvX0",
+      "palettes": [
+        {
+          "sortOrder": 1,
+          "hexCode": "#ECE8E1",
+          "labelEn": "Chalky Bisque Plaster",
+          "labelAr": "جبس البيسك الطباشيري",
+          "showOnCard": true
+        },
+        {
+          "sortOrder": 2,
+          "hexCode": "#1CB5A8",
+          "labelEn": "Teal Vellum Glow",
+          "labelAr": "وهج الدفتر الفيروزي",
+          "showOnCard": true
+        },
+        {
+          "sortOrder": 3,
+          "hexCode": "#E8A838",
+          "labelEn": "Kintsugi Gold Seam",
+          "labelAr": "عرق الكينتسوغي الذهبي",
+          "showOnCard": true
+        },
+        {
+          "sortOrder": 4,
+          "hexCode": "#C95B3C",
+          "labelEn": "Living Terracotta Core",
+          "labelAr": "نواة الطين الحيّ",
+          "showOnCard": true
+        }
+      ],
+      "visualRules": [
+        {
+          "ruleNum": 1,
+          "titleAr": "قفل الأقنعة الجامدة المغلقة لسادن الخزف وحارسة الأوريغامي",
+          "titleEn": "Sealed Motionless Mask Lock on Porcelain Castellan & Origami Warden",
+          "descriptionAr": "يحافظ كلٌّ من سادن الخزف بقناعه البيسكي الأبيض المغلق بالكامل وحارسة الأوريغامي بقناعها الورقي متعدد الأوجه على ثباتٍ تامّ بلا فتحات عين أو فم أو حركة شفاه أثناء الحوار.",
+          "descriptionEn": "Both Porcelain Castellan (full-head sealed white bisque-porcelain mask) and Origami Warden (multi-faceted folded white paper mask) stay strictly eyeless, mouthless, and motionless while speaking."
+        },
+        {
+          "ruleNum": 2,
+          "titleAr": "فلسفة الكينتسوغي غير العنيفة وتباين ضوء الدفتر الدافئ",
+          "titleEn": "Non-Violent Kintsugi Philosophy & Warm Vellum vs Cool Plaster Contrast",
+          "descriptionAr": "تصدّ حارسة الأوريغامي القوالب الجبسية بالمرونة والتوازن دون تحطيم أو عنف، بينما يكشف شعاع دفتر المستكشفة عرق الكينتسوغي الذهبي الخفيّ في معصم سادن الخزف.",
+          "descriptionEn": "Origami Warden wedges and balances closing molds without shattering or violence while The Explorer’s warm translucent vellum beam reveals the hidden kintsugi-gold seam on Castellan’s wrist."
+        }
+      ],
+      "scenes": [
+        {
+          "id": "s4e04-s1",
+          "sceneNum": 1,
+          "titleAr": "خطاف الافتتاح — القوالب الجبسية المطبقة بصمت",
+          "titleEn": "Hook — Plaster Molds Glide Over Living Clay",
+          "goalAr": "افتتاحية الحلقة (Hook 0:00-0:05) — انغلاق قوالب الجبس الصامتة فوق الطين",
+          "flowPrompt": "Dramatic fast-to-steady macro push-in down the shadowed symmetrical shelves of the shadowy plaster mold vault, illuminated by cool chalky plaster-white rim glow clashing gently with warm golden-hour sunlight slanting strictly from the left studio window, extreme macro studio detail, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Two chalky plaster-white half-shell molds glide silently across a dusty bisque table. A small unbaked terracotta lump rests in the center as cold white plaster dust settles softly around it. A warm golden-amber reflection flickers suddenly at the far shadowy vault threshold. Audio Lock: Strictly NO spoken dialogue, NO human voices, NO gibberish speech — dry plaster shell rasp, soft falling chalk dust, hollow bisque shelf echo foley effects ONLY, strictly NO background music.",
+          "voiceId": null,
+          "attachments": [
+            {
+              "type": "ingredient",
+              "refId": "ing-plaster-mold-vault",
+              "flowTab": "Images"
+            }
+          ]
+        },
+        {
+          "id": "s4e04-s2",
+          "sceneNum": 2,
+          "titleAr": "صدى الفنان — ما وراء الشكل الجامد",
+          "titleEn": "Maker's Echo — Beyond One Frozen Shape",
+          "goalAr": "قطع مونتاجي — صوت صدى الفنّان خارج الكادر داخل قبو القوالب",
+          "flowPrompt": "Smooth slow dolly forward macro shot between tall bisque pedestals inside the shadowy plaster mold vault, illuminated by warm golden-amber translucent vellum sketchbook glow contrasting against cool matte bisque-porcelain shadows, extreme macro studio detail, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Tall racks of identical white bisque castings stand frozen in cool pale dust. A narrow golden-amber beam threads gently between the still pedestals toward the center dais. Soft teal-turquoise ripples shimmer faintly across the dusty floor seam. Off-screen warm memory narration speaks calmly: \"A mold remembers only one shape—never the living hand that dared to change it.\" Voice Lock [The Maker's Echo -> Charon]: Consistent deep, warm nostalgic lower male voiceover (Charon), steady and reflective like an antique studio tape recording. (strictly off-screen disembodied antique studio tape voiceover with NO visible on-screen speaker figure); strictly off-screen disembodied voiceover with NO visible on-screen speaker figure. antique studio tape crackle, hollow ceramic room resonance, faint studio draft & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-charon",
+          "attachments": [
+            {
+              "type": "ingredient",
+              "refId": "ing-plaster-mold-vault",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-charon",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s4e04-s3",
+          "sceneNum": 3,
+          "titleAr": "المستكشفة وحارسة الأوريغامي عند عتبة القبو (Save Bridge)",
+          "titleEn": "The Explorer & Origami Warden at the Vault Threshold",
+          "goalAr": "قطع مونتاجي — تمهيد جسر الإطار الأخير (Save frame bridge to S04)",
+          "flowPrompt": "Steady medium macro two-shot at the shadowy arched threshold of the shadowy plaster mold vault, illuminated by warm golden-amber translucent vellum sketchbook glow contrasting against cool matte bisque-porcelain shadows, ending on a clean stable pose bridging smoothly to the next shot, photorealistic human and tiny folded paper samurai macro scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned on the LEFT side facing right, 100% photorealistic live-action young female The Explorer (strictly NO 3D cartoon style; messy dark-brown updo hair with loose windblown strands, brass aviator goggles resting on her forehead, weathered khaki-olive canvas field coat, chunky knitted dark olive-charcoal neck scarf, diagonal brown leather satchel strap, worn fingerless leather gloves, carrying a warm golden-amber glowing translucent teal-turquoise watercolor vellum sketchbook); strictly two hands, natural anatomy: right hand holds open her warm golden-amber glowing translucent teal-turquoise watercolor vellum sketchbook steadily while left hand steadies her diagonal brown leather satchel strap near her shoulder. Positioned on the RIGHT side facing left, silent tiny finger-sized 2D-3D hybrid samurai Origami Warden folded from textured cream-ivory crane-patterned Japanese washi paper with gleaming metallic gold-leaf creases (folded origami kabuto helmet with sharp V-shaped golden horn crest, strictly rigid faceless eyeless mouthless multi-faceted white folded paper mask with zero eyeholes and zero mouth opening, layered gold-trimmed shoulder armor and pleated hakama skirt, diamond-pleated origami shield gauntlet, and golden folded paper spear); strictly two hands, natural anatomy: right hand holds her golden folded paper spear angled defensively forward while left hand raises her diamond-pleated origami shield gauntlet across her chest. The Explorer stands poised holding her glowing translucent vellum sketchbook beside Origami Warden. Warm teal-turquoise watercolor light illuminates rows of white plaster half-shells hiding raw clay. Both allies brace calmly forward ready to slip into the silent aisle. The Explorer speaks clearly: \"Hold steady, Warden—the sketchbook's warm light shows live clay trapped inside those shelves.\" Voice Lock [The Explorer -> Autonoe]: Consistent bright, curious middle-pitch female voice (Autonoe), warm and adventurous. (natural photorealistic lip-sync with expressive subtle facial emotion); only The Explorer speaks while Origami Warden remains silent. vellum paper crinkle, crisp washi origami fold snap, quiet footstep & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-autonoe",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-explorer",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-origami-warden",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-plaster-mold-vault",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-autonoe",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s4e04-s4",
+          "sceneNum": 4,
+          "titleAr": "التقدّم بين الأرفف الصامتة (Last-Frame Bridge)",
+          "titleEn": "Advancing Between the Silent Bisque Shelves",
+          "goalAr": "Last-Frame Bridge من المشهد 3",
+          "flowPrompt": "Smooth lateral macro tracking shot moving cautiously between tall mold racks inside the shadowy plaster mold vault, continuing seamlessly from the final frame of S03, illuminated by warm golden-amber translucent vellum sketchbook glow contrasting against cool matte bisque-porcelain shadows, photorealistic human and tiny folded paper samurai macro scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned on the LEFT side facing right, 100% photorealistic live-action young female The Explorer (strictly NO 3D cartoon style; messy dark-brown updo hair with loose windblown strands, brass aviator goggles resting on her forehead, weathered khaki-olive canvas field coat, chunky knitted dark olive-charcoal neck scarf, diagonal brown leather satchel strap, worn fingerless leather gloves, carrying a warm golden-amber glowing translucent teal-turquoise watercolor vellum sketchbook); strictly two hands, natural anatomy: right hand tilts her glowing translucent vellum sketchbook forward like a beacon while left hand brushes drifting chalk dust gently from her weathered khaki-olive sleeve. Positioned on the RIGHT side facing left, tiny finger-sized 2D-3D hybrid samurai Origami Warden folded from textured cream-ivory crane-patterned Japanese washi paper with gleaming metallic gold-leaf creases (folded origami kabuto helmet with sharp V-shaped golden horn crest, strictly rigid faceless eyeless mouthless multi-faceted white folded paper mask with zero eyeholes and zero mouth opening, layered gold-trimmed shoulder armor and pleated hakama skirt, diamond-pleated origami shield gauntlet, and golden folded paper spear); strictly two hands, natural anatomy: right hand balances her golden folded paper spear neatly beside her waist while left hand keeps her diamond-pleated origami shield gauntlet raised in readiness. Continuing seamlessly from their poised stance at the vault entrance. The Explorer sweeps glowing vellum light across stacked molds while Origami Warden glides neatly along the shelf ledge. Both halt abruptly as a towering white-and-gold shadow rises atop the center dais. Audio Lock: Strictly NO spoken dialogue, NO human voices, NO gibberish speech — soft canvas coat rustle, crisp folded paper step, hollow porcelain echo foley effects ONLY, strictly NO background music.",
+          "voiceId": null,
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-explorer",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-origami-warden",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-plaster-mold-vault",
+              "flowTab": "Images"
+            }
+          ]
+        },
+        {
+          "id": "s4e04-s5",
+          "sceneNum": 5,
+          "titleAr": "وعد حارسة الأوريغامي بالثبات المرن",
+          "titleEn": "Origami Warden Vows Never to Freeze Her Lines",
+          "goalAr": "قطع مونتاجي — موقف حارسة الأوريغامي بقناعها الجامد",
+          "flowPrompt": "Steady low-angle macro push-in perched cleanly atop a plaster shelf rim inside the shadowy plaster mold vault, illuminated by cool chalky plaster-white rim glow clashing gently with warm golden-hour sunlight slanting strictly from the left studio window, tiny finger-sized folded paper samurai macro scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned at CENTER facing camera, tiny finger-sized 2D-3D hybrid samurai Origami Warden folded from textured cream-ivory crane-patterned Japanese washi paper with gleaming metallic gold-leaf creases (folded origami kabuto helmet with sharp V-shaped golden horn crest, strictly rigid faceless eyeless mouthless multi-faceted white folded paper mask with zero eyeholes and zero mouth opening, layered gold-trimmed shoulder armor and pleated hakama skirt, diamond-pleated origami shield gauntlet, and golden folded paper spear); strictly two hands, natural anatomy: right hand plants her golden folded paper spear firmly upright on the ledge while left hand locks her diamond-pleated origami shield gauntlet neatly beside her shoulder. Origami Warden stands poised with gleaming gold-leaf creases catching cold vault reflections. Her strictly rigid faceless eyeless mouthless white folded paper mask remains completely motionless as she speaks. She plants her golden folded paper spear firmly beside a trembling plaster lid. Origami Warden speaks clearly: \"Every folded crease chooses its own path. No plaster shell will freeze our lines.\" Voice Lock [Origami Warden -> Kore]: Consistent firm, noble disciplined middle-pitch female voice (Kore), poised and precise. (resonating cleanly behind her strictly rigid faceless eyeless mouthless folded paper mask with zero mouth opening and zero mask warping); ONLY Origami Warden speaks in this shot. sharp Japanese washi paper snap, gold-leaf crease shimmer, quiet plaster echo & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-kore",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-origami-warden",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-plaster-mold-vault",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-kore",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s4e04-s6",
+          "sceneNum": 6,
+          "titleAr": "مرسوم سادن الخزف فوق المنصة البيضاء",
+          "titleEn": "The Porcelain Castellan's Decree of Unbroken Form",
+          "goalAr": "قطع مونتاجي — إعلان سادن الخزف بقناعه المغلق بالكامل",
+          "flowPrompt": "Imposing low-angle slow macro push-in atop the central bisque pedestal inside the shadowy plaster mold vault, illuminated by cool chalky plaster-white rim glow clashing gently with warm golden-hour sunlight slanting strictly from the left studio window, tall monumental ceramic construct scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned at CENTER facing camera, tall monumental ceramic sculpture construct Porcelain Castellan crafted from interlocking smooth matte white bisque-porcelain armor plates veined with thin gleaming kintsugi-gold mineral seams and rotating antique brass caliper rings orbiting behind his shoulders, wearing a strictly rigid faceless eyeless mouthless full-head sealed smooth white bisque-porcelain mask completely enclosing eyes, nose, lips, and chin (ZERO exposed human skin, eyes, nose, lips, or chin; strictly NOT an open-face half-mask) crossed delicately by one thin gleaming kintsugi-gold seam with strictly zero mouth movement, draped in a heavy sculpted fluted chalky plaster-white ceramic mantle, wielding a tall ornate brass-and-porcelain Kiln Caliper Staff; strictly two hands, natural anatomy: right hand holds his tall ornate brass-and-porcelain Kiln Caliper Staff poised vertically while left hand suspends a symmetrical chalky plaster-white mold ring at shoulder height. The Porcelain Castellan towers monumentally beneath rotating antique brass caliper rings behind his shoulders. His full-head sealed smooth white bisque-porcelain mask remains utterly motionless as chalk mist swirls around his fluted mantle. He extends a symmetrical white plaster mold ring steadily outward over the dais. The Porcelain Castellan speaks clearly: \"Movement invites cracks. Within symmetrical plaster, every form endures untouched by time.\" Voice Lock [The Porcelain Castellan -> Algieba]: Consistent smooth, composed baritone male voice (Algieba), authoritative and timeless behind his motionless sealed bisque-porcelain mask. (smooth authoritative resonance behind his motionless full-head sealed matte white bisque-porcelain mask with strictly zero mouth movement); ONLY The Porcelain Castellan speaks in this shot. deep hollow bisque footstep, antique brass caliper click, cool plaster mist whisper & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-algieba",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-porcelain-castellan",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-plaster-mold-vault",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-algieba",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s4e04-s7",
+          "sceneNum": 7,
+          "titleAr": "مواجهة المستكشفة وسادن الخزف (Save Bridge)",
+          "titleEn": "Confrontation Across the Central Bisque Dais",
+          "goalAr": "قطع مونتاجي — تمهيد جسر الإطار الأخير (Save frame bridge to S08)",
+          "flowPrompt": "Steady medium macro confrontation two-shot across the central bisque dais of the shadowy plaster mold vault, illuminated by warm golden-amber translucent vellum sketchbook glow contrasting against cool matte bisque-porcelain shadows, ending on a clean stable pose bridging smoothly to the next shot, photorealistic human and tall monumental ceramic construct scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned on the LEFT side facing right, 100% photorealistic live-action young female The Explorer (strictly NO 3D cartoon style; messy dark-brown updo hair with loose windblown strands, brass aviator goggles resting on her forehead, weathered khaki-olive canvas field coat, chunky knitted dark olive-charcoal neck scarf, diagonal brown leather satchel strap, worn fingerless leather gloves, carrying a warm golden-amber glowing translucent teal-turquoise watercolor vellum sketchbook); strictly two hands, natural anatomy: right hand lifts her glowing translucent teal-turquoise watercolor vellum sketchbook toward the dais while left hand extends her worn fingerless leather-gloved hand defensively. Positioned on the RIGHT side facing left, silent tall monumental ceramic sculpture construct Porcelain Castellan crafted from interlocking smooth matte white bisque-porcelain armor plates veined with thin gleaming kintsugi-gold mineral seams and rotating antique brass caliper rings orbiting behind his shoulders, wearing a strictly rigid faceless eyeless mouthless full-head sealed smooth white bisque-porcelain mask completely enclosing eyes, nose, lips, and chin (ZERO exposed human skin, eyes, nose, lips, or chin; strictly NOT an open-face half-mask) crossed delicately by one thin gleaming kintsugi-gold seam with strictly zero mouth movement, draped in a heavy sculpted fluted chalky plaster-white ceramic mantle, wielding a tall ornate brass-and-porcelain Kiln Caliper Staff; strictly two hands, natural anatomy: right hand holds his tall ornate brass-and-porcelain Kiln Caliper Staff angled forward while left hand guides a floating chalky plaster-white mold ring toward the pedestal. The Explorer faces The Porcelain Castellan across the dusty dais, holding her glowing vellum sketchbook open. Castellan sweeps his Kiln Caliper Staff steadily while Explorer steps firmly inside the warm amber glow. Golden-teal light spills across the Castellan's white gauntlet without harm. The Explorer speaks clearly: \"Unbroken does not mean alive! Every sketch grows through change and repair!\" Voice Lock [The Explorer -> Autonoe]: Consistent bright, curious middle-pitch female voice (Autonoe), warm and adventurous. (natural photorealistic lip-sync with expressive subtle facial emotion); only The Explorer speaks while The Porcelain Castellan remains silent. vibrant vellum page flutter, heavy porcelain staff resonance, dry dust stir & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-autonoe",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-explorer",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-porcelain-castellan",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-plaster-mold-vault",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-autonoe",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s4e04-s8",
+          "sceneNum": 8,
+          "titleAr": "بريق عروق الكينتسوغي تحت الضوء الدافئ (Last-Frame Bridge)",
+          "titleEn": "Warm Sketchbook Light Reveals Hidden Kintsugi Gold",
+          "goalAr": "Last-Frame Bridge من المشهد 7",
+          "flowPrompt": "Smooth close macro push-in along the sunlit rim of the central dais inside the shadowy plaster mold vault, continuing seamlessly from the final frame of S07, illuminated by warm golden-amber translucent vellum sketchbook glow contrasting against cool matte bisque-porcelain shadows, photorealistic human and tall monumental ceramic construct scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned on the LEFT side facing right, 100% photorealistic live-action young female The Explorer (strictly NO 3D cartoon style; messy dark-brown updo hair with loose windblown strands, brass aviator goggles resting on her forehead, weathered khaki-olive canvas field coat, chunky knitted dark olive-charcoal neck scarf, diagonal brown leather satchel strap, worn fingerless leather gloves, carrying a warm golden-amber glowing translucent teal-turquoise watercolor vellum sketchbook); strictly two hands, natural anatomy: right hand angles her glowing vellum sketchbook upward toward the Castellan's armor while left hand steadies the bottom leather spine of her sketchbook carefully. Positioned on the RIGHT side facing left, tall monumental ceramic sculpture construct Porcelain Castellan crafted from interlocking smooth matte white bisque-porcelain armor plates veined with thin gleaming kintsugi-gold mineral seams and rotating antique brass caliper rings orbiting behind his shoulders, wearing a strictly rigid faceless eyeless mouthless full-head sealed smooth white bisque-porcelain mask completely enclosing eyes, nose, lips, and chin (ZERO exposed human skin, eyes, nose, lips, or chin; strictly NOT an open-face half-mask) crossed delicately by one thin gleaming kintsugi-gold seam with strictly zero mouth movement, draped in a heavy sculpted fluted chalky plaster-white ceramic mantle, wielding a tall ornate brass-and-porcelain Kiln Caliper Staff; strictly two hands, natural anatomy: right hand draws his ornate brass-and-porcelain Kiln Caliper Staff slightly back while left hand rotates his wrist calmly as a thin kintsugi-gold seam glints softly. Continuing seamlessly from the warm vellum light sweeping over the dais. Warm amber-teal illumination kisses the Castellan's porcelain forearm, making his thin gleaming kintsugi-gold seam pulse softly. The Explorer notes the subtle golden shimmer behind his rigid motionless bisque mask. Audio Lock: Strictly NO spoken dialogue, NO human voices, NO gibberish speech — gentle golden ceramic chime, soft vellum shimmer, slow brass caliper turn foley effects ONLY, strictly NO background music.",
+          "voiceId": null,
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-explorer",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-porcelain-castellan",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-plaster-mold-vault",
+              "flowTab": "Images"
+            }
+          ]
+        },
+        {
+          "id": "s4e04-s9",
+          "sceneNum": 9,
+          "titleAr": "درع الأوريغامي يصدّ انغلاق القوالب",
+          "titleEn": "Origami Shield Deflects the Closing Plaster Molds",
+          "goalAr": "قطع مونتاجي — مواجهة تكتيكية بدون عنف",
+          "flowPrompt": "Dynamic lateral macro confrontation shot across a side workbench inside the shadowy plaster mold vault, illuminated by cool chalky plaster-white rim glow clashing gently with warm golden-hour sunlight slanting strictly from the left studio window, tiny folded paper samurai and tall monumental ceramic construct scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned on the LEFT side facing right, tiny finger-sized 2D-3D hybrid samurai Origami Warden folded from textured cream-ivory crane-patterned Japanese washi paper with gleaming metallic gold-leaf creases (folded origami kabuto helmet with sharp V-shaped golden horn crest, strictly rigid faceless eyeless mouthless multi-faceted white folded paper mask with zero eyeholes and zero mouth opening, layered gold-trimmed shoulder armor and pleated hakama skirt, diamond-pleated origami shield gauntlet, and golden folded paper spear); strictly two hands, natural anatomy: right hand braces her golden folded paper spear firmly behind her stance while left hand blocks the gliding plaster half-shell cleanly with her diamond-pleated origami shield gauntlet. Positioned on the RIGHT side facing left, tall monumental ceramic sculpture construct Porcelain Castellan crafted from interlocking smooth matte white bisque-porcelain armor plates veined with thin gleaming kintsugi-gold mineral seams and rotating antique brass caliper rings orbiting behind his shoulders, wearing a strictly rigid faceless eyeless mouthless full-head sealed smooth white bisque-porcelain mask completely enclosing eyes, nose, lips, and chin (ZERO exposed human skin, eyes, nose, lips, or chin; strictly NOT an open-face half-mask) crossed delicately by one thin gleaming kintsugi-gold seam with strictly zero mouth movement, draped in a heavy sculpted fluted chalky plaster-white ceramic mantle, wielding a tall ornate brass-and-porcelain Kiln Caliper Staff; strictly two hands, natural anatomy: right hand sweeps his ornate brass-and-porcelain Kiln Caliper Staff in a measured arc while left hand signals two symmetrical chalky plaster shells forward across the stone. Two plaster half-shells glide smoothly toward an unbaked clay figurine resting on the workbench. Origami Warden darts between them, catching the plaster rim cleanly on her diamond-pleated shield gauntlet without harm. Sparks of warm gold-leaf light scatter softly across the chalky workbench. Audio Lock: Strictly NO spoken dialogue, NO human voices, NO gibberish speech — crisp paper-on-plaster deflect, ringing brass caliper hum, soft clay thud foley effects ONLY, strictly NO background music.",
+          "voiceId": null,
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-origami-warden",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-porcelain-castellan",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-plaster-mold-vault",
+              "flowTab": "Images"
+            }
+          ]
+        },
+        {
+          "id": "s4e04-s10",
+          "sceneNum": 10,
+          "titleAr": "إسفين الرمح الورقي يفتح القالب المغلق",
+          "titleEn": "Washi Spear Wedges Open the Sealed Mold",
+          "goalAr": "قطع مونتاجي — تثبيت القالب ومنع إغلاقه",
+          "flowPrompt": "Steady close macro two-shot beside a half-open mold shell inside the shadowy plaster mold vault, illuminated by cool chalky plaster-white rim glow clashing gently with warm golden-hour sunlight slanting strictly from the left studio window, tiny folded paper samurai and tall monumental ceramic construct scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned on the LEFT side facing right, tiny finger-sized 2D-3D hybrid samurai Origami Warden folded from textured cream-ivory crane-patterned Japanese washi paper with gleaming metallic gold-leaf creases (folded origami kabuto helmet with sharp V-shaped golden horn crest, strictly rigid faceless eyeless mouthless multi-faceted white folded paper mask with zero eyeholes and zero mouth opening, layered gold-trimmed shoulder armor and pleated hakama skirt, diamond-pleated origami shield gauntlet, and golden folded paper spear); strictly two hands, natural anatomy: right hand wedges her golden folded paper spear steadily between the plaster halves while left hand grips the edge of her diamond-pleated origami shield gauntlet for balance. Positioned on the RIGHT side facing left, silent tall monumental ceramic sculpture construct Porcelain Castellan crafted from interlocking smooth matte white bisque-porcelain armor plates veined with thin gleaming kintsugi-gold mineral seams and rotating antique brass caliper rings orbiting behind his shoulders, wearing a strictly rigid faceless eyeless mouthless full-head sealed smooth white bisque-porcelain mask completely enclosing eyes, nose, lips, and chin (ZERO exposed human skin, eyes, nose, lips, or chin; strictly NOT an open-face half-mask) crossed delicately by one thin gleaming kintsugi-gold seam with strictly zero mouth movement, draped in a heavy sculpted fluted chalky plaster-white ceramic mantle, wielding a tall ornate brass-and-porcelain Kiln Caliper Staff; strictly two hands, natural anatomy: right hand rests his ornate brass-and-porcelain Kiln Caliper Staff vertically on the floor while left hand lowers his open bisque-porcelain palm slightly in measured pause. Origami Warden wedges her golden folded paper spear cleanly between two heavy plaster rims. Warm amber light spills out through the parted crack while Castellan's sealed bisque mask watches steadily. The plaster mold stalls gently open without cracking or harm. Origami Warden speaks clearly: \"Even paper endures through tension and balance—yield the clay its breath!\" Voice Lock [Origami Warden -> Kore]: Consistent firm, noble disciplined middle-pitch female voice (Kore), poised and precise. (resonating cleanly behind her strictly rigid faceless eyeless mouthless folded paper mask with zero mouth opening and zero mask warping); only Origami Warden speaks while The Porcelain Castellan remains silent. taut folded paper creak, sliding dry plaster halt, soft gold chime & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-kore",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-origami-warden",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-porcelain-castellan",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-plaster-mold-vault",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-kore",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s4e04-s11",
+          "sceneNum": 11,
+          "titleAr": "إنقاذ نواة الطين الدافئة بضوء الدفتر (Save Bridge)",
+          "titleEn": "Rescuing the Warm Terracotta Core",
+          "goalAr": "قطع مونتاجي — تمهيد جسر الإطار الأخير (Save frame bridge to S12)",
+          "flowPrompt": "Warm close macro two-shot beside the opened mold cradle inside the shadowy plaster mold vault, illuminated by warm golden-amber translucent vellum sketchbook glow contrasting against cool matte bisque-porcelain shadows, ending on a clean stable pose bridging smoothly to the next shot, photorealistic human and tiny folded paper samurai macro scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned on the LEFT side facing right, 100% photorealistic live-action young female The Explorer (strictly NO 3D cartoon style; messy dark-brown updo hair with loose windblown strands, brass aviator goggles resting on her forehead, weathered khaki-olive canvas field coat, chunky knitted dark olive-charcoal neck scarf, diagonal brown leather satchel strap, worn fingerless leather gloves, carrying a warm golden-amber glowing translucent teal-turquoise watercolor vellum sketchbook); strictly two hands, natural anatomy: right hand holds her glowing teal-turquoise watercolor vellum sketchbook open beside the mold while left hand lifts a small warm terracotta clay core gently with her fingerless leather-gloved hand. Positioned on the RIGHT side facing left, silent tiny finger-sized 2D-3D hybrid samurai Origami Warden folded from textured cream-ivory crane-patterned Japanese washi paper with gleaming metallic gold-leaf creases (folded origami kabuto helmet with sharp V-shaped golden horn crest, strictly rigid faceless eyeless mouthless multi-faceted white folded paper mask with zero eyeholes and zero mouth opening, layered gold-trimmed shoulder armor and pleated hakama skirt, diamond-pleated origami shield gauntlet, and golden folded paper spear); strictly two hands, natural anatomy: right hand keeps her golden folded paper spear poised cleanly upward while left hand holds her diamond-pleated origami shield gauntlet steady toward the aisle. The Explorer kneels beside the parted mold shell while Origami Warden stands watchful beside the rim. Warm teal-amber light from the open vellum sketchbook wakes a soft terracotta glow inside the rescued clay core. Both allies prepare to carry the warm clay spark back toward the sunlit exit. The Explorer speaks clearly: \"Got it! The sketchbook beam opened the seal—let's guide this warm spark out!\" Voice Lock [The Explorer -> Autonoe]: Consistent bright, curious middle-pitch female voice (Autonoe), warm and adventurous. (natural photorealistic lip-sync with expressive subtle facial emotion); only The Explorer speaks while Origami Warden remains silent. warm damp clay pat, glowing vellum page hum, brisk washi cloak rustle & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-autonoe",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-explorer",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-origami-warden",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-plaster-mold-vault",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-autonoe",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s4e04-s12",
+          "sceneNum": 12,
+          "titleAr": "العبور فوق جسر الأوريغامي الذهبي (Last-Frame Bridge)",
+          "titleEn": "Crossing on the Golden Origami Bridge",
+          "goalAr": "Last-Frame Bridge من المشهد 11",
+          "flowPrompt": "Smooth rising macro tracking shot across an upper shelf gap inside the shadowy plaster mold vault, continuing seamlessly from the final frame of S11, illuminated by warm golden-amber translucent vellum sketchbook glow contrasting against cool matte bisque-porcelain shadows, photorealistic human and tiny folded paper samurai macro scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned on the LEFT side facing right, 100% photorealistic live-action young female The Explorer (strictly NO 3D cartoon style; messy dark-brown updo hair with loose windblown strands, brass aviator goggles resting on her forehead, weathered khaki-olive canvas field coat, chunky knitted dark olive-charcoal neck scarf, diagonal brown leather satchel strap, worn fingerless leather gloves, carrying a warm golden-amber glowing translucent teal-turquoise watercolor vellum sketchbook); strictly two hands, natural anatomy: right hand cradles her glowing translucent vellum sketchbook against her coat while left hand steadies the warm rescued terracotta core safely in her palm. Positioned on the RIGHT side facing left, tiny finger-sized 2D-3D hybrid samurai Origami Warden folded from textured cream-ivory crane-patterned Japanese washi paper with gleaming metallic gold-leaf creases (folded origami kabuto helmet with sharp V-shaped golden horn crest, strictly rigid faceless eyeless mouthless multi-faceted white folded paper mask with zero eyeholes and zero mouth opening, layered gold-trimmed shoulder armor and pleated hakama skirt, diamond-pleated origami shield gauntlet, and golden folded paper spear); strictly two hands, natural anatomy: right hand sweeps her golden folded paper spear to unfold a crisp paper step while left hand balances her diamond-pleated origami shield gauntlet smoothly in motion. Continuing seamlessly from the warm glow beside the rescued clay core. Origami Warden unfolds a gleaming gold-creased paper walkway over swirling chalk mist as Explorer steps safely clear. Warm sunlight from the high studio window bathes their escape ridge in amber glow. Audio Lock: Strictly NO spoken dialogue, NO human voices, NO gibberish speech — crisp accordion paper unfold, swift boots on stone shelf, warm breeze foley effects ONLY, strictly NO background music.",
+          "voiceId": null,
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-explorer",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-origami-warden",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-plaster-mold-vault",
+              "flowTab": "Images"
+            }
+          ]
+        },
+        {
+          "id": "s4e04-s13",
+          "sceneNum": 13,
+          "titleAr": "تأمّل سادن الخزف في عرق الذهب المرمّم",
+          "titleEn": "Castellan Contemplates His Mended Gold Seam",
+          "goalAr": "قطع مونتاجي — لحظة شكّ فلسفية صامتة لسادن الخزف",
+          "flowPrompt": "Quiet contemplative close macro push-in standing alone atop the shadowed bisque dais of the shadowy plaster mold vault, illuminated by cool chalky plaster-white rim glow clashing gently with warm golden-hour sunlight slanting strictly from the left studio window, tall monumental ceramic construct scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned at CENTER facing camera, tall monumental ceramic sculpture construct Porcelain Castellan crafted from interlocking smooth matte white bisque-porcelain armor plates veined with thin gleaming kintsugi-gold mineral seams and rotating antique brass caliper rings orbiting behind his shoulders, wearing a strictly rigid faceless eyeless mouthless full-head sealed smooth white bisque-porcelain mask completely enclosing eyes, nose, lips, and chin (ZERO exposed human skin, eyes, nose, lips, or chin; strictly NOT an open-face half-mask) crossed delicately by one thin gleaming kintsugi-gold seam with strictly zero mouth movement, draped in a heavy sculpted fluted chalky plaster-white ceramic mantle, wielding a tall ornate brass-and-porcelain Kiln Caliper Staff; strictly two hands, natural anatomy: right hand lowers his ornate brass-and-porcelain Kiln Caliper Staff slowly beside his cloak while left hand lifts his bisque-porcelain forearm slightly to study the gleaming kintsugi-gold seam. The Porcelain Castellan stands quietly beneath slowly orbiting antique brass caliper rings. He raises his matte white bisque forearm slowly, observing the thin gleaming kintsugi-gold seam glowing warmly along his wrist. His rigid eyeless mouthless sealed bisque-porcelain mask stays completely motionless in solemn stillness. The Porcelain Castellan speaks clearly: \"Why does a mended crack shine brighter than flawless white bisque?\" Voice Lock [The Porcelain Castellan -> Algieba]: Consistent smooth, composed baritone male voice (Algieba), authoritative and timeless behind his motionless sealed bisque-porcelain mask. (smooth authoritative resonance behind his motionless full-head sealed matte white bisque-porcelain mask with strictly zero mouth movement); ONLY The Porcelain Castellan speaks in this shot. quiet brass caliper ring tick, soft chalk dust settle, deep ceramic sigh & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-algieba",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-porcelain-castellan",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-plaster-mold-vault",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-algieba",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s4e04-s14",
+          "sceneNum": 14,
+          "titleAr": "نظرة وداع عند قوس القبو المضاء",
+          "titleEn": "Pausing Beneath the Sunlit Vault Arch",
+          "goalAr": "قطع مونتاجي — استعداد الأبطال لمغادرة القبو",
+          "flowPrompt": "Warm steady medium macro two-shot beneath the high sunlit stone arch exiting the shadowy plaster mold vault, illuminated by warm golden-amber translucent vellum sketchbook glow contrasting against cool matte bisque-porcelain shadows, photorealistic human and tiny folded paper samurai macro scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned on the LEFT side facing right, 100% photorealistic live-action young female The Explorer (strictly NO 3D cartoon style; messy dark-brown updo hair with loose windblown strands, brass aviator goggles resting on her forehead, weathered khaki-olive canvas field coat, chunky knitted dark olive-charcoal neck scarf, diagonal brown leather satchel strap, worn fingerless leather gloves, carrying a warm golden-amber glowing translucent teal-turquoise watercolor vellum sketchbook); strictly two hands, natural anatomy: right hand holds her closed translucent vellum sketchbook at her side while left hand adjusts the brass aviator goggles resting on her forehead. Positioned on the RIGHT side facing left, tiny finger-sized 2D-3D hybrid samurai Origami Warden folded from textured cream-ivory crane-patterned Japanese washi paper with gleaming metallic gold-leaf creases (folded origami kabuto helmet with sharp V-shaped golden horn crest, strictly rigid faceless eyeless mouthless multi-faceted white folded paper mask with zero eyeholes and zero mouth opening, layered gold-trimmed shoulder armor and pleated hakama skirt, diamond-pleated origami shield gauntlet, and golden folded paper spear); strictly two hands, natural anatomy: right hand rests her golden folded paper spear cleanly across her shoulder while left hand lowers her diamond-pleated origami shield gauntlet calmly. The Explorer and Origami Warden pause beneath warm golden rays spilling past the stone arch. Far below across the misty bisque shelves, a faint golden spark glows gently upon the Castellan's dais. Both heroes turn together toward the bright sunlit studio ahead. Audio Lock: Strictly NO spoken dialogue, NO human voices, NO gibberish speech — soft studio wind, gentle paper crease whisper, distant metallic chime foley effects ONLY, strictly NO background music.",
+          "voiceId": null,
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-explorer",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-origami-warden",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-plaster-mold-vault",
+              "flowTab": "Images"
+            }
+          ]
+        },
+        {
+          "id": "s4e04-s15",
+          "sceneNum": 15,
+          "titleAr": "عهد المستكشفة وحارسة الأوريغامي في النور (Save Bridge)",
+          "titleEn": "Vow in the Light — Toward Parchment, Clay, and Living Gold",
+          "goalAr": "قطع مونتاجي — تمهيد جسر الإطار الأخير (Save frame bridge to S16)",
+          "flowPrompt": "Stirring steady medium macro two-shot at the sunlit balcony rim above the shadowy plaster mold vault, illuminated by warm golden-amber translucent vellum sketchbook glow contrasting against cool matte bisque-porcelain shadows, ending on a clean stable pose bridging smoothly to the next shot, photorealistic human and tiny folded paper samurai macro scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned on the LEFT side facing right, silent 100% photorealistic live-action young female The Explorer (strictly NO 3D cartoon style; messy dark-brown updo hair with loose windblown strands, brass aviator goggles resting on her forehead, weathered khaki-olive canvas field coat, chunky knitted dark olive-charcoal neck scarf, diagonal brown leather satchel strap, worn fingerless leather gloves, carrying a warm golden-amber glowing translucent teal-turquoise watercolor vellum sketchbook); strictly two hands, natural anatomy: right hand holds open her glowing teal-turquoise watercolor vellum sketchbook toward the light while left hand raises her fingerless leather-gloved hand beside a floating golden ember. Positioned on the RIGHT side facing left, tiny finger-sized 2D-3D hybrid samurai Origami Warden folded from textured cream-ivory crane-patterned Japanese washi paper with gleaming metallic gold-leaf creases (folded origami kabuto helmet with sharp V-shaped golden horn crest, strictly rigid faceless eyeless mouthless multi-faceted white folded paper mask with zero eyeholes and zero mouth opening, layered gold-trimmed shoulder armor and pleated hakama skirt, diamond-pleated origami shield gauntlet, and golden folded paper spear); strictly two hands, natural anatomy: right hand raises her golden folded paper spear upright in crisp salute while left hand locks her diamond-pleated origami shield gauntlet neatly beside her belt. The Explorer opens her glowing teal-watercolor vellum sketchbook beside Origami Warden in warm golden rays. Origami Warden salutes firmly with her golden folded paper spear as warm gold-and-teal embers drift upward. Luminous motes float cleanly into calm dark upper space ready for the final pull-back. Origami Warden speaks clearly: \"The vault could not silence us. Forward—toward parchment, clay, and living gold!\" Voice Lock [Origami Warden -> Kore]: Consistent firm, noble disciplined middle-pitch female voice (Kore), poised and precise. (resonating cleanly behind her strictly rigid faceless eyeless mouthless folded paper mask with zero mouth opening and zero mask warping); only Origami Warden speaks while The Explorer remains silent. crisp washi banner snap, glowing vellum page hum, warm studio breeze & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-kore",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-explorer",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-origami-warden",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-plaster-mold-vault",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-kore",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s4e04-s16",
+          "sceneNum": 16,
+          "titleAr": "خاتمة نظيفة لشارة Sketchic.net (Last-Frame Bridge)",
+          "titleEn": "Clean Vault of Silent Molds End-Slate",
+          "goalAr": "Last-Frame Bridge من المشهد 15 (Anti-Cutaway Macro Lock)",
+          "flowPrompt": "Solemn slow upward macro drift drifting calmly above the sunlit vault arch into serene twilight negative space, continuing seamlessly from the final frame of S15, illuminated by serene twilight amber-and-slate studio glow with clean dark negative space across the upper-center two-thirds, extreme macro studio end-slate, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Continuing seamlessly upward from the glowing ember arch frame. Warm gold and soft teal dust motes rise gently across open dark slate space. Calm uncluttered final frame centered cleanly with zero baked-in text. Audio Lock: Strictly NO spoken dialogue, NO human voices, NO gibberish speech — calm studio room tone, gentle fading golden paper shimmer foley effects ONLY, strictly NO background music.",
+          "voiceId": null,
+          "attachments": []
+        }
+      ]
     }
   ],
   "characters": [
@@ -14595,6 +15094,36 @@
       "entityType": "ingredient",
       "entityId": "ing-plaster-mold-vault",
       "appearanceRole": "plaster_blockade"
+    },
+    {
+      "worldId": "world-s4-e04",
+      "entityType": "character",
+      "entityId": "char-makers-echo",
+      "appearanceRole": "narrator_hook"
+    },
+    {
+      "worldId": "world-s4-e04",
+      "entityType": "character",
+      "entityId": "char-explorer",
+      "appearanceRole": "lead_hero"
+    },
+    {
+      "worldId": "world-s4-e04",
+      "entityType": "character",
+      "entityId": "char-origami-warden",
+      "appearanceRole": "co_hero"
+    },
+    {
+      "worldId": "world-s4-e04",
+      "entityType": "character",
+      "entityId": "char-porcelain-castellan",
+      "appearanceRole": "antagonist"
+    },
+    {
+      "worldId": "world-s4-e04",
+      "entityType": "ingredient",
+      "entityId": "ing-plaster-mold-vault",
+      "appearanceRole": "primary_setting"
     }
   ],
   "comics": [
@@ -20521,6 +21050,253 @@
               "epilogueAr": "نهاية العدد #24 — يتبع في «أخدود الحفر الخشبي»",
               "epilogueEn": "End of Issue #24 — Next: \"The Woodblock Canyon\"",
               "imagePrompt": "Hybrid 2D/3D cinematic comic frame from Sketchic Universe (The Cobalt Glaze). Golden embers and copper glints rose above the oak wheel as the living span held strong over the quiet glaze."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "comic-25",
+      "issueNum": "#25",
+      "slug": "the-woodblock-canyon",
+      "worldId": "world-s4-e03",
+      "status": "published",
+      "isPublic": true,
+      "titleAr": "أخدود الحفر الخشبي",
+      "titleEn": "The Woodblock Canyon",
+      "mediumTag": "Woodblock × Charcoal × Smoked Glass",
+      "tagStyle": "tag-finale",
+      "summaryAr": "تسدّ كتلُ الجبس الطباشيري قنواتِ خشب الكرز المحفورة في «أخدود الحفر الخشبي»، فيتّحد «رسّام الخرائط» و«ثعلب الحبر» مع الحليف العائد «مهندس الطبقات» لرفع حواجز الجبس بألواح الطبقات المضيئة وإثبات أن البُنية خُلقت لتسند الحِرفة الحيّة لا لتسجنها.",
+      "summaryEn": "When chalky plaster wedges choke the warm ink grooves of The Woodblock Canyon, live-action Cartographer and 2D charcoal spirit Ink Fox team up with returning ally Layer Architect to lift the heavy blocks and prove that structure exists to support living craft.",
+      "continuityPrefix": "Hybrid 2D/3D cinematic comic frame from Sketchic Universe — The Woodblock Canyon. Tactile collision between photorealistic live-action Cartographer, nimble 2D charcoal spirit Ink Fox, and returning glass-and-wireframe ally Layer Architect inside deeply carved cherry-woodblock relief canyons sealed by chalky plaster wedges. Strictly NO baked text, NO words, NO speech bubbles, NO borders.",
+      "archiveScriptPath": "07_Sketchic_Comics/25_The_Woodblock_Canyon/01_Bilingual_Comic_Script.md",
+      "archivePromptsPath": "07_Sketchic_Comics/25_The_Woodblock_Canyon/02_Panel_Image_Prompts.md",
+      "webAssetsDir": "assets/images/comics/the-woodblock-canyon",
+      "pages": [
+        {
+          "id": "c25-cover",
+          "pageIndex": 0,
+          "pageKey": "cover",
+          "layout": "cover",
+          "labelAr": "الغلاف",
+          "labelEn": "Cover",
+          "coverImage": "assets/images/comics/the-woodblock-canyon/cover.jpg",
+          "coverArchivePath": "07_Sketchic_Comics/25_The_Woodblock_Canyon/panels/cover.jpg",
+          "coverAspectRatio": "3:4",
+          "coverPrompt": "Textless vertical 3:4 comic cover of The Woodblock Canyon featuring clean top and bottom framing.",
+          "masthead": "SKETCHIC COMICS",
+          "issueBadgeAr": "العدد #25 • الموسم الرابع (ح3)",
+          "issueBadgeEn": "ISSUE #25 • SEASON 4 EP 03",
+          "coverTitleAr": "أخدود الحفر الخشبي",
+          "coverTitleEn": "The Woodblock Canyon",
+          "taglineAr": "حيث يلتقي الفانوس الدافئ وثعلب الحبر وألواح الزجاج لتحرير عروق خشب الكرز.",
+          "taglineEn": "Where warm lantern light, charcoal fur, and wireframe glass unite to free the living cherry-wood grain.",
+          "panels": []
+        },
+        {
+          "id": "c25-p1",
+          "pageIndex": 1,
+          "pageKey": "page-1",
+          "layout": "grid-p1",
+          "labelAr": "صفحة 1",
+          "labelEn": "Page 1",
+          "coverImage": null,
+          "coverArchivePath": null,
+          "coverAspectRatio": null,
+          "coverPrompt": null,
+          "masthead": null,
+          "issueBadgeAr": null,
+          "issueBadgeEn": null,
+          "coverTitleAr": null,
+          "coverTitleEn": null,
+          "taglineAr": null,
+          "taglineEn": null,
+          "panels": [
+            {
+              "id": "c25-panel-01",
+              "panelNum": 1,
+              "aspectRatio": "16:9",
+              "imageWebPath": "assets/images/comics/the-woodblock-canyon/panel_01.jpg",
+              "imageArchivePath": "07_Sketchic_Comics/25_The_Woodblock_Canyon/panels/panel_01.jpg",
+              "captionAr": "تساقط غبار الجبس الطباشيري عبر أخاديد خشب الكرز المحفورة، فيما نبض خطٌّ شبكيٌّ سماويّ خافت تحت الحافة المغلقة.",
+              "captionEn": "Chalky plaster dust drifted across deeply carved cherry-wood grooves as a faint cyan gridline pulsed beneath the sealed terrace.",
+              "speakerAr": null,
+              "speakerEn": null,
+              "speechAr": null,
+              "speechEn": null,
+              "sfxAr": "خشخشة النحت!",
+              "sfxEn": "CHISEL SHAVINGS!",
+              "epilogueAr": null,
+              "epilogueEn": null,
+              "imagePrompt": "Hybrid 2D/3D cinematic comic frame from Sketchic Universe (The Woodblock Canyon). Chalky plaster dust drifted across deeply carved cherry-wood grooves as a faint cyan gridline pulsed beneath the sealed terrace."
+            },
+            {
+              "id": "c25-panel-02",
+              "panelNum": 2,
+              "aspectRatio": "4:3",
+              "imageWebPath": "assets/images/comics/the-woodblock-canyon/panel_02.jpg",
+              "imageArchivePath": "07_Sketchic_Comics/25_The_Woodblock_Canyon/panels/panel_02.jpg",
+              "captionAr": "عند الحافة العليا المشمسة، تفحّص رسّام الخرائط بفانوسه النحاسي وثعلبُ الحبر القنواتِ المسدودة بالجبس.",
+              "captionEn": "At the sunlit upper rim, The Cartographer raised his brass oil lantern while Ink Fox sniffed the plaster-clogged relief channels.",
+              "speakerAr": "رسّام الخرائط",
+              "speakerEn": "The Cartographer",
+              "speechAr": "هذه القنوات المحفورة مسدودة بالجبس الطباشيري — لقد أغلق أحدهم وادي الحبر!",
+              "speechEn": "These carved channels are clogged with chalky plaster—someone sealed the ink valley!",
+              "sfxAr": "فحيح الجبس",
+              "sfxEn": "PLASTER SEAL!",
+              "epilogueAr": null,
+              "epilogueEn": null,
+              "imagePrompt": "Hybrid 2D/3D cinematic comic frame from Sketchic Universe (The Woodblock Canyon). At the sunlit upper rim, The Cartographer raised his brass oil lantern while Ink Fox sniffed the plaster-clogged relief channels."
+            },
+            {
+              "id": "c25-panel-03",
+              "panelNum": 3,
+              "aspectRatio": "4:3",
+              "imageWebPath": "assets/images/comics/the-woodblock-canyon/panel_03.jpg",
+              "imageArchivePath": "07_Sketchic_Comics/25_The_Woodblock_Canyon/panels/panel_03.jpg",
+              "captionAr": "جثا ثعلب الحبر فوق قمةٍ خشبية مقوّسة مطلّاً على بوابةٍ مقفلة بالشبكة الزرقاء وظلٍّ زجاجيٍّ يلوح في الضباب.",
+              "captionEn": "Ink Fox crouched atop a curved woodblock crest above the cyan-locked gate as a tall glass silhouette emerged through the mist.",
+              "speakerAr": "ثعلب الحبر",
+              "speakerEn": "Ink Fox",
+              "speechAr": "شبكة باردة تُقفل بوابات الحفر الخشبي، والظلّ تفوح منه رائحة الزجاج!",
+              "speechEn": "A cold grid is locking the woodblock gates—and the shadow smells like glass!",
+              "sfxAr": "طنين الشبكة!",
+              "sfxEn": "COLD GRID HUM!",
+              "epilogueAr": null,
+              "epilogueEn": null,
+              "imagePrompt": "Hybrid 2D/3D cinematic comic frame from Sketchic Universe (The Woodblock Canyon). Ink Fox crouched atop a curved woodblock crest above the cyan-locked gate as a tall glass silhouette emerged through the mist."
+            }
+          ]
+        },
+        {
+          "id": "c25-p2",
+          "pageIndex": 2,
+          "pageKey": "page-2",
+          "layout": "grid-p2",
+          "labelAr": "صفحة 2",
+          "labelEn": "Page 2",
+          "coverImage": null,
+          "coverArchivePath": null,
+          "coverAspectRatio": null,
+          "coverPrompt": null,
+          "masthead": null,
+          "issueBadgeAr": null,
+          "issueBadgeEn": null,
+          "coverTitleAr": null,
+          "coverTitleEn": null,
+          "taglineAr": null,
+          "taglineEn": null,
+          "panels": [
+            {
+              "id": "c25-panel-04",
+              "panelNum": 4,
+              "aspectRatio": "3:4",
+              "imageWebPath": "assets/images/comics/the-woodblock-canyon/panel_04.jpg",
+              "imageArchivePath": "07_Sketchic_Comics/25_The_Woodblock_Canyon/panels/panel_04.jpg",
+              "captionAr": "تقدّم مهندس الطبقات بهدوء تحت هالته الهندسية، وخوذته الزجاجية الداكنة تمسح الأخاديد دون أن تفرض سكوناً.",
+              "captionEn": "The Layer Architect stepped calmly beneath his floating geometric halo, his smoked-glass visor scanning the ridges with quiet grace.",
+              "speakerAr": "مهندس الطبقات",
+              "speakerEn": "The Layer Architect",
+              "speechAr": "لا تخلط بين البُنية والسكون. حتى الخشب المحفور يتنفّس بين كل طبقة.",
+              "speechEn": "Do not mistake structure for stillness. Even carved wood breathes between every layer.",
+              "sfxAr": "رنين الزجاج",
+              "sfxEn": "GLASS RESONANCE",
+              "epilogueAr": null,
+              "epilogueEn": null,
+              "imagePrompt": "Hybrid 2D/3D cinematic comic frame from Sketchic Universe (The Woodblock Canyon). The Layer Architect stepped calmly beneath his floating geometric halo, his smoked-glass visor scanning the ridges with quiet grace."
+            },
+            {
+              "id": "c25-panel-05",
+              "panelNum": 5,
+              "aspectRatio": "16:9",
+              "imageWebPath": "assets/images/comics/the-woodblock-canyon/panel_05.jpg",
+              "imageArchivePath": "07_Sketchic_Comics/25_The_Woodblock_Canyon/panels/panel_05.jpg",
+              "captionAr": "انطبقت الخطوط المتجهة السماوية فوق خريطة الرقّ البالية، لتكشف الممرّ المخفيّ بين الفانوس والصولجان.",
+              "captionEn": "Cyan vector contours snapped cleanly onto the weathered parchment map, revealing a hidden under-groove between lantern and stylus.",
+              "speakerAr": "مهندس الطبقات",
+              "speakerEn": "The Layer Architect",
+              "speechAr": "فانوسك يُدفئ عروق الخشب يا رسّام الخرائط. حاذِ خريطتك مع شبكتي.",
+              "speechEn": "Your lantern warms the grain, Cartographer. Align your map with my grid.",
+              "sfxAr": "تطابق الخريطة!",
+              "sfxEn": "GRID ALIGN!",
+              "epilogueAr": null,
+              "epilogueEn": null,
+              "imagePrompt": "Hybrid 2D/3D cinematic comic frame from Sketchic Universe (The Woodblock Canyon). Cyan vector contours snapped cleanly onto the weathered parchment map, revealing a hidden under-groove between lantern and stylus."
+            },
+            {
+              "id": "c25-panel-06",
+              "panelNum": 6,
+              "aspectRatio": "16:9",
+              "imageWebPath": "assets/images/comics/the-woodblock-canyon/panel_06.jpg",
+              "imageArchivePath": "07_Sketchic_Comics/25_The_Woodblock_Canyon/panels/panel_06.jpg",
+              "captionAr": "أزاح رسّام الخرائط الغبار الجافّ بقفّازه الجلديّ فسطعت عروق الذهب في قلب الختم الخشبي تحت أنظار ثعلب الحبر.",
+              "captionEn": "The Cartographer brushed dry chalk away with his gloved hand, unveiling the glowing golden heart seal beside Ink Fox.",
+              "speakerAr": null,
+              "speakerEn": null,
+              "speechAr": null,
+              "speechEn": null,
+              "sfxAr": "نبض الختم!",
+              "sfxEn": "HEART SEAL GLOW!",
+              "epilogueAr": null,
+              "epilogueEn": null,
+              "imagePrompt": "Hybrid 2D/3D cinematic comic frame from Sketchic Universe (The Woodblock Canyon). The Cartographer brushed dry chalk away with his gloved hand, unveiling the glowing golden heart seal beside Ink Fox."
+            }
+          ]
+        },
+        {
+          "id": "c25-p3",
+          "pageIndex": 3,
+          "pageKey": "page-3",
+          "layout": "grid-p3",
+          "labelAr": "صفحة 3",
+          "labelEn": "Page 3",
+          "coverImage": null,
+          "coverArchivePath": null,
+          "coverAspectRatio": null,
+          "coverPrompt": null,
+          "masthead": null,
+          "issueBadgeAr": null,
+          "issueBadgeEn": null,
+          "coverTitleAr": null,
+          "coverTitleEn": null,
+          "taglineAr": null,
+          "taglineEn": null,
+          "panels": [
+            {
+              "id": "c25-panel-07",
+              "panelNum": 7,
+              "aspectRatio": "16:9",
+              "imageWebPath": "assets/images/comics/the-woodblock-canyon/panel_07.jpg",
+              "imageArchivePath": "07_Sketchic_Comics/25_The_Woodblock_Canyon/panels/panel_07.jpg",
+              "captionAr": "رفع مهندس الطبقات ذراعيه معاً لترتفع كتل الجبس الثقيلة على صوانٍ شبكيةٍ بنفسجيةٍ وتنفتح القنوات.",
+              "captionEn": "The Layer Architect raised both arms as royal-violet wireframe trays lifted the heavy plaster wedges cleanly from the canyon.",
+              "speakerAr": "مهندس الطبقات",
+              "speakerEn": "The Layer Architect",
+              "speechAr": "وُجدت الطبقات لتسند الحِرفة، لا لتسجن عروقها الحيّة.",
+              "speechEn": "Layers exist to support the craft, never to imprison its living grain.",
+              "sfxAr": "رفع الجبس!",
+              "sfxEn": "PLASTER LIFT!",
+              "epilogueAr": null,
+              "epilogueEn": null,
+              "imagePrompt": "Hybrid 2D/3D cinematic comic frame from Sketchic Universe (The Woodblock Canyon). The Layer Architect raised both arms as royal-violet wireframe trays lifted the heavy plaster wedges cleanly from the canyon."
+            },
+            {
+              "id": "c25-panel-08",
+              "panelNum": 8,
+              "aspectRatio": "16:9",
+              "imageWebPath": "assets/images/comics/the-woodblock-canyon/panel_08.jpg",
+              "imageArchivePath": "07_Sketchic_Comics/25_The_Woodblock_Canyon/panels/panel_08.jpg",
+              "captionAr": "فوق المطلّ الشرقيّ المغمور بشرارات الضوء، رفع رسّام الخرائط فانوسه إلى جانب ثعلب الحبر نحو قبو القوالب الصامتة.",
+              "captionEn": "Atop the ember-lit eastern overlook, The Cartographer raised his lantern beside Ink Fox toward the distant silent mold vault.",
+              "speakerAr": "رسّام الخرائط",
+              "speakerEn": "The Cartographer",
+              "speechAr": "لقد انفتح كلّ أخدودٍ من جديد — فلنمضِ قُدماً نحو قبو القوالب الصامتة!",
+              "speechEn": "Every groove is open again—onward to the silent mold vault!",
+              "sfxAr": "إشراقة الفانوس!",
+              "sfxEn": "LANTERN BEACON!",
+              "epilogueAr": "نهاية العدد #25 — يتبع في «قبو القوالب الصامتة»",
+              "epilogueEn": "End of Issue #25 — Next: \"Vault of Silent Molds\"",
+              "imagePrompt": "Hybrid 2D/3D cinematic comic frame from Sketchic Universe (The Woodblock Canyon). Atop the ember-lit eastern overlook, The Cartographer raised his lantern beside Ink Fox toward the distant silent mold vault."
             }
           ]
         }

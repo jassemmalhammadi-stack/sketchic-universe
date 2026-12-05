@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2.0",
   "universe": "Sketchic Universe",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "cosmicLaws": [
     {
       "id": "law-01",
@@ -1369,6 +1369,49 @@
           "hexCode": "#ECE8E1",
           "labelEn": "Chalky Plaster Seal",
           "labelAr": "الجبس الطباشيري الأبيض",
+          "showOnCard": true
+        }
+      ]
+    },
+    {
+      "id": "world-s4-e04",
+      "worldNum": 29,
+      "season": 4,
+      "episode": 4,
+      "slug": "vault-of-silent-molds",
+      "titleAr": "قبو القوالب الصامتة",
+      "titleEn": "Vault of Silent Molds",
+      "mediumTag": "Live-Action × Origami Washi × Bisque Porcelain",
+      "durationSec": 127,
+      "posterPath": "assets/images/posters/vault-of-silent-molds.jpg",
+      "youtubeFullUrl": "https://youtu.be/-bY5lcmNBL8",
+      "palettes": [
+        {
+          "sortOrder": 1,
+          "hexCode": "#ECE8E1",
+          "labelEn": "Chalky Bisque Plaster",
+          "labelAr": "جبس البيسك الطباشيري",
+          "showOnCard": true
+        },
+        {
+          "sortOrder": 2,
+          "hexCode": "#1CB5A8",
+          "labelEn": "Teal Vellum Glow",
+          "labelAr": "وهج الدفتر الفيروزي",
+          "showOnCard": true
+        },
+        {
+          "sortOrder": 3,
+          "hexCode": "#E8A838",
+          "labelEn": "Kintsugi Gold Seam",
+          "labelAr": "عرق الكينتسوغي الذهبي",
+          "showOnCard": true
+        },
+        {
+          "sortOrder": 4,
+          "hexCode": "#C95B3C",
+          "labelEn": "Living Terracotta Core",
+          "labelAr": "نواة الطين الحيّ",
           "showOnCard": true
         }
       ]
