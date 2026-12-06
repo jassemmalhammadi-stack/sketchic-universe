@@ -1415,6 +1415,49 @@
           "showOnCard": true
         }
       ]
+    },
+    {
+      "id": "world-s4-e05",
+      "worldNum": 30,
+      "season": 4,
+      "episode": 5,
+      "slug": "clay-and-parchment",
+      "titleAr": "شهادة المسودة والطين",
+      "titleEn": "Clay and Parchment",
+      "mediumTag": "Gilded Parchment × Stained Glass × Living Clay",
+      "durationSec": 127,
+      "posterPath": "assets/images/posters/clay-and-parchment.jpg",
+      "youtubeFullUrl": null,
+      "palettes": [
+        {
+          "sortOrder": 1,
+          "hexCode": "#D96B43",
+          "labelEn": "Kiln Ember Terracotta",
+          "labelAr": "طين جمر الفرن",
+          "showOnCard": true
+        },
+        {
+          "sortOrder": 2,
+          "hexCode": "#D4AF37",
+          "labelEn": "Gilded Parchment Gold",
+          "labelAr": "ذهب الرقّ المذهّب",
+          "showOnCard": true
+        },
+        {
+          "sortOrder": 3,
+          "hexCode": "#1CB5A8",
+          "labelEn": "Prism Stained Glass",
+          "labelAr": "أطياف الزجاج الملوّن",
+          "showOnCard": true
+        },
+        {
+          "sortOrder": 4,
+          "hexCode": "#ECE8E1",
+          "labelEn": "Chalky Bisque Plaster",
+          "labelAr": "جبس البيسك الطباشيري",
+          "showOnCard": true
+        }
+      ]
     }
   ],
   "secretCodes": [

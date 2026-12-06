@@ -40,7 +40,7 @@ const GI18N = {
     powerReady: "جاهزة",
     loreTitle: "خزنة أكواد المخطوطة السرية",
     loreIntro:
-      "أدخل الرموز المخفية في المواسم الثاني والثالث والرابع (مثل DROPLET-01 وVECTOR-01 وCANVAS-08 وCLAY-00 وTERRA-01 وGLAZE-02 وRELIEF-03 وMOLD-04) لفتح أسرار الصانع وتفعيل سيف «قلم الطيف الحي».",
+      "أدخل الرموز المخفية في المواسم الثاني والثالث والرابع (مثل DROPLET-01 وVECTOR-01 وCANVAS-08 وCLAY-00 وTERRA-01 وGLAZE-02 وRELIEF-03 وMOLD-04 وBISQUE-05) لفتح أسرار الصانع وتفعيل سيف «قلم الطيف الحي».",
     loreSubmit: "فتح الكود",
     winTitle1: "انتصار القلم الذهبي!",
     winDesc1:
@@ -104,7 +104,7 @@ const GI18N = {
     powerReady: "READY",
     loreTitle: "Secret Blueprint Code Vault",
     loreIntro:
-      "Enter hidden Season 2, 3 & 4 episode codes (DROPLET-01..MASTERPIECE-08, DIGITAL-00..CANVAS-08, CLAY-00, TERRA-01, GLAZE-02, RELIEF-03, MOLD-04) to unlock Maker lore and empower your hero with the Living Spectrum Blade.",
+      "Enter hidden Season 2, 3 & 4 episode codes (DROPLET-01..MASTERPIECE-08, DIGITAL-00..CANVAS-08, CLAY-00, TERRA-01, GLAZE-02, RELIEF-03, MOLD-04, BISQUE-05) to unlock Maker lore and empower your hero with the Living Spectrum Blade.",
     loreSubmit: "Unlock Code",
     winTitle1: "Victory at The Golden Nib!",
     winDesc1:
@@ -217,6 +217,10 @@ const LORE_CODES = {
   "MOLD-04": {
     ar: ["القصاصة السرية S4-04 — قبو القوالب الصامتة", "دخلت «المستكشفة» و«حارسة الأوريغامي» قبو القوالب الصامتة لمواجهة «سادن الخزف» وإنقاذ الطين الحيّ على جسر أوريغامي ذهبي، فكشف ضوء الدفتر عرق كينتسوغي ذهبياً خفياً في معصم السادن نفسه."],
     en: ["Season 4 Vault #04 — Vault of Silent Molds", "The Explorer and Origami Warden entered the Vault of Silent Molds to guide living terracotta clay across a golden origami bridge, revealing a hidden kintsugi-gold seam on The Porcelain Castellan's own wrist."],
+  },
+  "BISQUE-05": {
+    ar: ["القصاصة السرية S4-05 — الطين والرقّ", "وقف «المسودة المكتملة» و«حارسة الزجاج» أمام «سادن الخزف» لإنقاذ إناء الطين غير المفخور من قبو القوالب، فأيقظ شق الكينتسوغي الذهبي التساؤل في قلب السادن: ما جدوى سجنٍ بلا شقوق إذا كان الأثر المرمّم يصمد؟"],
+    en: ["Season 4 Vault #05 — Clay and Parchment", "Completed Draft and Glass Guardian stood peacefully before The Porcelain Castellan to free an unbaked terracotta vessel, awakening doubt inside his kintsugi seam: what purpose does an unbroken prison serve if a mended crack still endures?"],
   },
 };
 

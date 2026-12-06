@@ -2,7 +2,7 @@
 window.SKETCHIC_CANON_DB = {
   "meta": {
     "id": "sketchic-universe",
-    "dbVersion": "2.6.0",
+    "dbVersion": "2.7.0",
     "nameAr": "عالم سكتشيك",
     "nameEn": "Sketchic Universe",
     "websiteUrl": "https://Sketchic.net",
@@ -12908,6 +12908,505 @@ window.SKETCHIC_CANON_DB = {
           "attachments": []
         }
       ]
+    },
+    {
+      "id": "world-s4-e05",
+      "worldNum": 30,
+      "slug": "clay-and-parchment",
+      "folderName": "13_Season_4_The_Sculpted_Horizon/S4E05_Clay_and_Parchment",
+      "season": 4,
+      "episode": 5,
+      "isPublic": true,
+      "isFinale": false,
+      "titleAr": "شهادة المسودة والطين",
+      "titleEn": "Clay and Parchment",
+      "genreAr": "فانتازيا فلسفية بالحبر والزجاج الملوّن والخزف",
+      "genreEn": "Gilded Parchment, Stained-Glass & Porcelain Drama",
+      "tagStyle": "tag-finale",
+      "mediumTag": "Gilded Parchment × Stained Glass × Living Clay",
+      "visualStyleAr": "تصادم ملموس بين «المسودة المكتملة» بالرقّ المذهّب والزجاج الملوّن المسطّح 2D لـ«حارسة الزجاج» مع «سادن الخزف» بقناعه المغلق بالبيسك وعروق الكينتسوغي بين قوس جمر الفرن وقبو القوالب الصامتة.",
+      "visualStyleEn": "Tactile collision between gilded architectural paper-sculpture Completed Draft, flat 2D leaded stained-glass warrior Glass Guardian, and monumental sealed-mask Porcelain Castellan bridging the glowing Kiln Ember Archway and shadowy Plaster Mold Vault.",
+      "loglineAr": "عند قوس جمر الفرن وقبو القوالب الصامتة، تقف «المسودة المكتملة» و«حارسة الزجاج» بسلامٍ أمام «سادن الخزف» لتحرير إناء طينٍ غير مفخور، فتُثبتان أن الأثر المرمّم بالذهب واللون أصدق حياةً من سجن الكمال البارد.",
+      "loglineEn": "Beneath the Kiln Ember Archway and inside the Plaster Mold Vault, Completed Draft and 2D stained-glass warrior Glass Guardian stand peacefully before The Porcelain Castellan to free an unbaked terracotta bowl—proving that gilded repair and prism color outlive a cold unbroken prison.",
+      "durationSec": 127,
+      "durationBadge": "2:07 • 1080p S4",
+      "flowProjectId": "fe144030-0d12-454c-b19f-f3000bf5862c",
+      "flowProjectUrl": "https://flow.google.com/project/fe144030-0d12-454c-b19f-f3000bf5862c",
+      "flowSceneUrl": "https://flow.google.com/project/fe144030-0d12-454c-b19f-f3000bf5862c",
+      "assembledSceneName": "S4E05 — Clay and Parchment",
+      "flowModel": "Omni 1.2 Flash • 1080p",
+      "archiveBiblePath": "13_Season_4_The_Sculpted_Horizon/S4E05_Clay_and_Parchment/01_World_Bible.md",
+      "archiveCharsPath": "13_Season_4_The_Sculpted_Horizon/S4E05_Clay_and_Parchment/02_Characters_and_Ingredients.md",
+      "archiveStoryboardPath": "13_Season_4_The_Sculpted_Horizon/S4E05_Clay_and_Parchment/03_Storyboard_and_Flow_Prompts.md",
+      "archiveFullVideoPath": "13_Season_4_The_Sculpted_Horizon/S4E05_Clay_and_Parchment/final/S4E05_Clay_and_Parchment_Full_Film.mp4",
+      "archiveShortsVideoPath": "13_Season_4_The_Sculpted_Horizon/S4E05_Clay_and_Parchment/final/S4E05_Clay_and_Parchment_Shorts_9x16.mp4",
+      "webFullVideoPath": "assets/videos/S4E05_Clay_and_Parchment_Full_Film.mp4",
+      "webShortsVideoPath": "assets/videos/S4E05_Clay_and_Parchment_Shorts_9x16.mp4",
+      "webPosterPath": "assets/images/posters/clay-and-parchment.jpg",
+      "webFullSubArPath": "assets/subtitles/S4E05_Clay_and_Parchment_Full_Film.ar.vtt",
+      "webFullSubEnPath": "assets/subtitles/S4E05_Clay_and_Parchment_Full_Film.en.vtt",
+      "webShortsSubArPath": "assets/subtitles/S4E05_Clay_and_Parchment_Shorts_9x16.ar.vtt",
+      "webShortsSubEnPath": "assets/subtitles/S4E05_Clay_and_Parchment_Shorts_9x16.en.vtt",
+      "youtubeFullUrl": null,
+      "youtubeShortsUrl": null,
+      "palettes": [
+        {
+          "sortOrder": 1,
+          "hexCode": "#D96B43",
+          "labelEn": "Kiln Ember Terracotta",
+          "labelAr": "طين جمر الفرن",
+          "showOnCard": true
+        },
+        {
+          "sortOrder": 2,
+          "hexCode": "#D4AF37",
+          "labelEn": "Gilded Parchment Gold",
+          "labelAr": "ذهب الرقّ المذهّب",
+          "showOnCard": true
+        },
+        {
+          "sortOrder": 3,
+          "hexCode": "#1CB5A8",
+          "labelEn": "Prism Stained Glass",
+          "labelAr": "أطياف الزجاج الملوّن",
+          "showOnCard": true
+        },
+        {
+          "sortOrder": 4,
+          "hexCode": "#ECE8E1",
+          "labelEn": "Chalky Bisque Plaster",
+          "labelAr": "جبس البيسك الطباشيري",
+          "showOnCard": true
+        }
+      ],
+      "visualRules": [
+        {
+          "ruleNum": 1,
+          "titleAr": "قفل الأقنعة الجامدة المغلقة للمسودة المكتملة وسادن الخزف",
+          "titleEn": "Sealed Motionless Mask Lock on Completed Draft & Porcelain Castellan",
+          "descriptionAr": "يحافظ كلٌّ من المسودة المكتملة (بالرقّ المذهّب) وسادن الخزف بقناعه البيسكي الأبيض المغلق بالكامل على ثباتٍ تامّ بلا فتحات عين أو فم أو حركة شفاه أثناء الحوار.",
+          "descriptionEn": "Both Completed Draft (gilded architectural paper sculpture) and The Porcelain Castellan (full-head sealed white bisque-porcelain mask) remain strictly eyeless, mouthless, and motionless while speaking."
+        },
+        {
+          "ruleNum": 2,
+          "titleAr": "الزجاج الملوّن المسطّح 2D وتكامل الرقّ المذهّب والطين الحيّ دون عنف",
+          "titleEn": "Flat 2D Leaded Stained Glass & Non-Violent Parchment-Clay Rescue",
+          "descriptionAr": "تحافظ حارسة الزجاج على خامتها المسطّحة 2D بحدود الرصاص السوداء وتبدّد موجة الجبس بأقواس الطيف دون تحطيم، بينما يرفعان إناء الطين غير المفخور بسلام نحو قوس الجمر.",
+          "descriptionEn": "Glass Guardian stays strictly flat 2D translucent leaded stained glass with bold black lead came outlines, parting plaster mist with seven-color prism arcs while rescuing the unbaked terracotta bowl peacefully."
+        }
+      ],
+      "scenes": [
+        {
+          "id": "s4e05-s1",
+          "sceneNum": 1,
+          "titleAr": "خطاف الافتتاح — جمر الفرن يلتقي غبار الجبس",
+          "titleEn": "Hook — Kiln Embers Meet Drifting Chalk Mist",
+          "goalAr": "افتتاحية الحلقة (Hook 0:00-0:05) — لقاء دفء قوس الفرن مع برودة غبار الجبس",
+          "flowPrompt": "Dramatic fast-to-steady macro push-in beneath the refractory firebrick threshold of the warm kiln ember archway, illuminated by warm glowing terracotta embers from the firebrick kiln archway meeting cool chalky plaster-white shadows, extreme macro studio detail, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Glowing orange kiln embers pulse gently along rough terracotta firebricks beside a curled parchment margin. Cool chalky white plaster mist creeps slowly across the lower brick threshold toward the warm paper. A thin shimmering rainbow refraction flickers cleanly above the ember line. Audio Lock: Strictly NO spoken dialogue, NO human voices, NO gibberish speech — warm kiln ember crackle, soft brick warmth hiss, drifting dry plaster dust foley effects ONLY, strictly NO background music.",
+          "voiceId": null,
+          "attachments": [
+            {
+              "type": "ingredient",
+              "refId": "ing-kiln-ember-archway",
+              "flowTab": "Images"
+            }
+          ]
+        },
+        {
+          "id": "s4e05-s2",
+          "sceneNum": 2,
+          "titleAr": "صدى الفنان — كرامة الأثر المرمّم",
+          "titleEn": "Maker's Echo — Memory Inside the Mended Crack",
+          "goalAr": "قطع مونتاجي — صوت صدى الفنّان خارج الكادر عند قوس الفرن",
+          "flowPrompt": "Smooth slow dolly forward macro shot gliding through the vaulted brick span of the warm kiln ember archway, illuminated by warm glowing terracotta embers from the firebrick kiln archway meeting cool chalky plaster-white shadows, extreme macro studio detail, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Warm amber embers illuminate tiny finger-marked clay vessels resting beside cracked bisque shards. Camera drifts smoothly past gleaming gold-repaired ceramic seams glowing softly in the dimness. Cool vault arches open quietly ahead beyond the firebrick threshold. Off-screen warm memory narration speaks calmly: \"A crack mended with care carries more memory than a shell never tested by time.\" Voice Lock [The Maker's Echo -> Charon]: Consistent deep, warm nostalgic lower male voiceover (Charon), steady and reflective like an antique studio tape recording. (strictly off-screen disembodied antique studio tape voiceover with NO visible on-screen speaker figure); strictly off-screen disembodied voiceover with NO visible on-screen speaker figure. antique studio tape crackle, low firebrick hearth hum, distant ceramic chime & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-charon",
+          "attachments": [
+            {
+              "type": "ingredient",
+              "refId": "ing-kiln-ember-archway",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-charon",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s4e05-s3",
+          "sceneNum": 3,
+          "titleAr": "المسودة المكتملة وحارسة الزجاج عند قوس الفرن (Save Bridge)",
+          "titleEn": "Completed Draft & Glass Guardian Enter the Kiln Arch",
+          "goalAr": "قطع مونتاجي — تمهيد جسر الإطار الأخير إلى المشهد 4",
+          "flowPrompt": "Steady medium macro two-shot standing beside the sunlit firebrick pillars of the warm kiln ember archway, illuminated by warm glowing terracotta embers from the firebrick kiln archway meeting cool chalky plaster-white shadows, ending on a clean stable pose bridging smoothly to the next shot, tall paper sculpture and luminous 2D stained-glass warrior scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned on the LEFT side facing right, silent tall gaunt architectural paper-sculpture The Pale Draughtsman crafted from overlapping bleached-white drafting-paper strips (strictly rigid eyeless mouthless faceted white geometric mask with zero mouth opening, serrated silver metallic drafting-ruler spines along collarbones and wing-like trailing sleeves, faint pale ash-grey graphite construction gridlines, floor-length layered white paper robe) (Completed Draft reclaimed color palette: warm gilded gold-leaf trim and soft sunlit watercolor highlights woven gently along his serrated silver drafting-ruler spines while keeping his rigid eyeless mouthless white geometric mask completely motionless); strictly two hands, natural anatomy: right hand rests his long wing-like trailing drafting-paper sleeve cleanly at his side while left hand raises one layered parchment hand toward the creeping plaster rim. Positioned on the RIGHT side facing left, strictly flat 2D translucent leaded stained-glass mosaic warrior woman Glass Guardian (bold black lead came outlines, strictly NO 3D plastic, flowing crimson-rose stained-glass hair accented with a teal glass shard, serene pale amber-porcelain glass face, emerald-green stained-glass shoulder pauldrons, geometric crimson-ruby, sapphire-blue, emerald-green, and warm amber-gold faceted stained-glass armor, flowing stained-glass cape, wielding a curved rainbow prism tuning-bow projecting real colored light caustics); strictly two hands, natural anatomy: right hand holds her curved rainbow prism tuning-bow upright beside her armor while left hand extends an open stained-glass hand toward the frosted brick seam. The Completed Draft and Glass Guardian stand poised beside glowing firebricks peering toward the mold vault. Rainbow light from Glass Guardian's prism bow illuminates pale plaster creeping across warm kiln stones. Both allies lean steadily forward ready to cross beneath the stone arch. Glass Guardian speaks clearly: \"Look ahead, Draft—even the warmest firebrick is fading beneath cold white plaster!\" Voice Lock [Glass Guardian -> Erinome]: Consistent clear, crystalline melodic middle-pitch female voice (Erinome), serene and resonant. (gentle 2D crystalline lip-sync preserving bold black lead came outlines); only Glass Guardian speaks while The Pale Draughtsman remains silent. crystal glass chime, warm gilded parchment rustle, soft kiln draft & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-erinome",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-pale-draughtsman",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-glass-guardian",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-kiln-ember-archway",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-erinome",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s4e05-s4",
+          "sceneNum": 4,
+          "titleAr": "العبور عبر قوس الجمر نحو القبو (Last-Frame Bridge)",
+          "titleEn": "Stepping Through the Warm Kiln Archway",
+          "goalAr": "Last-Frame Bridge من المشهد 3",
+          "flowPrompt": "Smooth lateral macro tracking shot gliding smoothly past the glowing brick ribs of the warm kiln ember archway, continuing seamlessly from the final frame of S03, illuminated by warm glowing terracotta embers from the firebrick kiln archway meeting cool chalky plaster-white shadows, tall paper sculpture and luminous 2D stained-glass warrior scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned on the LEFT side facing right, tall gaunt architectural paper-sculpture The Pale Draughtsman crafted from overlapping bleached-white drafting-paper strips (strictly rigid eyeless mouthless faceted white geometric mask with zero mouth opening, serrated silver metallic drafting-ruler spines along collarbones and wing-like trailing sleeves, faint pale ash-grey graphite construction gridlines, floor-length layered white paper robe) (Completed Draft reclaimed color palette: warm gilded gold-leaf trim and soft sunlit watercolor highlights woven gently along his serrated silver drafting-ruler spines while keeping his rigid eyeless mouthless white geometric mask completely motionless); strictly two hands, natural anatomy: right hand sweeps his gilded drafting-paper sleeve smoothly while advancing while left hand steadies a glowing strip of warm parchment along his belt. Positioned on the RIGHT side facing left, strictly flat 2D translucent leaded stained-glass mosaic warrior woman Glass Guardian (bold black lead came outlines, strictly NO 3D plastic, flowing crimson-rose stained-glass hair accented with a teal glass shard, serene pale amber-porcelain glass face, emerald-green stained-glass shoulder pauldrons, geometric crimson-ruby, sapphire-blue, emerald-green, and warm amber-gold faceted stained-glass armor, flowing stained-glass cape, wielding a curved rainbow prism tuning-bow projecting real colored light caustics); strictly two hands, natural anatomy: right hand angles her curved rainbow prism tuning-bow forward to light the path while left hand gathers her flowing stained-glass cape neatly as she strides. Continuing seamlessly from their poised stance beneath the firebrick arch. Completed Draft glides effortlessly beside Glass Guardian as her prism bow casts warm seven-color arcs. They step cleanly onto the cool stone threshold of the silent mold corridor. Audio Lock: Strictly NO spoken dialogue, NO human voices, NO gibberish speech — serene crystal chord hum, warm paper whisper, gentle stone step foley effects ONLY, strictly NO background music.",
+          "voiceId": null,
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-pale-draughtsman",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-glass-guardian",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-kiln-ember-archway",
+              "flowTab": "Images"
+            }
+          ]
+        },
+        {
+          "id": "s4e05-s5",
+          "sceneNum": 5,
+          "titleAr": "نداء سادن الخزف للسكون الأبدي",
+          "titleEn": "The Porcelain Castellan Calls for Stillness",
+          "goalAr": "قطع مونتاجي — ظهور سادن الخزف في قبو القوالب",
+          "flowPrompt": "Imposing low-angle slow macro push-in atop the central bisque pedestal inside the shadowy plaster mold vault, illuminated by cool matte bisque-porcelain vault reflections crossed by warm rainbow stained-glass caustics, tall monumental ceramic construct scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned at CENTER facing camera, tall monumental ceramic sculpture construct Porcelain Castellan crafted from interlocking smooth matte white bisque-porcelain armor plates veined with thin gleaming kintsugi-gold mineral seams and rotating antique brass caliper rings orbiting behind his shoulders, wearing a strictly rigid faceless eyeless mouthless full-head sealed smooth white bisque-porcelain mask completely enclosing eyes, nose, lips, and chin (ZERO exposed human skin, eyes, nose, lips, or chin; strictly NOT an open-face half-mask) crossed delicately by one thin gleaming kintsugi-gold seam with strictly zero mouth movement, draped in a heavy sculpted fluted chalky plaster-white ceramic mantle, wielding a tall ornate brass-and-porcelain Kiln Caliper Staff; strictly two hands, natural anatomy: right hand holds his tall ornate brass-and-porcelain Kiln Caliper Staff upright while left hand steadies a symmetrical chalky plaster-white mold ring at waist height. The Porcelain Castellan towers monumentally beneath rotating antique brass caliper rings behind his shoulders. His rigid faceless eyeless mouthless full-head sealed bisque-porcelain mask stays completely motionless. Chalky white mist curls calmly around his fluted ceramic mantle as he lowers his staff. The Porcelain Castellan speaks clearly: \"Return to stillness, wanderers. What stays unfired only invites ruin and fracture.\" Voice Lock [The Porcelain Castellan -> Algieba]: Consistent smooth, composed baritone male voice (Algieba), authoritative and timeless behind his motionless sealed bisque-porcelain mask. (smooth authoritative resonance behind his motionless full-head sealed matte white bisque-porcelain mask with strictly zero mouth movement); ONLY The Porcelain Castellan speaks in this shot. deep hollow porcelain footstep, brass caliper ring click, quiet chalk whisper & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-algieba",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-porcelain-castellan",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-plaster-mold-vault",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-algieba",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s4e05-s6",
+          "sceneNum": 6,
+          "titleAr": "المواجهة الفلسفية — المسودة المكتملة أمام سادن الخزف (Save Bridge)",
+          "titleEn": "Philosophical Debate — Completed Draft Faces the Castellan",
+          "goalAr": "قطع مونتاجي — تمهيد جسر الإطار الأخير إلى المشهد 7",
+          "flowPrompt": "Steady lateral macro two-shot across the central stone dais of the shadowy plaster mold vault, illuminated by cool matte bisque-porcelain vault reflections crossed by warm rainbow stained-glass caustics, ending on a clean stable pose bridging smoothly to the next shot, two tall monumental sculptural figures macro scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned on the LEFT side facing right, tall gaunt architectural paper-sculpture The Pale Draughtsman crafted from overlapping bleached-white drafting-paper strips (strictly rigid eyeless mouthless faceted white geometric mask with zero mouth opening, serrated silver metallic drafting-ruler spines along collarbones and wing-like trailing sleeves, faint pale ash-grey graphite construction gridlines, floor-length layered white paper robe) (Completed Draft reclaimed color palette: warm gilded gold-leaf trim and soft sunlit watercolor highlights woven gently along his serrated silver drafting-ruler spines while keeping his rigid eyeless mouthless white geometric mask completely motionless); strictly two hands, natural anatomy: right hand extends an open gilded drafting-paper hand peacefully forward while left hand rests his serrated silver drafting-ruler sleeve calmly beside his waist. Positioned on the RIGHT side facing left, silent tall monumental ceramic sculpture construct Porcelain Castellan crafted from interlocking smooth matte white bisque-porcelain armor plates veined with thin gleaming kintsugi-gold mineral seams and rotating antique brass caliper rings orbiting behind his shoulders, wearing a strictly rigid faceless eyeless mouthless full-head sealed smooth white bisque-porcelain mask completely enclosing eyes, nose, lips, and chin (ZERO exposed human skin, eyes, nose, lips, or chin; strictly NOT an open-face half-mask) crossed delicately by one thin gleaming kintsugi-gold seam with strictly zero mouth movement, draped in a heavy sculpted fluted chalky plaster-white ceramic mantle, wielding a tall ornate brass-and-porcelain Kiln Caliper Staff; strictly two hands, natural anatomy: right hand holds his tall ornate brass-and-porcelain Kiln Caliper Staff poised vertically while left hand rests his matte white bisque hand calmly beside his mantle. Completed Draft stands on the left facing The Porcelain Castellan calmly across the dusty bisque table. Warm gilded parchment light meets cool matte white porcelain as both rigid eyeless mouthless masks remain motionless. Draft holds out his colored hand steadily without raising any weapon. The Pale Draughtsman speaks clearly: \"I once sealed myself in pure white paper, Castellan—until color gave me breath.\" Voice Lock [The Pale Draughtsman -> Enceladus]: Consistent soft, cold hauntingly breathy lower male voice (Enceladus), calm and unhurried. (cold breathy timbre behind his strictly rigid eyeless mouthless faceted geometric mask with zero mouth opening); only The Pale Draughtsman speaks while The Porcelain Castellan remains silent. warm parchment rustle, faint silver ruler chime, hollow vault echo & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-enceladus",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-pale-draughtsman",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-porcelain-castellan",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-plaster-mold-vault",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-enceladus",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s4e05-s7",
+          "sceneNum": 7,
+          "titleAr": "صدى الذهب داخل الشق الخزفي (Last-Frame Bridge)",
+          "titleEn": "Silent Witness — Gold Shimmer Across White Bisque",
+          "goalAr": "Last-Frame Bridge من المشهد 6",
+          "flowPrompt": "Smooth close macro push-in between the two still figures atop the dais of the shadowy plaster mold vault, continuing seamlessly from the final frame of S06, illuminated by cool matte bisque-porcelain vault reflections crossed by warm rainbow stained-glass caustics, close sculptural detail macro scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned on the LEFT side facing right, tall gaunt architectural paper-sculpture The Pale Draughtsman crafted from overlapping bleached-white drafting-paper strips (strictly rigid eyeless mouthless faceted white geometric mask with zero mouth opening, serrated silver metallic drafting-ruler spines along collarbones and wing-like trailing sleeves, faint pale ash-grey graphite construction gridlines, floor-length layered white paper robe) (Completed Draft reclaimed color palette: warm gilded gold-leaf trim and soft sunlit watercolor highlights woven gently along his serrated silver drafting-ruler spines while keeping his rigid eyeless mouthless white geometric mask completely motionless); strictly two hands, natural anatomy: right hand holds his open gilded parchment palm steady in peaceful witness while left hand keeps his trailing drafting-paper sleeve draped calmly at his side. Positioned on the RIGHT side facing left, tall monumental ceramic sculpture construct Porcelain Castellan crafted from interlocking smooth matte white bisque-porcelain armor plates veined with thin gleaming kintsugi-gold mineral seams and rotating antique brass caliper rings orbiting behind his shoulders, wearing a strictly rigid faceless eyeless mouthless full-head sealed smooth white bisque-porcelain mask completely enclosing eyes, nose, lips, and chin (ZERO exposed human skin, eyes, nose, lips, or chin; strictly NOT an open-face half-mask) crossed delicately by one thin gleaming kintsugi-gold seam with strictly zero mouth movement, draped in a heavy sculpted fluted chalky plaster-white ceramic mantle, wielding a tall ornate brass-and-porcelain Kiln Caliper Staff; strictly two hands, natural anatomy: right hand steadies his ornate brass-and-porcelain Kiln Caliper Staff firmly while left hand raises his matte bisque forearm slightly as the kintsugi seam glints. Continuing seamlessly from their poised philosophical standoff across the dais. Warm golden watercolor glow from Draft's gilded strips reflects across Castellan's shoulder plate. A thin gleaming kintsugi-gold mineral seam pulses subtly along Castellan's white porcelain armor. Audio Lock: Strictly NO spoken dialogue, NO human voices, NO gibberish speech — soft silver ruler hum, warm golden ceramic shimmer, quiet studio breath foley effects ONLY, strictly NO background music.",
+          "voiceId": null,
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-pale-draughtsman",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-porcelain-castellan",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-plaster-mold-vault",
+              "flowTab": "Images"
+            }
+          ]
+        },
+        {
+          "id": "s4e05-s8",
+          "sceneNum": 8,
+          "titleAr": "أغنية الطيف والرصاص المرن",
+          "titleEn": "Glass Guardian Reveals the Song of Seams",
+          "goalAr": "قطع مونتاجي — شهادة حارسة الزجاج بألوان الطيف",
+          "flowPrompt": "Warm steady medium macro push-in beside rows of symmetrical white shells in the shadowy plaster mold vault, illuminated by cool matte bisque-porcelain vault reflections crossed by warm rainbow stained-glass caustics, luminous 2D stained-glass warrior macro scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned at CENTER facing camera, strictly flat 2D translucent leaded stained-glass mosaic warrior woman Glass Guardian (bold black lead came outlines, strictly NO 3D plastic, flowing crimson-rose stained-glass hair accented with a teal glass shard, serene pale amber-porcelain glass face, emerald-green stained-glass shoulder pauldrons, geometric crimson-ruby, sapphire-blue, emerald-green, and warm amber-gold faceted stained-glass armor, flowing stained-glass cape, wielding a curved rainbow prism tuning-bow projecting real colored light caustics); strictly two hands, natural anatomy: right hand lifts her curved rainbow prism tuning-bow smoothly toward the ceiling while left hand traces a gentle seven-color light arc with her stained-glass fingers. Glass Guardian raises her curved rainbow prism tuning-bow with serene poise. Seven-color rainbow light caustics ripple gracefully over dull white plaster shelves without harming anything. Bold black lead came outlines glow warmly around every translucent jewel shard of her armor. Glass Guardian speaks clearly: \"Notice how every prism seam needs lead and light—perfection alone has no song.\" Voice Lock [Glass Guardian -> Erinome]: Consistent clear, crystalline melodic middle-pitch female voice (Erinome), serene and resonant. (gentle 2D crystalline lip-sync preserving bold black lead came outlines); ONLY Glass Guardian speaks in this shot. resonant tuning-fork crystal hum, gentle rainbow glass chime, airy echo & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-erinome",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-glass-guardian",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-plaster-mold-vault",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-erinome",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s4e05-s9",
+          "sceneNum": 9,
+          "titleAr": "قوس الطيف يبدّد موجة الجبس برفق",
+          "titleEn": "Prism Caustics Gently Part the Plaster Mist",
+          "goalAr": "قطع مونتاجي — صدّ سلمي لموجة القوالب",
+          "flowPrompt": "Steady lateral macro confrontation shot across the dusty center aisle of the shadowy plaster mold vault, illuminated by cool matte bisque-porcelain vault reflections crossed by warm rainbow stained-glass caustics, 2D stained-glass warrior and tall ceramic construct scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned on the LEFT side facing right, strictly flat 2D translucent leaded stained-glass mosaic warrior woman Glass Guardian (bold black lead came outlines, strictly NO 3D plastic, flowing crimson-rose stained-glass hair accented with a teal glass shard, serene pale amber-porcelain glass face, emerald-green stained-glass shoulder pauldrons, geometric crimson-ruby, sapphire-blue, emerald-green, and warm amber-gold faceted stained-glass armor, flowing stained-glass cape, wielding a curved rainbow prism tuning-bow projecting real colored light caustics); strictly two hands, natural anatomy: right hand braces her curved rainbow prism tuning-bow horizontally like a luminous shield while left hand anchors her stance with her free stained-glass hand steadying her cape. Positioned on the RIGHT side facing left, tall monumental ceramic sculpture construct Porcelain Castellan crafted from interlocking smooth matte white bisque-porcelain armor plates veined with thin gleaming kintsugi-gold mineral seams and rotating antique brass caliper rings orbiting behind his shoulders, wearing a strictly rigid faceless eyeless mouthless full-head sealed smooth white bisque-porcelain mask completely enclosing eyes, nose, lips, and chin (ZERO exposed human skin, eyes, nose, lips, or chin; strictly NOT an open-face half-mask) crossed delicately by one thin gleaming kintsugi-gold seam with strictly zero mouth movement, draped in a heavy sculpted fluted chalky plaster-white ceramic mantle, wielding a tall ornate brass-and-porcelain Kiln Caliper Staff; strictly two hands, natural anatomy: right hand sweeps his ornate brass-and-porcelain Kiln Caliper Staff in a measured arc while left hand guides a floating chalky plaster-white ring calmly through the air. Porcelain Castellan sweeps a broad chalky plaster ring smoothly toward the stained-glass barrier. Glass Guardian intercepts the cold mist with a luminous seven-color prism arc, turning dust into soft sparkles. Not a single tile or shell shatters in the calm luminous exchange. Audio Lock: Strictly NO spoken dialogue, NO human voices, NO gibberish speech — soft crystal bell chime, muted chalky dust sweep, brass caliper hum foley effects ONLY, strictly NO background music.",
+          "voiceId": null,
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-glass-guardian",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-porcelain-castellan",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-plaster-mold-vault",
+              "flowTab": "Images"
+            }
+          ]
+        },
+        {
+          "id": "s4e05-s10",
+          "sceneNum": 10,
+          "titleAr": "تحرير الإناء الطيني بين القوالب",
+          "titleEn": "Draft & Glass Guardian Lift the Trapped Vessel",
+          "goalAr": "قطع مونتاجي — تعاون المسودة المكتملة وحارسة الزجاج",
+          "flowPrompt": "Warm close macro two-shot beside a closed bisque mold cradle inside the shadowy plaster mold vault, illuminated by cool matte bisque-porcelain vault reflections crossed by warm rainbow stained-glass caustics, tall paper sculpture and luminous 2D stained-glass warrior scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned on the LEFT side facing right, tall gaunt architectural paper-sculpture The Pale Draughtsman crafted from overlapping bleached-white drafting-paper strips (strictly rigid eyeless mouthless faceted white geometric mask with zero mouth opening, serrated silver metallic drafting-ruler spines along collarbones and wing-like trailing sleeves, faint pale ash-grey graphite construction gridlines, floor-length layered white paper robe) (Completed Draft reclaimed color palette: warm gilded gold-leaf trim and soft sunlit watercolor highlights woven gently along his serrated silver drafting-ruler spines while keeping his rigid eyeless mouthless white geometric mask completely motionless); strictly two hands, natural anatomy: right hand slips a gilded drafting-ruler edge gently along the plaster seam while left hand steadies the left plaster shell with his layered parchment fingers. Positioned on the RIGHT side facing left, silent strictly flat 2D translucent leaded stained-glass mosaic warrior woman Glass Guardian (bold black lead came outlines, strictly NO 3D plastic, flowing crimson-rose stained-glass hair accented with a teal glass shard, serene pale amber-porcelain glass face, emerald-green stained-glass shoulder pauldrons, geometric crimson-ruby, sapphire-blue, emerald-green, and warm amber-gold faceted stained-glass armor, flowing stained-glass cape, wielding a curved rainbow prism tuning-bow projecting real colored light caustics); strictly two hands, natural anatomy: right hand shines her curved rainbow prism tuning-bow closely into the parted seam while left hand braces the right shell steadily with her stained-glass hand. Completed Draft and Glass Guardian kneel beside a freshly sealed white plaster mold shell. Warm parchment glow and rainbow caustics soften the chalky seam holding an unbaked terracotta bowl inside. Both prepare to lift the two plaster halves cleanly apart. The Pale Draughtsman speaks clearly: \"Hold the prism steady—parchment and light together will lift this clay vessel free.\" Voice Lock [The Pale Draughtsman -> Enceladus]: Consistent soft, cold hauntingly breathy lower male voice (Enceladus), calm and unhurried. (cold breathy timbre behind his strictly rigid eyeless mouthless faceted geometric mask with zero mouth opening); only The Pale Draughtsman speaks while Glass Guardian remains silent. crisp drafting-paper slide, gentle crystal hum, dry plaster separation & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-enceladus",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-pale-draughtsman",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-glass-guardian",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-plaster-mold-vault",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-enceladus",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s4e05-s11",
+          "sceneNum": 11,
+          "titleAr": "رفع الإناء الطيني الدافئ بسلام (Save Bridge)",
+          "titleEn": "Rescuing the Unfired Clay Bowl Unharmed",
+          "goalAr": "قطع مونتاجي — تمهيد جسر الإطار الأخير إلى المشهد 12",
+          "flowPrompt": "Smooth rising macro two-shot lifting upward from the opened cradle inside the shadowy plaster mold vault, illuminated by cool matte bisque-porcelain vault reflections crossed by warm rainbow stained-glass caustics, ending on a clean stable pose bridging smoothly to the next shot, tall paper sculpture and luminous 2D stained-glass warrior scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned on the LEFT side facing right, tall gaunt architectural paper-sculpture The Pale Draughtsman crafted from overlapping bleached-white drafting-paper strips (strictly rigid eyeless mouthless faceted white geometric mask with zero mouth opening, serrated silver metallic drafting-ruler spines along collarbones and wing-like trailing sleeves, faint pale ash-grey graphite construction gridlines, floor-length layered white paper robe) (Completed Draft reclaimed color palette: warm gilded gold-leaf trim and soft sunlit watercolor highlights woven gently along his serrated silver drafting-ruler spines while keeping his rigid eyeless mouthless white geometric mask completely motionless); strictly two hands, natural anatomy: right hand cradles the rescued unbaked terracotta bowl carefully in his paper palm while left hand steadies the warm bowl gently from underneath with his other hand. Positioned on the RIGHT side facing left, strictly flat 2D translucent leaded stained-glass mosaic warrior woman Glass Guardian (bold black lead came outlines, strictly NO 3D plastic, flowing crimson-rose stained-glass hair accented with a teal glass shard, serene pale amber-porcelain glass face, emerald-green stained-glass shoulder pauldrons, geometric crimson-ruby, sapphire-blue, emerald-green, and warm amber-gold faceted stained-glass armor, flowing stained-glass cape, wielding a curved rainbow prism tuning-bow projecting real colored light caustics); strictly two hands, natural anatomy: right hand holds her curved rainbow prism tuning-bow gracefully as a guiding beacon while left hand guides the parted plaster half-shell neatly back onto the shelf. Completed Draft parts the plaster halves gently as the warm terracotta bowl rises intact between them. Rainbow light caustics bathe the unbaked clay bowl in soft jewel tones. Both allies turn smoothly back toward the warm firebrick archway carrying the bowl safely. Audio Lock: Strictly NO spoken dialogue, NO human voices, NO gibberish speech — soft damp clay warmth thud, crystalline bell shimmer, quiet paper fold foley effects ONLY, strictly NO background music.",
+          "voiceId": null,
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-pale-draughtsman",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-glass-guardian",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-plaster-mold-vault",
+              "flowTab": "Images"
+            }
+          ]
+        },
+        {
+          "id": "s4e05-s12",
+          "sceneNum": 12,
+          "titleAr": "العودة إلى دفء قوس الجمر (Last-Frame Bridge)",
+          "titleEn": "Returning the Clay Vessel to the Warm Hearth",
+          "goalAr": "Last-Frame Bridge من المشهد 11",
+          "flowPrompt": "Smooth steady lateral macro tracking shot stepping back onto the sunlit firebrick hearth of the warm kiln ember archway, continuing seamlessly from the final frame of S11, illuminated by warm glowing terracotta embers from the firebrick kiln archway meeting cool chalky plaster-white shadows, tall paper sculpture and luminous 2D stained-glass warrior scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned on the LEFT side facing right, silent tall gaunt architectural paper-sculpture The Pale Draughtsman crafted from overlapping bleached-white drafting-paper strips (strictly rigid eyeless mouthless faceted white geometric mask with zero mouth opening, serrated silver metallic drafting-ruler spines along collarbones and wing-like trailing sleeves, faint pale ash-grey graphite construction gridlines, floor-length layered white paper robe) (Completed Draft reclaimed color palette: warm gilded gold-leaf trim and soft sunlit watercolor highlights woven gently along his serrated silver drafting-ruler spines while keeping his rigid eyeless mouthless white geometric mask completely motionless); strictly two hands, natural anatomy: right hand places the unbaked terracotta bowl gently atop a warm firebrick ledge while left hand lifts his gilded drafting-paper sleeve cleanly away from the embers. Positioned on the RIGHT side facing left, strictly flat 2D translucent leaded stained-glass mosaic warrior woman Glass Guardian (bold black lead came outlines, strictly NO 3D plastic, flowing crimson-rose stained-glass hair accented with a teal glass shard, serene pale amber-porcelain glass face, emerald-green stained-glass shoulder pauldrons, geometric crimson-ruby, sapphire-blue, emerald-green, and warm amber-gold faceted stained-glass armor, flowing stained-glass cape, wielding a curved rainbow prism tuning-bow projecting real colored light caustics); strictly two hands, natural anatomy: right hand tilts her curved rainbow prism tuning-bow softly over the terracotta bowl while left hand extends an open stained-glass hand warmly above the rising sparks. Continuing seamlessly as they carry the unbaked terracotta bowl out of the cold vault. Completed Draft sets the clay bowl gently beside glowing kiln embers as Glass Guardian illuminates its rim. Warm gold sparks rise softly around the restored bowl. Glass Guardian speaks clearly: \"Safe at last! Every mended scar is proof the artist cared enough to return.\" Voice Lock [Glass Guardian -> Erinome]: Consistent clear, crystalline melodic middle-pitch female voice (Erinome), serene and resonant. (gentle 2D crystalline lip-sync preserving bold black lead came outlines); only Glass Guardian speaks while The Pale Draughtsman remains silent. warm kiln ember pop, serene crystal glass ring, soft terracotta tap & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-erinome",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-pale-draughtsman",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-glass-guardian",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-kiln-ember-archway",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-erinome",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s4e05-s13",
+          "sceneNum": 13,
+          "titleAr": "تردّد سادن الخزف بين الصمت والترميم",
+          "titleEn": "The Porcelain Castellan Questions the Prison",
+          "goalAr": "قطع مونتاجي — تأمّل سادن الخزف في قناعه",
+          "flowPrompt": "Quiet contemplative close macro push-in standing alone atop the dim bisque dais of the shadowy plaster mold vault, illuminated by cool matte bisque-porcelain vault reflections crossed by warm rainbow stained-glass caustics, tall monumental ceramic construct scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned at CENTER facing camera, tall monumental ceramic sculpture construct Porcelain Castellan crafted from interlocking smooth matte white bisque-porcelain armor plates veined with thin gleaming kintsugi-gold mineral seams and rotating antique brass caliper rings orbiting behind his shoulders, wearing a strictly rigid faceless eyeless mouthless full-head sealed smooth white bisque-porcelain mask completely enclosing eyes, nose, lips, and chin (ZERO exposed human skin, eyes, nose, lips, or chin; strictly NOT an open-face half-mask) crossed delicately by one thin gleaming kintsugi-gold seam with strictly zero mouth movement, draped in a heavy sculpted fluted chalky plaster-white ceramic mantle, wielding a tall ornate brass-and-porcelain Kiln Caliper Staff; strictly two hands, natural anatomy: right hand lowers his ornate brass-and-porcelain Kiln Caliper Staff quietly beside his knee while left hand touches the glowing kintsugi-gold seam on his forearm with his bisque fingertips. The Porcelain Castellan stands alone beneath slowly decelerating brass caliper rings. He studies the thin gleaming kintsugi-gold seam glowing across his rigid eyeless mouthless bisque mask reflection. Cool chalk mist drifts away quietly from his fluted ceramic cloak. The Porcelain Castellan speaks clearly: \"If a mended seam still endures, what purpose does an unbroken prison serve?\" Voice Lock [The Porcelain Castellan -> Algieba]: Consistent smooth, composed baritone male voice (Algieba), authoritative and timeless behind his motionless sealed bisque-porcelain mask. (smooth authoritative resonance behind his motionless full-head sealed matte white bisque-porcelain mask with strictly zero mouth movement); ONLY The Porcelain Castellan speaks in this shot. slow brass caliper tick, faint ceramic echo, soft settling chalk dust & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-algieba",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-porcelain-castellan",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-plaster-mold-vault",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-algieba",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s4e05-s14",
+          "sceneNum": 14,
+          "titleAr": "هدنة صامتة عند حدّ النار والجبس",
+          "titleEn": "A Quiet Truce at the Border of Ember and Plaster",
+          "goalAr": "قطع مونتاجي — لقطة سلام صامتة بين الخصمين",
+          "flowPrompt": "Steady solemn medium macro two-shot at the boundary between firebrick and bisque inside the warm kiln ember archway, illuminated by warm glowing terracotta embers from the firebrick kiln archway meeting cool chalky plaster-white shadows, two tall monumental sculptural figures macro scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned on the LEFT side facing right, tall gaunt architectural paper-sculpture The Pale Draughtsman crafted from overlapping bleached-white drafting-paper strips (strictly rigid eyeless mouthless faceted white geometric mask with zero mouth opening, serrated silver metallic drafting-ruler spines along collarbones and wing-like trailing sleeves, faint pale ash-grey graphite construction gridlines, floor-length layered white paper robe) (Completed Draft reclaimed color palette: warm gilded gold-leaf trim and soft sunlit watercolor highlights woven gently along his serrated silver drafting-ruler spines while keeping his rigid eyeless mouthless white geometric mask completely motionless); strictly two hands, natural anatomy: right hand holds a warm gilded parchment strip peacefully outward between them while left hand keeps his serrated silver drafting-ruler sleeve lowered respectfully. Positioned on the RIGHT side facing left, tall monumental ceramic sculpture construct Porcelain Castellan crafted from interlocking smooth matte white bisque-porcelain armor plates veined with thin gleaming kintsugi-gold mineral seams and rotating antique brass caliper rings orbiting behind his shoulders, wearing a strictly rigid faceless eyeless mouthless full-head sealed smooth white bisque-porcelain mask completely enclosing eyes, nose, lips, and chin (ZERO exposed human skin, eyes, nose, lips, or chin; strictly NOT an open-face half-mask) crossed delicately by one thin gleaming kintsugi-gold seam with strictly zero mouth movement, draped in a heavy sculpted fluted chalky plaster-white ceramic mantle, wielding a tall ornate brass-and-porcelain Kiln Caliper Staff; strictly two hands, natural anatomy: right hand holds his ornate brass-and-porcelain Kiln Caliper Staff grounded vertically at rest while left hand keeps his white bisque palm open and still beside his mantle. Completed Draft offers a single warm gilded drafting strip across the brick threshold. The Porcelain Castellan pauses calmly without raising his Kiln Caliper Staff, watching the golden paper glow. Warm amber embers and cool white mist balance gently in quiet stillness. Audio Lock: Strictly NO spoken dialogue, NO human voices, NO gibberish speech — warm parchment sigh, gentle kiln ember crackle, distant caliper resonance foley effects ONLY, strictly NO background music.",
+          "voiceId": null,
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-pale-draughtsman",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-porcelain-castellan",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-kiln-ember-archway",
+              "flowTab": "Images"
+            }
+          ]
+        },
+        {
+          "id": "s4e05-s15",
+          "sceneNum": 15,
+          "titleAr": "بصيص التحذير نحو عاصفة التزجيج (Save Bridge)",
+          "titleEn": "Seeds of Truth Before the Eternal Glaze",
+          "goalAr": "قطع مونتاجي — تمهيد جسر الإطار الأخير إلى المشهد 16",
+          "flowPrompt": "Stirring steady medium macro two-shot beneath the glowing terracotta arch of the warm kiln ember archway, illuminated by warm glowing terracotta embers from the firebrick kiln archway meeting cool chalky plaster-white shadows, ending on a clean stable pose bridging smoothly to the next shot, tall paper sculpture and luminous 2D stained-glass warrior scale, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Positioned on the LEFT side facing right, tall gaunt architectural paper-sculpture The Pale Draughtsman crafted from overlapping bleached-white drafting-paper strips (strictly rigid eyeless mouthless faceted white geometric mask with zero mouth opening, serrated silver metallic drafting-ruler spines along collarbones and wing-like trailing sleeves, faint pale ash-grey graphite construction gridlines, floor-length layered white paper robe) (Completed Draft reclaimed color palette: warm gilded gold-leaf trim and soft sunlit watercolor highlights woven gently along his serrated silver drafting-ruler spines while keeping his rigid eyeless mouthless white geometric mask completely motionless); strictly two hands, natural anatomy: right hand lifts his gilded drafting-paper hand slightly toward the rising embers while left hand rests his opposite hand calmly beside his layered parchment belt. Positioned on the RIGHT side facing left, silent strictly flat 2D translucent leaded stained-glass mosaic warrior woman Glass Guardian (bold black lead came outlines, strictly NO 3D plastic, flowing crimson-rose stained-glass hair accented with a teal glass shard, serene pale amber-porcelain glass face, emerald-green stained-glass shoulder pauldrons, geometric crimson-ruby, sapphire-blue, emerald-green, and warm amber-gold faceted stained-glass armor, flowing stained-glass cape, wielding a curved rainbow prism tuning-bow projecting real colored light caustics); strictly two hands, natural anatomy: right hand holds her curved rainbow prism tuning-bow gleaming gently beside her shoulder while left hand rests her stained-glass hand lightly over her emerald-green pauldron. Completed Draft and Glass Guardian stand united beside the rescued clay bowl and glowing kiln bricks. Golden sparks drift upward while faint pale frost shimmers ominously near the deeper kiln chamber. Warm embers rise cleanly into calm dark twilight space ready for the final pull-back. The Pale Draughtsman speaks clearly: \"Truth has planted its seed—though the kiln ahead burns cold with eternal glaze.\" Voice Lock [The Pale Draughtsman -> Enceladus]: Consistent soft, cold hauntingly breathy lower male voice (Enceladus), calm and unhurried. (cold breathy timbre behind his strictly rigid eyeless mouthless faceted geometric mask with zero mouth opening); only The Pale Draughtsman speaks while Glass Guardian remains silent. warm ember swell, serene crystal harmonic, quiet studio breeze & crisp spoken dialogue ONLY — strictly NO background music, NO underscore.",
+          "voiceId": "voice-enceladus",
+          "attachments": [
+            {
+              "type": "character",
+              "refId": "char-pale-draughtsman",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "character",
+              "refId": "char-glass-guardian",
+              "flowTab": "Characters"
+            },
+            {
+              "type": "ingredient",
+              "refId": "ing-kiln-ember-archway",
+              "flowTab": "Images"
+            },
+            {
+              "type": "voice",
+              "refId": "voice-enceladus",
+              "flowTab": "Voices"
+            }
+          ]
+        },
+        {
+          "id": "s4e05-s16",
+          "sceneNum": 16,
+          "titleAr": "خاتمة نظيفة لشارة Sketchic.net (Last-Frame Bridge)",
+          "titleEn": "Clean Kiln Arch Horizon End-Slate",
+          "goalAr": "Last-Frame Bridge من المشهد 15 (Anti-Cutaway Macro Lock)",
+          "flowPrompt": "Solemn slow upward macro drift drifting calmly above the glowing kiln arch into serene twilight negative space, continuing seamlessly from the final frame of S15, illuminated by serene twilight amber-and-slate studio glow with clean dark negative space across the upper-center two-thirds, extreme macro studio end-slate, with strictly ZERO OS taskbar, ZERO UI buttons, ZERO @ handles, and ZERO unintended text or watermarks anywhere in frame, family-friendly tactile craft physics. Continuing seamlessly upward from the glowing ember arch frame. Warm gold and soft prism dust motes rise gently across open dark slate space. Calm uncluttered final frame centered cleanly with zero baked-in text. Audio Lock: Strictly NO spoken dialogue, NO human voices, NO gibberish speech — calm studio room tone, gentle fading golden ember shimmer foley effects ONLY, strictly NO background music.",
+          "voiceId": null,
+          "attachments": []
+        }
+      ]
     }
   ],
   "characters": [
@@ -15125,6 +15624,42 @@ window.SKETCHIC_CANON_DB = {
       "entityType": "ingredient",
       "entityId": "ing-plaster-mold-vault",
       "appearanceRole": "primary_setting"
+    },
+    {
+      "worldId": "world-s4-e05",
+      "entityType": "character",
+      "entityId": "char-makers-echo",
+      "appearanceRole": "narrator_hook"
+    },
+    {
+      "worldId": "world-s4-e05",
+      "entityType": "character",
+      "entityId": "char-pale-draughtsman",
+      "appearanceRole": "lead_hero"
+    },
+    {
+      "worldId": "world-s4-e05",
+      "entityType": "character",
+      "entityId": "char-glass-guardian",
+      "appearanceRole": "co_hero"
+    },
+    {
+      "worldId": "world-s4-e05",
+      "entityType": "character",
+      "entityId": "char-porcelain-castellan",
+      "appearanceRole": "antagonist"
+    },
+    {
+      "worldId": "world-s4-e05",
+      "entityType": "ingredient",
+      "entityId": "ing-kiln-ember-archway",
+      "appearanceRole": "primary_setting"
+    },
+    {
+      "worldId": "world-s4-e05",
+      "entityType": "ingredient",
+      "entityId": "ing-plaster-mold-vault",
+      "appearanceRole": "secondary_setting"
     }
   ],
   "comics": [
@@ -21545,6 +22080,253 @@ window.SKETCHIC_CANON_DB = {
               "epilogueAr": "الرمز السري: MOLD-04 — نهاية العدد #26 — يتبع في «شهادة المسودة والطين»",
               "epilogueEn": "Secret Lore Code: MOLD-04 — End of Issue #26 — Next: \"Clay and Parchment\"",
               "imagePrompt": "Hybrid 2D/3D cinematic comic frame from Sketchic Universe (Vault of Silent Molds). At the sunlit balcony rim bathed in amber and teal embers, Origami Warden raised her golden spear in salute beside The Explorer and her glowing sketchbook."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "comic-27",
+      "issueNum": "#27",
+      "slug": "clay-and-parchment",
+      "worldId": "world-s4-e05",
+      "status": "published",
+      "isPublic": true,
+      "titleAr": "شهادة المسودة والطين",
+      "titleEn": "Clay and Parchment",
+      "mediumTag": "Gilded Parchment × Stained Glass × Living Clay",
+      "tagStyle": "tag-finale",
+      "summaryAr": "عند قوس جمر الفرن وقبو القوالب الصامتة، تقف «المسودة المكتملة» و«حارسة الزجاج» بسلامٍ أمام «سادن الخزف» لتحرير إناء طينٍ غير مفخور، فتُثبتان أن الأثر المرمّم بالذهب واللون أصدق حياةً من سجن الكمال البارد.",
+      "summaryEn": "Beneath the Kiln Ember Archway and inside the Plaster Mold Vault, Completed Draft and 2D stained-glass warrior Glass Guardian stand peacefully before The Porcelain Castellan to free an unbaked terracotta bowl—proving that gilded repair and prism color outlive a cold unbroken prison.",
+      "continuityPrefix": "Hybrid 2D/3D cinematic comic frame from Sketchic Universe — Clay and Parchment. Tactile collision between gilded architectural paper-sculpture Completed Draft, flat 2D leaded stained-glass mosaic warrior Glass Guardian, and monumental kintsugi-veined Porcelain Castellan bridging the glowing Kiln Ember Archway and shadowy Plaster Mold Vault. Strictly NO baked text, NO words, NO speech bubbles, NO borders.",
+      "archiveScriptPath": "07_Sketchic_Comics/27_Clay_and_Parchment/01_Bilingual_Comic_Script.md",
+      "archivePromptsPath": "07_Sketchic_Comics/27_Clay_and_Parchment/02_Panel_Image_Prompts.md",
+      "webAssetsDir": "assets/images/comics/clay-and-parchment",
+      "pages": [
+        {
+          "id": "c27-cover",
+          "pageIndex": 0,
+          "pageKey": "cover",
+          "layout": "cover",
+          "labelAr": "الغلاف",
+          "labelEn": "Cover",
+          "coverImage": "assets/images/comics/clay-and-parchment/cover.jpg",
+          "coverArchivePath": "07_Sketchic_Comics/27_Clay_and_Parchment/panels/cover.jpg",
+          "coverAspectRatio": "3:4",
+          "coverPrompt": "Textless vertical 3:4 comic cover of Clay and Parchment featuring clean top and bottom framing.",
+          "masthead": "SKETCHIC COMICS",
+          "issueBadgeAr": "العدد #27 • الموسم الرابع (ح5)",
+          "issueBadgeEn": "ISSUE #27 • SEASON 4 EP 05",
+          "coverTitleAr": "شهادة المسودة والطين",
+          "coverTitleEn": "Clay and Parchment",
+          "taglineAr": "حيث يلتقي الرقّ المذهّب والزجاج الملوّن والطين الدافئ لإيقاظ التساؤل في قلب الخزف الصامت.",
+          "taglineEn": "Where gilded parchment, leaded stained glass, and living clay awaken quiet doubt inside silent porcelain.",
+          "panels": []
+        },
+        {
+          "id": "c27-p1",
+          "pageIndex": 1,
+          "pageKey": "page-1",
+          "layout": "grid-p1",
+          "labelAr": "صفحة 1",
+          "labelEn": "Page 1",
+          "coverImage": null,
+          "coverArchivePath": null,
+          "coverAspectRatio": null,
+          "coverPrompt": null,
+          "masthead": null,
+          "issueBadgeAr": null,
+          "issueBadgeEn": null,
+          "coverTitleAr": null,
+          "coverTitleEn": null,
+          "taglineAr": null,
+          "taglineEn": null,
+          "panels": [
+            {
+              "id": "c27-panel-01",
+              "panelNum": 1,
+              "aspectRatio": "16:9",
+              "imageWebPath": "assets/images/comics/clay-and-parchment/panel_01.jpg",
+              "imageArchivePath": "07_Sketchic_Comics/27_Clay_and_Parchment/panels/panel_01.jpg",
+              "captionAr": "تحت عتبة الطوب الناريّ لقوس جمر الفرن، نبضت جمرات الطين المتوهّجة بجانب رقٍّ ملتفّ، فيما زحف غبار الجبس الأبيض البارد عبر الحجر.",
+              "captionEn": "Beneath the firebrick threshold of the Kiln Ember Archway, glowing terracotta embers pulsed beside a curled parchment sheet as cold chalky plaster mist crept across the stone.",
+              "speakerAr": null,
+              "speakerEn": null,
+              "speechAr": null,
+              "speechEn": null,
+              "sfxAr": "أزيز الجمر!",
+              "sfxEn": "KILN EMBER!",
+              "epilogueAr": null,
+              "epilogueEn": null,
+              "imagePrompt": "Hybrid 2D/3D cinematic comic frame from Sketchic Universe (Clay and Parchment). Beneath the firebrick threshold of the Kiln Ember Archway, glowing terracotta embers pulsed beside a curled parchment sheet as cold chalky plaster mist crept across the stone."
+            },
+            {
+              "id": "c27-panel-02",
+              "panelNum": 2,
+              "aspectRatio": "4:3",
+              "imageWebPath": "assets/images/comics/clay-and-parchment/panel_02.jpg",
+              "imageArchivePath": "07_Sketchic_Comics/27_Clay_and_Parchment/panels/panel_02.jpg",
+              "captionAr": "تقدّمت «المسودة المكتملة» الموشّاة بالذهب إلى جانب «حارسة الزجاج» عند قوس الفرن، ليكشف وهج قوس المنشور عن الجبس الزاحف نحو الأرفف.",
+              "captionEn": "Gilded Completed Draft and stained-glass warrior Glass Guardian stepped beneath the Kiln Ember Archway as prism light revealed cold white plaster creeping across the brick.",
+              "speakerAr": "حارسة الزجاج",
+              "speakerEn": "Glass Guardian",
+              "speechAr": "انظر أمامك يا مسودة — حتى أدفأ طوب الفرن يبهت تحت الجبس الأبيض البارد!",
+              "speechEn": "Look ahead, Draft—even the warmest firebrick is fading beneath cold white plaster!",
+              "sfxAr": "رنين البلّور",
+              "sfxEn": "PRISM CHIME",
+              "epilogueAr": null,
+              "epilogueEn": null,
+              "imagePrompt": "Hybrid 2D/3D cinematic comic frame from Sketchic Universe (Clay and Parchment). Gilded Completed Draft and stained-glass warrior Glass Guardian stepped beneath the Kiln Ember Archway as prism light revealed cold white plaster creeping across the brick."
+            },
+            {
+              "id": "c27-panel-03",
+              "panelNum": 3,
+              "aspectRatio": "4:3",
+              "imageWebPath": "assets/images/comics/clay-and-parchment/panel_03.jpg",
+              "imageArchivePath": "07_Sketchic_Comics/27_Clay_and_Parchment/panels/panel_03.jpg",
+              "captionAr": "في قبو القوالب الصامتة، ارتفع «سادن الخزف» بقناعه الأبيض المغلق وحلقات الفرجار النحاسية الدوّارة، حاملاً حلقة جبسٍ فوق المنصة.",
+              "captionEn": "Inside the Plaster Mold Vault, The Porcelain Castellan towered in his sealed white bisque mask beneath orbiting brass caliper rings, summoning rigid stillness.",
+              "speakerAr": "سادن الخزف",
+              "speakerEn": "The Porcelain Castellan",
+              "speechAr": "عودا إلى السكون يا عابران؛ ما يظلّ غيرَ مفخورٍ لا يستدعي إلّا الخرابَ والانكسار.",
+              "speechEn": "Return to stillness, wanderers. What stays unfired only invites ruin and fracture.",
+              "sfxAr": "طنين الفرجار",
+              "sfxEn": "CALIPER HUM",
+              "epilogueAr": null,
+              "epilogueEn": null,
+              "imagePrompt": "Hybrid 2D/3D cinematic comic frame from Sketchic Universe (Clay and Parchment). Inside the Plaster Mold Vault, The Porcelain Castellan towered in his sealed white bisque mask beneath orbiting brass caliper rings, summoning rigid stillness."
+            }
+          ]
+        },
+        {
+          "id": "c27-p2",
+          "pageIndex": 2,
+          "pageKey": "page-2",
+          "layout": "grid-p2",
+          "labelAr": "صفحة 2",
+          "labelEn": "Page 2",
+          "coverImage": null,
+          "coverArchivePath": null,
+          "coverAspectRatio": null,
+          "coverPrompt": null,
+          "masthead": null,
+          "issueBadgeAr": null,
+          "issueBadgeEn": null,
+          "coverTitleAr": null,
+          "coverTitleEn": null,
+          "taglineAr": null,
+          "taglineEn": null,
+          "panels": [
+            {
+              "id": "c27-panel-04",
+              "panelNum": 4,
+              "aspectRatio": "3:4",
+              "imageWebPath": "assets/images/comics/clay-and-parchment/panel_04.jpg",
+              "imageArchivePath": "07_Sketchic_Comics/27_Clay_and_Parchment/panels/panel_04.jpg",
+              "captionAr": "وقف «المسودة المكتملة» بهدوءٍ على المنصة مادّاً كفّ الرقّ المذهّب أمام قناع السادن الجامد، ليضيء وهج الورق الملوّن شقّ الكينتسوغي الذهبيّ.",
+              "captionEn": "Atop the dusty bisque dais, Completed Draft extended his gilded drafting-paper palm peacefully before Castellan's motionless mask, illuminating the golden kintsugi seam.",
+              "speakerAr": "المسودة المكتملة",
+              "speakerEn": "Completed Draft",
+              "speechAr": "لقد أغلقتُ نفسي يوماً في ورقٍ أبيض نقيّ — حتّى منحني اللونُ أنفاساً.",
+              "speechEn": "I once sealed myself in pure white paper—until color gave me breath.",
+              "sfxAr": "همس الرقّ",
+              "sfxEn": "PARCHMENT SIGH",
+              "epilogueAr": null,
+              "epilogueEn": null,
+              "imagePrompt": "Hybrid 2D/3D cinematic comic frame from Sketchic Universe (Clay and Parchment). Atop the dusty bisque dais, Completed Draft extended his gilded drafting-paper palm peacefully before Castellan's motionless mask, illuminating the golden kintsugi seam."
+            },
+            {
+              "id": "c27-panel-05",
+              "panelNum": 5,
+              "aspectRatio": "16:9",
+              "imageWebPath": "assets/images/comics/clay-and-parchment/panel_05.jpg",
+              "imageArchivePath": "07_Sketchic_Comics/27_Clay_and_Parchment/panels/panel_05.jpg",
+              "captionAr": "شدّت «حارسة الزجاج» قوس المنشور المضيء فنسجت أقواس قزح سباعية الألوان بدّدت موجة الجبس البارد إلى شراراتٍ متلألئة دون تحطيمٍ واحد.",
+              "captionEn": "Glass Guardian drew her rainbow prism tuning-bow, weaving seven-color arcs across the cold plaster mist and turning the chalky wave into harmless sparkles.",
+              "speakerAr": "حارسة الزجاج",
+              "speakerEn": "Glass Guardian",
+              "speechAr": "تأمّل كيف يحتاج كلّ وصل منشورٍ إلى رصاصٍ وضوء — الكمال وحده بلا لحن.",
+              "speechEn": "Notice how every prism seam needs lead and light—perfection alone has no song.",
+              "sfxAr": "قوس الطيف!",
+              "sfxEn": "PRISM ARC!",
+              "epilogueAr": null,
+              "epilogueEn": null,
+              "imagePrompt": "Hybrid 2D/3D cinematic comic frame from Sketchic Universe (Clay and Parchment). Glass Guardian drew her rainbow prism tuning-bow, weaving seven-color arcs across the cold plaster mist and turning the chalky wave into harmless sparkles."
+            },
+            {
+              "id": "c27-panel-06",
+              "panelNum": 6,
+              "aspectRatio": "16:9",
+              "imageWebPath": "assets/images/comics/clay-and-parchment/panel_06.jpg",
+              "imageArchivePath": "07_Sketchic_Comics/27_Clay_and_Parchment/panels/panel_06.jpg",
+              "captionAr": "جثا البطلان معاً حول مهد القالب الأبيض، ففصل وهج الرقّ المذهّب وأشعة المنشور نصفي الجبس برفقٍ لتحرير إناء الطين الترابيّ الدافئ.",
+              "captionEn": "Kneeling beside the sealed white mold cradle, Completed Draft and Glass Guardian parted the plaster halves gently with parchment warmth and prism light, freeing the unbaked terracotta bowl.",
+              "speakerAr": "المسودة المكتملة",
+              "speakerEn": "Completed Draft",
+              "speechAr": "أمسكي المنشور بثبات — الرقّ والضوء معاً سيرفعان هذا الإناء الطينيّ حُرّاً.",
+              "speechEn": "Hold the prism steady—parchment and light together will lift this clay vessel free.",
+              "sfxAr": "انفراج القالب!",
+              "sfxEn": "MOLD PARTING!",
+              "epilogueAr": null,
+              "epilogueEn": null,
+              "imagePrompt": "Hybrid 2D/3D cinematic comic frame from Sketchic Universe (Clay and Parchment). Kneeling beside the sealed white mold cradle, Completed Draft and Glass Guardian parted the plaster halves gently with parchment warmth and prism light, freeing the unbaked terracotta bowl."
+            }
+          ]
+        },
+        {
+          "id": "c27-p3",
+          "pageIndex": 3,
+          "pageKey": "page-3",
+          "layout": "grid-p3",
+          "labelAr": "صفحة 3",
+          "labelEn": "Page 3",
+          "coverImage": null,
+          "coverArchivePath": null,
+          "coverAspectRatio": null,
+          "coverPrompt": null,
+          "masthead": null,
+          "issueBadgeAr": null,
+          "issueBadgeEn": null,
+          "coverTitleAr": null,
+          "coverTitleEn": null,
+          "taglineAr": null,
+          "taglineEn": null,
+          "panels": [
+            {
+              "id": "c27-panel-07",
+              "panelNum": 7,
+              "aspectRatio": "16:9",
+              "imageWebPath": "assets/images/comics/clay-and-parchment/panel_07.jpg",
+              "imageArchivePath": "07_Sketchic_Comics/27_Clay_and_Parchment/panels/panel_07.jpg",
+              "captionAr": "بعد أن لمس «سادن الخزف» عرق الكينتسوغي الذهبيّ على ساعده وتساءل عن جدوى السجن، وقف في هدنةٍ صامتةٍ عند حدّ الطوب الناريّ أمام شريط الرقّ المضيء.",
+              "captionEn": "Having touched the gleaming kintsugi-gold seam on his forearm, The Porcelain Castellan paused in silent truce at the firebrick boundary before Draft's offered gilded parchment.",
+              "speakerAr": "سادن الخزف",
+              "speakerEn": "The Porcelain Castellan",
+              "speechAr": "إذا كان الشقّ المرمّم ما يزال يصمد، فما جدوى سجنٍ لم يمسسه كسر؟",
+              "speechEn": "If a mended seam still endures, what purpose does an unbroken prison serve?",
+              "sfxAr": "هدنة النار",
+              "sfxEn": "SILENT TRUCE",
+              "epilogueAr": null,
+              "epilogueEn": null,
+              "imagePrompt": "Hybrid 2D/3D cinematic comic frame from Sketchic Universe (Clay and Parchment). Having touched the gleaming kintsugi-gold seam on his forearm, The Porcelain Castellan paused in silent truce at the firebrick boundary before Draft's offered gilded parchment."
+            },
+            {
+              "id": "c27-panel-08",
+              "panelNum": 8,
+              "aspectRatio": "16:9",
+              "imageWebPath": "assets/images/comics/clay-and-parchment/panel_08.jpg",
+              "imageArchivePath": "07_Sketchic_Comics/27_Clay_and_Parchment/panels/panel_08.jpg",
+              "captionAr": "عند موقد الفرن الدافئ، اجتمع الطين الترابيّ المحرّر والرقّ المذهّب والزجاج الملوّن تحت شرارات الذهب، فيما حمل الأفق البعيد برد عاصفة التزجيج القادمة.",
+              "captionEn": "Beside the warm kiln hearth, rescued terracotta clay, gilded drafting paper, and stained glass stood united beneath rising gold embers as cold glaze shimmered ahead.",
+              "speakerAr": "المسودة المكتملة",
+              "speakerEn": "Completed Draft",
+              "speechAr": "لقد غرست الحقيقةُ بذرتَها — رغم أنّ الفرن أمامنا يتّقد ببرودة التزجيج الأبديّ.",
+              "speechEn": "Truth has planted its seed—though the kiln ahead burns cold with eternal glaze.",
+              "sfxAr": "وهج الحِرفة!",
+              "sfxEn": "HEARTH EMBERS!",
+              "epilogueAr": "الرمز السري: BISQUE-05 — نهاية العدد #27 — يتبع في «النار الساكنة»",
+              "epilogueEn": "Secret Lore Code: BISQUE-05 — End of Issue #27 — Next: \"The Eternal Glaze\"",
+              "imagePrompt": "Hybrid 2D/3D cinematic comic frame from Sketchic Universe (Clay and Parchment). Beside the warm kiln hearth, rescued terracotta clay, gilded drafting paper, and stained glass stood united beneath rising gold embers as cold glaze shimmered ahead."
             }
           ]
         }
